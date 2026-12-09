@@ -1,12 +1,33 @@
 {
-"updated": "2026-12-09T07:12:23Z",
+"updated": "2026-12-09T07:20:58Z",
 "items": [
+{
+"t": "2026-12-09T07:19:25Z",
+"cat": "World",
+"head": "ADB raises India’s FY26 growth forecast to 7.1%, citing strong consumption and infrastructure investment",
+"src": "News On AIR",
+"url": "https://newsonair.gov.in/adb-raises-indias-fy26-growth-forecast-to-7-1-citing-strong-consumption-and-infrastructure-investment/"
+},
+{
+"t": "2026-12-09T07:15:16Z",
+"cat": "National",
+"head": "India is emerging as a global electronics manufacturing hub, says Electronics Minister Ashwini Vaishnaw",
+"src": "News On AIR",
+"url": "https://newsonair.gov.in/india-is-emerging-as-a-global-electronics-manufacturing-hub-says-electronics-minister-ashwini-vaishnaw/"
+},
 {
 "t": "2026-12-09T07:11:52Z",
 "cat": "National",
 "head": "India and Canada set to conclude CEPA negotiations during PM Modi’s visit to Ottawa",
 "src": "News On AIR",
 "url": "https://newsonair.gov.in/india-and-canada-set-to-conclude-cepa-negotiations-during-pm-modis-visit-to-ottawa/"
+},
+{
+"t": "2026-12-09T07:09:42Z",
+"cat": "Polity",
+"head": "Supreme Court to hear arguments on pleas concerning marital rape on January 12",
+"src": "The Hindu",
+"url": "https://www.thehindu.com/news/national/supreme-court-to-hear-arguments-on-pleas-concerning-marital-rape-on-january-12/article71794468.ece"
 },
 {
 "t": "2026-12-09T07:05:10Z",
