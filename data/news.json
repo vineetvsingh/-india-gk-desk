@@ -2,6 +2,201 @@
 "updated": "2026-12-09",
 "items": [
 {
+"date": "2026-12-09",
+"cat": "Environment",
+"head": "Cyclonic storm Kaani heads towards the Maldives",
+"sum": "A cyclonic storm named Kaani formed over the southwest Bay of Bengal and southeast Arabian Sea, south of Sri Lanka, and was expected to strengthen into a severe cyclonic storm and move towards the Maldives around 11 Dec.",
+"facts": [
+"Centre was about 380 km southwest of Hambantota, Sri Lanka",
+"Cyclones in the North Indian Ocean are named from a list drawn up by the WMO/ESCAP Panel on Tropical Cyclones (13 member countries)"
+],
+"src": "News On AIR",
+"url": "https://newsonair.gov.in/cyclonic-storm-kaani-likely-to-intensify-into-severe-cyclonic-storm-move-towards-maldives/",
+"q": "Names of cyclones in the North Indian Ocean come from a list prepared by:",
+"a": "WMO/ESCAP Panel on Tropical Cyclones",
+"w": [
+"UN Environment Programme",
+"Indian Ocean Rim Association",
+"SAARC Disaster Management Centre"
+]
+},
+{
+"date": "2026-12-09",
+"cat": "World",
+"head": "India and US sign MoU to promote Ayurveda",
+"sum": "The Institute of Teaching and Research in Ayurveda (ITRA), Jamnagar, signed an MoU with the AAPI Ayurveda Consortium of the American Association of Physicians of Indian Origin at the Indian Embassy in Washington, D.C.",
+"facts": [
+"ITRA is an Institute of National Importance under the Ministry of AYUSH",
+"Covers research, medical education and short courses in Ayurveda for US physicians"
+],
+"src": "News On AIR",
+"url": "https://newsonair.gov.in/india-and-us-sign-mou-to-promote-ayurveda-and-yoga-globally/",
+"q": "Which Indian institute signed the December 2026 Ayurveda MoU with the American Association of Physicians of Indian Origin?",
+"a": "ITRA, Jamnagar",
+"w": [
+"AIIA, New Delhi",
+"NIA, Jaipur",
+"CCRAS, New Delhi"
+]
+},
+{
+"date": "2026-12-09",
+"cat": "Polity",
+"head": "NIA court declares Hafiz Saeed and Lakhvi proclaimed offenders in 26/11 case",
+"sum": "A special NIA court at Delhi's Rouse Avenue Courts declared Lashkar-e-Taiba founder Hafiz Saeed, its operations commander Zaki-ur-Rehman Lakhvi and five others proclaimed offenders in the 26/11 Mumbai attacks conspiracy case, after non-bailable warrants could not be executed.",
+"facts": [
+"Proclamation issued under Section 82 of the CrPC",
+"To be published in newspapers circulating in India and Pakistan",
+"NIA = National Investigation Agency, set up in 2009 after 26/11"
+],
+"src": "News On AIR",
+"url": "https://newsonair.gov.in/nia-court-declares-let-chief-hafiz-saeed-and-commander-zaki-ur-rehman-lakhvi-proclaimed-offenders-in-26-11-mumbai-terror-attacks/",
+"q": "Hafiz Saeed is the founder of which terrorist group?",
+"a": "Lashkar-e-Taiba",
+"w": [
+"Jaish-e-Mohammed",
+"Hizbul Mujahideen",
+"Harkat-ul-Mujahideen"
+]
+},
+{
+"date": "2026-12-09",
+"cat": "Environment",
+"head": "India at the UN Water Conference 2026 in Abu Dhabi",
+"sum": "At the UN Water Conference in Abu Dhabi (8–10 Dec), co-hosted by the UAE and Senegal, Jal Shakti Minister C. R. Patil called for global cooperation on urban rivers at a side event of the River Cities Alliance.",
+"facts": [
+"The conference reviews progress on SDG 6: clean water and sanitation",
+"India's River Cities Alliance covers about 146 cities; the Global River Cities Alliance was launched at COP28 in Dubai (2023)",
+"Organised with the National Mission for Clean Ganga"
+],
+"src": "News On AIR",
+"url": "https://newsonair.gov.in/india-stresses-need-for-greater-global-cooperation-in-urban-river-management-at-un-water-conference/",
+"q": "The UN Water Conference 2026 was co-hosted by the UAE and:",
+"a": "Senegal",
+"w": [
+"Tajikistan",
+"Netherlands",
+"Egypt"
+]
+},
+{
+"date": "2026-12-08",
+"cat": "Sports",
+"head": "Esha Singh named ISSF Women's Pistol Shooter of the Year",
+"sum": "Hyderabad's Esha Singh, 21, won the International Shooting Sport Federation's Women's Pistol Shooter of the Year award after a season that included a senior world record in the 25 m pistol final at the Munich World Cup.",
+"facts": [
+"Munich World Cup: gold in 25 m pistol (43 hits, world record) and silver in 10 m air pistol",
+"Also won 25 m pistol gold at the Hangzhou World Cup in July",
+"She is an Asian Games silver medallist"
+],
+"src": "News On AIR",
+"url": "https://newsonair.gov.in/esha-singh-crowned-issf-womens-pistol-shooter-of-the-year/",
+"q": "Esha Singh set a senior world record in which event at the 2026 ISSF World Cup in Munich?",
+"a": "Women's 25 m pistol",
+"w": [
+"Women's 10 m air rifle",
+"Women's 50 m rifle 3 positions",
+"Women's skeet"
+]
+},
+{
+"date": "2026-12-08",
+"cat": "Defence",
+"head": "20th India–Nepal exercise Surya Kiran concludes",
+"sum": "The 20th edition of the India–Nepal joint military exercise Surya Kiran, which began on 25 Nov at the Nepal Army Battle School in Saljhandi, Rupandehi district, ended after about two weeks of training.",
+"facts": [
+"Annual exercise, held alternately in India and Nepal",
+"Focus: jungle warfare, disaster management and humanitarian assistance"
+],
+"src": "News On AIR",
+"url": "https://newsonair.gov.in/india-nepal-joint-military-exercise-suryakiran-concludes/",
+"q": "Surya Kiran is a joint military exercise between India and:",
+"a": "Nepal",
+"w": [
+"Bangladesh",
+"Sri Lanka",
+"Myanmar"
+]
+},
+{
+"date": "2026-12-07",
+"cat": "Science",
+"head": "First pictures from NASA's Roman Space Telescope",
+"sum": "NASA released the first pictures from the Nancy Grace Roman Space Telescope, a wide-field infrared observatory launched on 30 Aug 2026 aboard a SpaceX Falcon Heavy from the Kennedy Space Center.",
+"facts": [
+"Named after Nancy Grace Roman, NASA's first chief astronomer",
+"Main goals: dark energy, exoplanets and mapping large areas of the sky"
+],
+"src": "NASA",
+"url": "https://www.nasa.gov/event/nancy-grace-roman-space-telescope/",
+"q": "NASA's Roman Space Telescope was launched in August 2026 aboard:",
+"a": "SpaceX Falcon Heavy",
+"w": [
+"Ariane 6",
+"Space Launch System",
+"Vulcan Centaur"
+]
+},
+{
+"date": "2026-12-06",
+"cat": "Sports",
+"head": "India win all 10 Greco-Roman golds at Commonwealth Wrestling Championships",
+"sum": "India swept all ten senior Greco-Roman gold medals at the Commonwealth Wrestling Championships in Polokwane, South Africa, finishing the discipline with 19 medals.",
+"facts": [
+"Venue: Polokwane, South Africa",
+"Gold medallists included Sunil Kumar and Nitesh Siwach"
+],
+"src": "UNI",
+"url": "https://www.uniindia.com/sports/sports-wrestling-india-greco-roman-golds/268318",
+"q": "The 2026 Commonwealth Wrestling Championships were held in:",
+"a": "Polokwane, South Africa",
+"w": [
+"Glasgow, Scotland",
+"Durban, South Africa",
+"Auckland, New Zealand"
+]
+},
+{
+"date": "2026-12-05",
+"cat": "Sports",
+"head": "Gagan Narang elected president of the Indian Olympic Association",
+"sum": "Olympic bronze medallist shooter Gagan Narang was elected unopposed as president of the Indian Olympic Association for 2026–2030, taking over from P. T. Usha. Long jumper Anju Bobby George was elected a vice-president.",
+"facts": [
+"Narang won bronze in the 10 m air rifle at London 2012",
+"First Olympic medallist to head the IOA",
+"Term: 2026–2030"
+],
+"src": "Onmanorama",
+"url": "https://www.onmanorama.com/sports/other-sports/2026/12/06/gagan-narang-takes-over-as-president.html",
+"q": "Who was elected President of the Indian Olympic Association in December 2026?",
+"a": "Gagan Narang",
+"w": [
+"P. T. Usha",
+"Abhinav Bindra",
+"Anju Bobby George"
+]
+},
+{
+"date": "2026-12-05",
+"cat": "Economy",
+"head": "Forex reserves at $699.39 billion",
+"sum": "India's foreign exchange reserves fell by about $1.5 billion to $699.39 billion in the week ended 27 Nov, the RBI said. Reserves had hit an all-time high of $785.71 billion in the week ended 4 Sep 2026.",
+"facts": [
+"Foreign currency assets: about $585 billion",
+"Gold reserves: about $91.2 billion",
+"Data is published weekly by the RBI"
+],
+"src": "News On AIR",
+"url": "https://newsonair.gov.in/indias-forex-reserves-stand-at-699-39-billion-dollars/",
+"q": "India's forex reserves reached an all-time high in the week ended 4 Sep 2026 of about:",
+"a": "$785.7 billion",
+"w": [
+"$704.9 billion",
+"$699.4 billion",
+"$650.2 billion"
+]
+},
+{
 "date": "2026-12-04",
 "cat": "Economy",
 "head": "RBI raises repo rate by 50 bps to 6.00%",
@@ -62,14 +257,16 @@
 {
 "date": "2026-12-03",
 "cat": "Polity",
-"head": "Parliament passes Constitution (132nd Amendment) and Delimitation (Second) Bills",
-"sum": "The Rajya Sabha approved the Constitution (132nd Amendment) Bill, the Delimitation (Second) Bill and the Government of Union Territories (Amendment) Second Bill on 3 Dec, completing their passage. The Monsoon Session had resumed on 30 Nov.",
+"head": "Parliament passes the delimitation and women's reservation package",
+"sum": "The Rajya Sabha approved the Constitution (132nd Amendment) Bill, the Delimitation (Second) Bill and the Government of Union Territories (Amendment) Second Bill by 177 votes to 65, after the Lok Sabha passed them 363 to 166 on 1 Dec in a special session. The package now needs ratification by at least half the states.",
 "facts": [
-"Delimitation (Second) Bill requires the government to set up a Delimitation Commission",
-"Delimitation is linked to the proposed 33% reservation for women"
+"Maximum strength of the Lok Sabha goes up from 550 to 850 seats",
+"Delimitation will use the 2011 Census; each state's share of seats is frozen until 2051",
+"One-third of seats reserved for women, for 15 years",
+"An earlier attempt, the 131st Amendment Bill, failed in the Lok Sabha on 17 Apr 2026"
 ],
 "src": "PRS India",
-"url": "https://prsindia.org/policy/monthly-policy-review/november-2026",
+"url": "https://prsindia.org/billtrack/the-delimitation-second-bill-2026",
 "q": "The Delimitation (Second) Bill, 2026 requires the government to constitute a:",
 "a": "Delimitation Commission",
 "w": [
@@ -148,6 +345,66 @@
 "url": "https://c4scourses.in/current-affairs/daily-current-affairs-dca-02-december-2026/"
 },
 {
+"date": "2026-12-02",
+"cat": "Appointments",
+"head": "Jagannath Nayak takes charge as DRDO chairman",
+"sum": "Missile scientist Jagannath Nayak, who headed DRDO's missiles and strategic systems cluster, took over as chairman of the Defence Research and Development Organisation after approval by the Appointments Committee of the Cabinet. The post had been vacant since May.",
+"facts": [
+"Succeeded Samir V. Kamat",
+"The post of Secretary, Department of Defence R&D has been kept separate: Defence Secretary Rajesh Kumar Singh holds it till 31 Oct 2027",
+"DRDO works under the Ministry of Defence; set up in 1958"
+],
+"src": "Drishti IAS",
+"url": "https://www.drishtiias.com/state-pcs-current-affairs/dr-jagannath-nayak-appointed-new-drdo-chairman",
+"q": "Who became chairman of DRDO in December 2026?",
+"a": "Jagannath Nayak",
+"w": [
+"Samir V. Kamat",
+"G. Satheesh Reddy",
+"Rajesh Kumar Singh"
+]
+},
+{
+"date": "2026-12-02",
+"cat": "Science",
+"head": "K. VijayRaghavan becomes the Royal Society's first Indian Foreign Secretary",
+"sum": "Former Principal Scientific Adviser K. VijayRaghavan was appointed Foreign Secretary and a vice-president of the UK's Royal Society, the first Indian in the role and the first to hold it while based outside the UK, from Bengaluru.",
+"facts": [
+"He was India's Principal Scientific Adviser from 2018 to 2022",
+"Elected a Fellow of the Royal Society in 2012",
+"The Royal Society, founded in 1660, is the UK's national academy of sciences"
+],
+"src": "ThePrint",
+"url": "https://theprint.in/feature/former-psa-vijayraghavan-first-indian-royal-societys-foreign-secretary/3115594/",
+"q": "K. VijayRaghavan became the first Indian Foreign Secretary of:",
+"a": "The Royal Society (UK)",
+"w": [
+"The Royal Institution",
+"The British Academy",
+"The Linnean Society"
+]
+},
+{
+"date": "2026-11-22",
+"cat": "Environment",
+"head": "COP31 in Antalya ends without the 'Antalya Pact'",
+"sum": "The UN climate conference COP31 in Antalya, Türkiye, co-hosted by Türkiye and Australia, closed without adopting its main political decision after disputes over a fossil-fuel phase-out and climate finance. Only procedural decisions on adaptation, finance and carbon markets were agreed.",
+"facts": [
+"COP = Conference of the Parties to the UNFCCC",
+"COP32 will be held in Addis Ababa, Ethiopia, in November 2027",
+"COP30 was held in Belém, Brazil (2025)"
+],
+"src": "IISD",
+"url": "https://www.iisd.org/articles/statement/cop31-ends-without-antalya-pact-time-rebuild-trust",
+"q": "Where will COP32 be held in 2027?",
+"a": "Addis Ababa, Ethiopia",
+"w": [
+"Belém, Brazil",
+"Antalya, Türkiye",
+"Nairobi, Kenya"
+]
+},
+{
 "date": "2026-11-20",
 "cat": "World",
 "head": "UN still hasn't picked its next Secretary-General",
@@ -165,6 +422,70 @@
 "Article 23",
 "Article 108"
 ]
+},
+{
+"date": "2026-11-12",
+"cat": "Economy",
+"head": "Retail inflation rises to 6.09% in October",
+"sum": "CPI inflation rose to 6.09% in October 2026 from 5.54% in September, crossing the RBI's 6% upper tolerance limit for the first time under the new CPI series. Food inflation rose to 8.94%.",
+"facts": [
+"Rural inflation 6.63%, urban 5.41%",
+"New CPI series has 2024 as its base year; released by MoSPI",
+"RBI's target: 4% CPI inflation, with a band of 2% to 6%"
+],
+"src": "MoSPI",
+"url": "https://www.mospi.gov.in/uploads/latestreleasesfiles/1794480048335-Press%20Release%20of%20CPI%20for%20October%202026%20.pdf",
+"q": "India's CPI (retail) inflation for October 2026 was:",
+"a": "6.09%",
+"w": [
+"5.54%",
+"4.25%",
+"7.12%"
+]
+}
+],
+"glance": [
+{
+"k": "Repo rate",
+"v": "6.00%",
+"d": "Raised 50 bps on 4 Dec 2026",
+"src": "RBI",
+"url": "https://www.rbi.org.in/scripts/FS_PressRelease.aspx?fn=2752&prid=64116"
+},
+{
+"k": "CPI inflation",
+"v": "6.09%",
+"d": "October 2026; RBI band is 2–6%",
+"src": "MoSPI",
+"url": "https://www.mospi.gov.in/uploads/latestreleasesfiles/1794480048335-Press%20Release%20of%20CPI%20for%20October%202026%20.pdf"
+},
+{
+"k": "GDP growth",
+"v": "7.9%",
+"d": "Q2 2026-27 (Jul–Sep)",
+"src": "News On AIR",
+"url": "https://newsonair.gov.in/rbi-to-announce-its-bi-monthly-monetary-policy-this-morning/"
+},
+{
+"k": "Forex reserves",
+"v": "$699.39 bn",
+"d": "Week ended 27 Nov 2026",
+"src": "News On AIR",
+"url": "https://newsonair.gov.in/indias-forex-reserves-stand-at-699-39-billion-dollars/"
+},
+{
+"k": "Services growth",
+"v": "8.6%",
+"d": "September 2026, first Index of Services Production",
+"src": "AffairsCloud",
+"url": "https://affairscloud.com/?p=337577"
+},
+{
+"k": "HDI rank",
+"v": "127th",
+"d": "UNDP HDR 2026; first time in 'High' category",
+"src": "AffairsCloud",
+"url": "https://affairscloud.com/?p=337577"
 }
 ]
 }

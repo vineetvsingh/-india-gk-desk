@@ -150,8 +150,34 @@ td.nt{color:var(--mut);font-size:15px}
 .rev li{padding:11px 0;border-top:1px solid var(--line);display:grid;gap:2px}
 .rev .y{color:var(--sat)}.rev .c{color:var(--gr);font-weight:600}
 
+/* side rail on the news page, progress panel on the quiz page */
+.withrail{display:grid;grid-template-columns:minmax(0,1fr) 290px;gap:24px 48px;align-items:start}
+.withrail>.railmain{grid-column:1;grid-row:1}
+.withrail>.rail{grid-column:2;grid-row:1;position:sticky;top:66px;display:grid;gap:16px}
+.card{background:var(--pan);border-radius:14px;padding:18px 20px}
+.card h2{font-size:21px;margin-bottom:10px}
+.nums{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:0}
+.nums div{display:flex;flex-direction:column;gap:2px}
+.nums dt{order:2;font-size:14px;font-weight:600}
+.nums dd{margin:0}
+.nums .v{order:1;font-weight:800;font-stretch:78%;font-size:28px;line-height:1.05}
+.nums .s{order:3;font-size:13px;color:var(--mut);line-height:1.3}
+.nums a{color:inherit;text-decoration-color:var(--line)}
+.mini{list-style:none;margin:0;padding:0}
+.mini li{display:grid;grid-template-columns:64px minmax(0,1fr);gap:10px;padding:8px 0;border-top:1px solid var(--line);font-size:15px;line-height:1.35}
+.mini li:first-child{border-top:0;padding-top:0}
+.mini b{font-weight:700;font-stretch:82%;color:var(--sat)}
+.mini small{display:block;color:var(--mut);font-size:13px}
+.mini .today b{color:var(--gr)}
+.more{display:inline-block;margin-top:10px;font-size:15px;font-weight:600}
+.prog{width:100%;font-size:15px}
+.prog td{padding:7px 8px 7px 0}.prog td+td{text-align:right;color:var(--mut);white-space:nowrap}
+td.nw{white-space:nowrap}
+.sec .intro{color:var(--mut);margin:8px 0 0;font-size:15px}
+@media(max-width:960px){.withrail{grid-template-columns:1fr}.withrail>.rail,.withrail>.railmain{grid-column:1;grid-row:auto}.withrail>.rail{position:static}}
+
 @media print{
-  nav,.bar,.theme,.tick,.acts,.keys,.reveal{display:none!important}
+  nav,.bar,.theme,.tick,.acts,.keys,.reveal,.rail,.seg{display:none!important}
   .mast{padding:0 0 10px;box-shadow:none;border-top-width:3px}
   main.wrap{padding-block:10px}body{font-size:12pt}a{color:inherit;text-decoration:none}
   .it,.tl li,tr{break-inside:avoid}.try{display:none}
@@ -167,11 +193,14 @@ td.nt{color:var(--mut);font-size:15px}
     <button class="theme" id="theme" type="button">Theme: auto</button></div>
 </div></header>
 <nav aria-label="Sections"><div class="wrap">
-  <a href="#news">Daily news</a><a href="#whos-who">Who's who</a><a href="#changes">2026 changes</a><a href="#quiz">Quiz</a>
+  <a href="#news">News</a><a href="#whos-who">Who's who</a><a href="#changes">Changes</a><a href="#static">Static GK</a><a href="#quiz">Quiz</a>
 </div></nav>
 
 <main class="wrap">
 <section class="view" id="v-news" aria-label="Daily news">
+ <div class="withrail">
+ <aside class="rail" id="rail" aria-label="At a glance"></aside>
+ <div class="railmain">
   <div class="seg" id="seg" role="group" aria-label="Kind of news" hidden>
     <button type="button" data-nm="live" aria-pressed="false">Live headlines</button>
     <button type="button" data-nm="notes" aria-pressed="true">Exam notes</button>
@@ -194,6 +223,8 @@ td.nt{color:var(--mut);font-size:15px}
     <div class="bar" id="lcatbar"></div>
     <div id="livelist"></div>
   </div>
+ </div>
+ </div>
 </section>
 
 <section class="view" id="v-whos-who" aria-label="Who's who" hidden>
@@ -222,10 +253,24 @@ td.nt{color:var(--mut);font-size:15px}
   </div>
 </section>
 
+<section class="view" id="v-static" aria-label="Static GK" hidden>
+  <div class="bar">
+    <input class="search" id="sq" type="search" placeholder="Search static GK" aria-label="Search static GK">
+    <span class="count" id="scount" aria-live="polite"></span>
+  </div>
+  <div class="bar" id="stbar"></div>
+  <div id="static"><p class="empty">Loading…</p></div>
+</section>
+
 <section class="view" id="v-quiz" aria-label="Quiz" hidden>
-  <div class="bar" id="qbar"></div>
-  <div class="bar" id="lenbar"></div>
-  <div class="qz" id="qz"><p>Loading questions…</p></div>
+ <div class="withrail">
+  <div class="railmain">
+    <div class="bar" id="qbar"></div>
+    <div class="bar" id="lenbar"></div>
+    <div class="qz" id="qz"><p>Loading questions…</p></div>
+  </div>
+  <aside class="rail" id="qside" aria-label="Your progress"></aside>
+ </div>
 </section>
 </main>
 
@@ -257,9 +302,9 @@ const themes=['auto','light','dark'];let theme=store.get('gk-theme','auto');if(!
 function paintTheme(){if(theme==='auto')delete document.documentElement.dataset.theme;else document.documentElement.dataset.theme=theme;$('#theme').textContent='Theme: '+theme}
 $('#theme').addEventListener('click',()=>{theme=themes[(themes.indexOf(theme)+1)%3];store.set('gk-theme',theme);paintTheme()});paintTheme();
 
-let P=null,N=null,cat='All',sec='all';
+let P=null,N=null,S={sections:[]},cat='All',sec='all',ssec='all';
 
-const views=['news','whos-who','changes','quiz'];
+const views=['news','whos-who','changes','static','quiz'];
 const view=()=>{const h=location.hash.slice(1);return views.includes(h)?h:'news'};
 function route(){
   const v=view();
@@ -337,6 +382,47 @@ $('#seg').addEventListener('click',e=>{const b=e.target.closest('[data-nm]');if(
 $('#lcatbar').addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(!b)return;lcat=b.dataset.c;renderLive()});
 $('#lq').addEventListener('input',renderLive);
 
+/* ---------- at-a-glance rail ---------- */
+const MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+function nextDays(n){
+  const days=S.sections.find(s=>s.id==='days');if(!days)return[];
+  const t=parse(today);
+  return days.rows.map(r=>{const [d,m]=r[0].split(' ');const mi=MON.indexOf(m);if(mi<0)return null;
+    let when=new Date(t.getFullYear(),mi,+d);if(when<t)when=new Date(t.getFullYear()+1,mi,+d);
+    return {r,gap:Math.round((when-t)/864e5)}}).filter(Boolean).sort((a,b)=>a.gap-b.gap).slice(0,n);
+}
+function renderRail(){
+  let h='';
+  if(N.glance&&N.glance.length)h+=`<section class="card"><h2>Key numbers</h2><dl class="nums">${N.glance.map(g=>`<div><dt>${esc(g.k)}</dt><dd class="v">${/^https?:\/\//.test(g.url||'')?`<a href="${esc(g.url)}" target="_blank" rel="noopener">${esc(g.v)}</a>`:esc(g.v)}</dd><dd class="s">${esc(g.d)}</dd></div>`).join('')}</dl></section>`;
+  const nd=nextDays(6);
+  if(nd.length)h+=`<section class="card"><h2>Days coming up</h2><ul class="mini">${nd.map(({r,gap})=>`<li${gap===0?' class="today"':''}><b>${esc(r[0])}</b><span>${esc(r[1])}<small>${gap===0?'Today':gap===1?'Tomorrow':'In '+gap+' days'}${r[2]?', '+esc(r[2]):''}</small></span></li>`).join('')}</ul><a class="more" href="#static" data-go="days">All important days</a></section>`;
+  const up=(P.upcoming||[]).slice(0,4);
+  if(up.length)h+=`<section class="card"><h2>Coming up</h2><ul class="mini">${up.map(u=>`<li><b>${esc(u.d.replace(/ 20\d\d$/,''))}</b><span>${esc(u.t)}</span></li>`).join('')}</ul><a class="more" href="#changes">See every date</a></section>`;
+  $('#rail').innerHTML=h;
+}
+$('#rail').addEventListener('click',e=>{const a=e.target.closest('[data-go]');if(a){ssec=a.dataset.go;$('#sq').value='';renderStatic()}});
+
+/* ---------- static GK ---------- */
+function renderStatic(){
+  const term=$('#sq').value.trim().toLowerCase();
+  const all=S.sections.reduce((n,s)=>n+s.rows.length,0);
+  $('#stbar').innerHTML=[{id:'all',title:'All',rows:{length:all}},...S.sections].map(s=>`<button class="chip" type="button" data-s="${esc(s.id)}" aria-pressed="${s.id===ssec}">${esc(s.title)}<span class="n">${s.rows.length}</span></button>`).join('');
+  let out='',shown=0;
+  for(const s of S.sections){
+    if(ssec!=='all'&&s.id!==ssec)continue;
+    const words=term.split(/\s+/).filter(Boolean),title=(s.title+' '+s.cols.join(' ')).toLowerCase();
+    const rows=s.rows.filter(r=>{const hay=title+' '+r.join(' ').toLowerCase();return words.every(w=>hay.includes(w))});
+    if(!rows.length)continue;shown+=rows.length;
+    out+=`<div class="sec" id="st-${esc(s.id)}"><h2>${esc(s.title)}</h2>${s.intro?`<p class="intro">${esc(s.intro)}</p>`:''}<table class="stack"><thead><tr>${s.cols.map(c=>`<th>${esc(c)}</th>`).join('')}</tr></thead><tbody>${
+      rows.map(r=>`<tr>${s.cols.map((_,i)=>`<td class="${i===0?'nm':i===s.cols.length-1&&s.cols.length>2?'nt':''}${String(r[i]??'').length<=12?' nw':''}">${words.length>1?esc(r[i]??''):hl(r[i]??'',term)}</td>`).join('')}</tr>`).join('')
+    }</tbody></table></div>`;
+  }
+  $('#scount').textContent=shown===all?`${all} facts`:`Showing ${shown} of ${all}`;
+  $('#static').innerHTML=out||(S.sections.length?'<p class="empty">Nothing matches. Try a shorter search or pick “All”.</p>':'<p class="empty">The Static GK file did not load. Reload the page to try again.</p>');
+}
+$('#sq').addEventListener('input',renderStatic);
+$('#stbar').addEventListener('click',e=>{const b=e.target.closest('[data-s]');if(!b)return;ssec=b.dataset.s;renderStatic()});
+
 /* ---------- who's who ---------- */
 function renderPeople(){
   const term=$('#q').value.trim().toLowerCase(),onlyNew=pressed($('#onlynew')),hide=pressed($('#hidenames'));
@@ -371,7 +457,7 @@ function renderChanges(){
 $('#newest').addEventListener('click',e=>{toggle(e.currentTarget);renderChanges()});
 
 /* ---------- quiz ---------- */
-const sets=['All','People','News','New in 2026','Missed'],lens=[[10,'10 questions'],[20,'20 questions'],[0,'Whole set']];
+const sets=['All','People','News','Static GK','New in 2026','Missed'],lens=[[10,'10 questions'],[20,'20 questions'],[0,'Whole set']];
 let qset='All',qlen=10,quiz=[],res=[],misses=[],qi=0,answered=false;
 const missed=new Set(store.get('gk-missed',[]));
 /* Each chief minister can be asked two ways (state to name, name to state). A normal round
@@ -388,6 +474,15 @@ function pool(both){
       if(flip)qs.push({id:`r|${s.id}|${r.post}`,kind:'People',ask:'Chief Minister of which state or UT?',q:r.name,a:r.post,w:shuffle(posts.filter(p=>p!==r.post)).slice(0,3),tag:s.title,new:!!r.new,why});
     }
   }
+  for(const s of S.sections){
+    if(!s.quiz)continue;const a=s.quiz.a;
+    for(const r of s.rows){
+      const ans=r[a];if(!ans)continue;
+      const w=shuffle([...new Set(s.rows.map(x=>x[a]))].filter(v=>v&&v!==ans)).slice(0,3);if(w.length<3)continue;
+      const q=s.quiz.q.replace(/\{(\d)\}/g,(_,n)=>r[+n]??'');
+      qs.push({id:`s|${s.id}|${r[0]}`,kind:'Static GK',ask:'',q,a:ans,w,tag:'Static GK, '+s.title,why:s.cols.map((c,i)=>r[i]?c+': '+r[i]:'').filter(Boolean).join('. ')+'.'});
+    }
+  }
   for(const i of N.items)if(i.q&&i.a&&Array.isArray(i.w)&&i.w.length)qs.push({id:`n|${i.date}|${i.head}`,kind:'News',ask:'',q:i.q,a:i.a,w:i.w.slice(0,3),tag:'News, '+fmt(i.date),why:i.sum});
   return qs;
 }
@@ -398,7 +493,14 @@ function startQuiz(list){
   quiz.forEach(x=>x.opts=shuffle([x.a,...x.w]));
   res=[];misses=[];qi=0;showQ();
 }
+function renderQSide(){
+  const all=pool(true),best=store.get('gk-best-pct',{});
+  const n=m=>m==='All'?all.length:m==='Missed'?missed.size:m==='New in 2026'?all.filter(x=>x.new).length:all.filter(x=>x.kind===m).length;
+  $('#qside').innerHTML=`<section class="card"><h2>Your progress</h2><table class="prog"><tbody>${sets.map(m=>`<tr><td>${esc(m)}</td><td>${n(m)} q</td><td>${best[m]!=null?'Best '+best[m]+'%':'Not tried'}</td></tr>`).join('')}</tbody></table><a class="more" href="#static">Revise with Static GK</a></section>
+  <section class="card"><h2>How the quiz works</h2><ul class="mini"><li><b>Sets</b><span>Pick a set above. Each round draws questions at random.</span></li><li><b>Missed</b><span>Wrong answers wait in Missed until you get them right.</span></li><li><b>Keys</b><span>1 to 4 or A to D to answer, Enter for the next question.</span></li></ul></section>`;
+}
 function showQ(){
+  renderQSide();
   $('#qbar').innerHTML=sets.map(m=>`<button class="chip" type="button" data-m="${m}" aria-pressed="${m===qset}">${m}${m==='Missed'?`<span class="n">${missed.size}</span>`:''}</button>`).join('');
   $('#lenbar').innerHTML=lens.map(([n,t])=>`<button class="chip" type="button" data-n="${n}" aria-pressed="${n===qlen}">${t}</button>`).join('');
   const box=$('#qz');
@@ -451,9 +553,11 @@ addEventListener('keydown',e=>{
 });
 
 /* ---------- load ---------- */
-Promise.all(['data/people.json','data/news.json'].map(u=>fetch(u,{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(u);return r.json()})))
-.then(([p,n])=>{
-  P=p;N=n;
+const getJSON=u=>fetch(u,{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(u);return r.json()});
+Promise.all([getJSON('data/people.json'),getJSON('data/news.json'),getJSON('data/static.json').catch(()=>({sections:[]}))])
+.then(([p,n,s])=>{
+  P=p;N=n;S=s&&Array.isArray(s.sections)?s:{sections:[]};
+  renderStatic();renderRail();
   paintStamp();renderNews();renderPeople();renderChanges();startQuiz();
   /* Headlines are optional: without data/feed.json the page works as before. An open tab picks up new ones by itself. */
   loadFeed().then(()=>{

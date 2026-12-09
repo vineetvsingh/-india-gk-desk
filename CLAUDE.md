@@ -4,8 +4,9 @@ Static GK study page for Indian competitive exams: who holds India's top posts +
 
 ## Files
 - `index.html` — whole app (HTML/CSS/JS, no build). Loads the two JSON files with `fetch`, so it must be served over HTTP.
-- `data/people.json` — `{checked, sections:[{id,title,source?,rows:[{post,name,since?,note?,new?}]}], changes:[{d,t}], upcoming?:[{d,t}]}`. Section ids: top, cabinet, defence, bureau, cms, world. `new:true` = changed in 2026. `changes` is oldest first. `upcoming` = fixed future dates (retirements, term ends, next MPC), soonest first; delete an entry once its date has passed.
-- `data/news.json` — `{updated, items:[{date:"YYYY-MM-DD",cat,head,sum,facts:[],src,url,q?,a?,w?:[3 wrong options]}]}`. Items with q/a/w become quiz questions and a "Test yourself" line under the story.
+- `data/people.json` — `{checked, sections:[{id,title,source?,rows:[{post,name,since?,note?,new?}]}], changes:[{d,t}], upcoming?:[{d,t}]}`. Section ids: top, cabinet, defence, bureau, bodies (agencies, regulators & sport), cms, world. `new:true` = changed in 2026. `changes` is oldest first. `upcoming` = fixed future dates (retirements, term ends, next MPC), soonest first; delete an entry once its date has passed.
+- `data/news.json` — `{updated, items:[{date:"YYYY-MM-DD",cat,head,sum,facts:[],src,url,q?,a?,w?:[3 wrong options]}]}`. Items with q/a/w become quiz questions and a "Test yourself" line under the story. Optional `glance:[{k,v,d,src,url}]` = the "Key numbers" card (repo rate, CPI, GDP, forex reserves…); keep each value current.
+- `data/static.json` — Static GK tables that rarely change: `{sections:[{id,title,intro?,cols:[],rows:[[...]],quiz?:{q,a}}]}`. `quiz.q` is a template where `{0}`, `{1}`… are row cells and `quiz.a` is the answer column; wrong options come from the same column. Section `days` (`"10 Dec"` style dates) also feeds the "Days coming up" card.
 - `start.bat` — starts the local server and opens the page (Windows).
 - `data/feed.json` — `{updated: ISO time (UTC), items:[{t,cat,head,src,url}]}`. Live headlines, written only by `scripts/update_feed.py`. Never edit it by hand.
 - `scripts/update_feed.py` — pulls headlines from public feeds (News On AIR, RBI, The Hindu, The Indian Express, Google News limited to Indian publishers), keeps the exam-relevant ones for 10 days. Standard library only, no API key. Feed list and topic keywords are at the top of the file.
@@ -26,8 +27,10 @@ python -m http.server 8000
 ## What the page does
 - Daily news has two views. Live headlines: automatic, links out to the source. Exam notes: search, category chips, "Test yourself" per story, "Mark revised" (saved in the browser), "Hide revised".
 - Who's who: search with highlighting, "New in 2026 only", "Hide names" for self-testing.
+- News page side panel: Key numbers (`glance`), Days coming up (Static GK `days`), Coming up (`upcoming`).
+- Static GK: searchable tables (every word must match), one chip per section.
 - 2026 changes: timeline (newest first by default) plus "Coming up" from `upcoming`.
-- Quiz: sets All / People / News / New in 2026 / Missed; rounds of 10, 20 or the whole set; keys 1–4 or A–D; wrong answers go into the Missed set until answered correctly.
+- Quiz: sets All / People / News / Static GK / New in 2026 / Missed; rounds of 10, 20 or the whole set; keys 1–4 or A–D; wrong answers go into the Missed set until answered correctly.
 - Browser storage keys: `gk-theme`, `gk-newsmode`, `gk-read`, `gk-missed`, `gk-best-pct`. A news item is identified by `date|head` and a quiz question by section id + `post`, so renaming those resets that item's saved state.
 
 ## Rules for updates
