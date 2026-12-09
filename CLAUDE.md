@@ -10,11 +10,14 @@ Static GK study page for Indian competitive exams: who holds India's top posts +
 - `start.bat` — starts the local server and opens the page (Windows).
 - `data/feed.json` — `{updated: ISO time (UTC), items:[{t,cat,head,src,url}]}`. Live headlines, written only by `scripts/update_feed.py`. Never edit it by hand.
 - `scripts/update_feed.py` — pulls headlines from public feeds (News On AIR, RBI, The Hindu, The Indian Express, Google News limited to Indian publishers), keeps the exam-relevant ones for 10 days. Standard library only, no API key. Feed list and topic keywords are at the top of the file.
-- `.github/workflows/update.yml` — runs that script every hour on GitHub Actions, commits `data/feed.json` when it changed, and publishes the site to GitHub Pages. Also runs on every push to `main`.
+- `data/checks.json` — `{updated, items:[{kind,msg,…}]}`. The automatic fact check, written only by `scripts/check_facts.py`. Never edit it by hand. Kinds: `post` (a headline since `checked` suggests a new holder or a term change; has `sec`, `post`, `name`, `signal` new/leaving, `head`, `src`, `url`, `t`; `post:"*"` = whole cabinet), `date` (an `upcoming` date has passed; `d`, `t`), `link` (source link answers 404/410; `label`, `url`), `data` (a rule below is broken; `where`).
+- `scripts/check_facts.py` — the fact checker. Matches recent headlines against each post (patterns in `SPECS`; cabinet, CM and world rows are matched by rule), checks dates, order and required fields, and with `--links` fetches every source link. `--no-write` only prints. Standard library only. When a new kind of post is added to `people.json`, add a pattern to `SPECS` if its usual headline wording differs from its name.
+- `.github/workflows/update.yml` — every hour on GitHub Actions runs `update_feed.py` then `check_facts.py` (links once a day, at the 01:23 UTC run, and on every push), commits `data/feed.json` and `data/checks.json` when they changed, and publishes the site to GitHub Pages. Also runs on every push to `main`.
 
 ## How the site stays fresh
 - Live headlines: automatic and free, hourly, via GitHub Actions. Needs no computer and no Claude subscription.
-- Exam notes (`data/news.json`) and who's who (`data/people.json`): only change when the Claude update in `UPDATE_PROMPT.md` is run. The page header shows how old each one is.
+- Fact check: automatic and free, hourly, in the same job. It only flags (on the page and in `data/checks.json`); it never changes the data. A post flag clears when `checked` moves past the headline's date, a date flag when the entry leaves `upcoming`.
+- Exam notes (`data/news.json`) and who's who (`data/people.json`): only change when the Claude update in `UPDATE_PROMPT.md` is run. That update starts by settling every item in `data/checks.json`, then re-checks a rotating part of the site (one people section and one Static GK table a day, plus key numbers, near dates and the newest stories), so everything is re-verified weekly. The page header shows how old each one is.
 - Repository: https://github.com/vineetvsingh/-india-gk-desk (branch `main`). Commits are authored as Vineet Vikram Singh <smashvineer@gmail.com>, with no co-author or AI attribution lines.
 
 ## Run locally
@@ -26,8 +29,8 @@ python -m http.server 8000
 
 ## What the page does
 - Daily news has two views. Live headlines: automatic, links out to the source. Exam notes: search, category chips, "Test yourself" per story, "Mark revised" (saved in the browser), "Hide revised".
-- Who's who: search with highlighting, "New in 2026 only", "Hide names" for self-testing.
-- News page side panel: Key numbers (`glance`), Days coming up (Static GK `days`), Coming up (`upcoming`).
+- Who's who: search with highlighting, "New in 2026 only", "Hide names" for self-testing. A row (or the cabinet heading) flagged by the fact check gets a "May have changed" label linking to the headline.
+- News page side panel: Key numbers (`glance`), May be out of date (`post` and `date` items from `data/checks.json` that still apply), Days coming up (Static GK `days`), Coming up (`upcoming`).
 - Static GK: searchable tables (every word must match), one chip per section.
 - 2026 changes: timeline (newest first by default) plus "Coming up" from `upcoming`.
 - Quiz: sets All / People / News / Static GK / New in 2026 / Missed; rounds of 10, 20 or the whole set; keys 1–4 or A–D; wrong answers go into the Missed set until answered correctly.
@@ -37,5 +40,5 @@ python -m http.server 8000
 - Verify every appointment and news fact with a web search before adding it; cite the source URL.
 - Paraphrase news in your own words; never copy article text.
 - Keep `date` as the event date, set `updated` / `checked` to today (IST).
-- Validate JSON after editing: `python -m json.tool data/news.json > NUL` (PowerShell: `| Out-Null`).
+- Validate JSON after editing: `python -m json.tool data/news.json > NUL` (PowerShell: `| Out-Null`), then `python scripts/check_facts.py --no-write` to see anything still flagged.
 - Daily routine: see `UPDATE_PROMPT.md`.

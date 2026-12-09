@@ -105,6 +105,8 @@ td.nm{font-weight:700}
 td.dt{white-space:nowrap;color:var(--mut);font-size:15px}
 td.nt{color:var(--mut);font-size:15px}
 .new{display:inline-block;margin-left:6px;padding:0 7px;border-radius:5px;background:var(--gr);color:var(--bg);font-size:13px;font-weight:700;white-space:nowrap}
+.chk{display:inline-block;margin-left:6px;padding:0 7px;border:1px solid var(--sa);border-radius:5px;color:var(--sat);font-size:13px;font-weight:700;white-space:nowrap;text-decoration:none}
+.chk:hover{background:var(--sa);color:var(--bg)}
 .reveal{border:1px dashed var(--mut);background:var(--pan);border-radius:6px;padding:2px 12px;min-height:30px;font-size:14px;font-weight:500;color:var(--mut)}
 @media(max-width:600px){table{font-size:15px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-top:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-7em;color:var(--mut);font-size:14px;font-weight:400}.stack td:empty{display:none}}
 
@@ -170,6 +172,13 @@ td.nt{color:var(--mut);font-size:15px}
 .mini small{display:block;color:var(--mut);font-size:13px}
 .mini .today b{color:var(--gr)}
 .more{display:inline-block;margin-top:10px;font-size:15px;font-weight:600}
+.card .lead{font-size:14px;margin:-4px 0 10px}
+.flag{list-style:none;margin:0;padding:0}
+.flag li{padding:9px 0;border-top:1px solid var(--line);font-size:15px;line-height:1.35}
+.flag li:first-child{border-top:0;padding-top:0}
+.flag b{display:block;color:var(--sat);font-weight:700}
+.flag a{color:var(--ink)}
+.flag small{display:block;color:var(--mut);font-size:13px;margin-top:2px}
 .prog{width:100%;font-size:15px}
 .prog td{padding:7px 8px 7px 0}.prog td+td{text-align:right;color:var(--mut);white-space:nowrap}
 td.nw{white-space:nowrap}
@@ -383,6 +392,25 @@ $('#seg').addEventListener('click',e=>{const b=e.target.closest('[data-nm]');if(
 $('#lcatbar').addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(!b)return;lcat=b.dataset.c;renderLive()});
 $('#lq').addEventListener('input',renderLive);
 
+/* ---------- automatic fact check (data/checks.json, written hourly by scripts/check_facts.py) ---------- */
+let C=null;
+/* Only flags that still apply: headlines since the posts were last checked, about the holder this page shows, and dates still listed. */
+function flags(){
+  if(!C||!P)return[];
+  const start=new Date(P.checked+'T00:00:00+05:30'),ups=new Set((P.upcoming||[]).map(u=>u.d+'|'+u.t));
+  const holder=(sid,post)=>P.sections.find(s=>s.id===sid)?.rows.find(r=>r.post===post)?.name;
+  return C.items.filter(i=>i.kind==='post'?new Date(i.t)>=start&&(i.post==='*'||holder(i.sec,i.post)===i.name):i.kind==='date'&&ups.has(i.d+'|'+i.t));
+}
+const extLink=(u,t)=>/^https?:\/\//.test(u||'')?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`:esc(t);
+const chk=f=>!f?'':/^https?:\/\//.test(f.url||'')?`<a class="chk" href="${esc(f.url)}" target="_blank" rel="noopener" title="${esc(f.head+' ('+f.src+')')}">May have changed</a>`:`<span class="chk" title="${esc(f.head)}">May have changed</span>`;
+async function loadChecks(){
+  try{
+    const r=await fetch('data/checks.json',{cache:'no-store'});if(!r.ok)return;
+    const c=await r.json();if(!Array.isArray(c.items)||(C&&C.updated===c.updated))return;
+    C=c;if(P){renderRail();renderPeople()}
+  }catch(e){}
+}
+
 /* ---------- at-a-glance rail ---------- */
 const MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
 /* "14 Dec 2026", "3–5 Feb 2027" or "Nov 2027": the last day it covers, or null if the text has no date */
@@ -398,6 +426,10 @@ function nextDays(n){
 function renderRail(){
   let h='';
   if(N.glance&&N.glance.length)h+=`<section class="card"><h2>Key numbers</h2><dl class="nums">${N.glance.map(g=>`<div><dt>${esc(g.k)}</dt><dd class="v">${/^https?:\/\//.test(g.url||'')?`<a href="${esc(g.url)}" target="_blank" rel="noopener">${esc(g.v)}</a>`:esc(g.v)}</dd><dd class="s">${esc(g.d)}</dd></div>`).join('')}</dl></section>`;
+  const fl=flags();
+  if(fl.length)h+=`<section class="card"><h2>May be out of date</h2><p class="lead">Found automatically in the latest headlines and not yet confirmed. Treat these answers with care until the next update.</p><ul class="flag">${fl.slice(0,8).map(i=>i.kind==='date'
+    ?`<li><b>${esc(i.d)}</b>${esc(i.t)}<small>This date has passed. What happened is not on the page yet.</small></li>`
+    :`<li><b>${esc(i.post==='*'?'Union Cabinet':i.post)}</b>${extLink(i.url,i.head)}<small>${esc(i.src)}, ${esc(fmt(istDay(i.t)))}.${i.name?' This page shows '+esc(i.name)+'.':''}</small></li>`).join('')}</ul></section>`;
   const nd=nextDays(6);
   if(nd.length)h+=`<section class="card"><h2>Days coming up</h2><ul class="mini">${nd.map(({r,gap})=>`<li${gap===0?' class="today"':''}><b>${esc(r[0])}</b><span>${esc(r[1])}<small>${gap===0?'Today':gap===1?'Tomorrow':'In '+gap+' days'}${r[2]?', '+esc(r[2]):''}</small></span></li>`).join('')}</ul><a class="more" href="#static" data-go="days">All important days</a></section>`;
   const up=upcoming().slice(0,4);
@@ -431,19 +463,19 @@ $('#stbar').addEventListener('click',e=>{const b=e.target.closest('[data-s]');if
 function renderPeople(){
   const term=$('#q').value.trim().toLowerCase(),onlyNew=pressed($('#onlynew')),hide=pressed($('#hidenames'));
   $('#secbar').innerHTML=[{id:'all',title:'All',rows:P.sections.flatMap(s=>s.rows)},...P.sections].map(s=>`<button class="chip" type="button" data-s="${esc(s.id)}" aria-pressed="${s.id===sec}">${esc(s.title)}<span class="n">${s.rows.length}</span></button>`).join('');
-  let out='',shown=0,total=0;
+  let html='',shown=0,total=0;const fl=flags().filter(i=>i.kind==='post'),flag=(sid,post)=>fl.find(i=>i.sec===sid&&i.post===post);
   for(const s of P.sections){
     total+=s.rows.length;
     if(sec!=='all'&&s.id!==sec)continue;
     const rows=s.rows.filter(r=>(!onlyNew||r.new)&&(!term||[r.post,r.name,r.note,r.since].join(' ').toLowerCase().includes(term)));
     if(!rows.length)continue;shown+=rows.length;
     const label=s.id==='cms'?'State / UT':s.id==='cabinet'?'Ministry':'Post';
-    out+=`<div class="sec"><h2>${esc(s.title)}${s.source?`<small>${esc(s.source)}</small>`:''}</h2><table class="stack"><thead><tr><th>${label}</th><th>Name</th><th>Since</th><th>Note</th></tr></thead><tbody>${
-      rows.map(r=>`<tr><td>${hl(r.post,term)}</td><td class="nm">${hide?`<button class="reveal" type="button" data-n="${esc(r.name)}">Show name</button>`:hl(r.name,term)}${r.new?'<span class="new">New in 2026</span>':''}</td><td class="dt">${hl(r.since||'',term)}</td><td class="nt">${hide?'':hl(r.note||'',term)}</td></tr>`).join('')
+    html+=`<div class="sec"><h2>${esc(s.title)}${s.source?`<small>${esc(s.source)}</small>`:''}${chk(flag(s.id,'*'))}</h2><table class="stack"><thead><tr><th>${label}</th><th>Name</th><th>Since</th><th>Note</th></tr></thead><tbody>${
+      rows.map(r=>`<tr><td>${hl(r.post,term)}</td><td class="nm">${hide?`<button class="reveal" type="button" data-n="${esc(r.name)}">Show name</button>`:hl(r.name,term)}${r.new?'<span class="new">New in 2026</span>':''}${chk(flag(s.id,r.post))}</td><td class="dt">${hl(r.since||'',term)}</td><td class="nt">${hide?'':hl(r.note||'',term)}</td></tr>`).join('')
     }</tbody></table></div>`;
   }
   $('#pcount').textContent=shown===total?`${total} posts`:`Showing ${shown} of ${total} posts`;
-  $('#people').innerHTML=out||'<p class="empty">Nothing matches. Try a shorter search, or turn off “New in 2026 only”.</p>';
+  $('#people').innerHTML=html||'<p class="empty">Nothing matches. Try a shorter search, or turn off “New in 2026 only”.</p>';
 }
 $('#q').addEventListener('input',renderPeople);
 $('#onlynew').addEventListener('click',e=>{toggle(e.currentTarget);renderPeople()});
@@ -569,8 +601,10 @@ Promise.all([getJSON('data/people.json'),getJSON('data/news.json'),getJSON('data
     const saved=store.get('gk-newsmode',null);
     if(F)setMode(saved==='live'||saved==='notes'?saved:(F.items.length&&daysAgo(N.updated)>1?'live':'notes'));
   });
-  setInterval(loadFeed,6e5);setInterval(paintStamp,6e4);
-  addEventListener('visibilitychange',()=>{if(!document.hidden)loadFeed()});
+  /* The automatic fact check is optional too: without data/checks.json nothing is flagged. */
+  loadChecks();
+  setInterval(()=>{loadFeed();loadChecks()},6e5);setInterval(paintStamp,6e4);
+  addEventListener('visibilitychange',()=>{if(!document.hidden){loadFeed();loadChecks()}});
 }).catch(err=>{
   console.error(err);
   $('#checked').textContent='Data could not load';

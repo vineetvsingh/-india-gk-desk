@@ -1,8 +1,9 @@
 # Keeps the site fresh without anyone's computer or any paid service:
-# every hour it pulls new headlines into data/feed.json, saves them to the
+# every hour it pulls new headlines into data/feed.json, checks the site's facts
+# against them into data/checks.json (scripts/check_facts.py), saves both to the
 # repository if anything changed, and publishes the site to GitHub Pages.
 # It also runs on every push to main, so manual or Claude-made updates to
-# data/news.json and data/people.json go live straight away.
+# data/news.json and data/people.json go live (and get checked) straight away.
 name: Update headlines and publish
 
 on:
@@ -32,23 +33,33 @@ jobs:
         with:
           ref: main   # always the newest main, including on re-runs
 
-      # data/feed.json is machine-made, so if main moved while this ran (another run,
-      # or a manual update), throw the attempt away and redo it on top of the newest main.
-      # A failure here never blocks publishing.
-      - name: Fetch new headlines and save them
+      # data/feed.json and data/checks.json are machine-made, so if main moved while this
+      # ran (another run, or a manual update), throw the attempt away and redo it on top
+      # of the newest main. A failure here never blocks publishing.
+      # Source links are fetched once a day (the 01:23 UTC run, 06:53 IST) and on every
+      # push or manual run; other runs keep the last link results.
+      - name: Fetch new headlines, check the facts, and save both
         run: |
           git config user.name "Vineet Vikram Singh"
           git config user.email "smashvineer@gmail.com"
+          links=""
+          if [ "$GITHUB_EVENT_NAME" != "schedule" ] || [ "$(date -u +%H)" = "01" ]; then links="--links"; fi
           for attempt in 1 2 3; do
             python3 scripts/update_feed.py || true
-            if [ -z "$(git status --porcelain data/feed.json)" ]; then
-              echo "No new headlines."
+            python3 scripts/check_facts.py $links || true
+            feed="$(git status --porcelain data/feed.json)"
+            checks="$(git status --porcelain data/checks.json)"
+            if [ -z "$feed$checks" ]; then
+              echo "No new headlines and no change in the fact check."
               break
             fi
-            git add data/feed.json
-            git commit -q -m "Headlines: $(date -u +'%Y-%m-%d %H:%M') UTC"
+            if [ -z "$checks" ]; then what="Headlines"
+            elif [ -z "$feed" ]; then what="Fact check"
+            else what="Headlines and fact check"; fi
+            git add data/feed.json data/checks.json
+            git commit -q -m "$what: $(date -u +'%Y-%m-%d %H:%M') UTC"
             if git push -q origin HEAD:main; then
-              echo "Saved new headlines."
+              echo "Saved: $what."
               break
             fi
             echo "main moved while this ran; starting again from the newest main."
