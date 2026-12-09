@@ -7,6 +7,14 @@ Static GK study page for Indian competitive exams: who holds India's top posts +
 - `data/people.json` — `{checked, sections:[{id,title,source?,rows:[{post,name,since?,note?,new?}]}], changes:[{d,t}], upcoming?:[{d,t}]}`. Section ids: top, cabinet, defence, bureau, cms, world. `new:true` = changed in 2026. `changes` is oldest first. `upcoming` = fixed future dates (retirements, term ends, next MPC), soonest first; delete an entry once its date has passed.
 - `data/news.json` — `{updated, items:[{date:"YYYY-MM-DD",cat,head,sum,facts:[],src,url,q?,a?,w?:[3 wrong options]}]}`. Items with q/a/w become quiz questions and a "Test yourself" line under the story.
 - `start.bat` — starts the local server and opens the page (Windows).
+- `data/feed.json` — `{updated: ISO time (UTC), items:[{t,cat,head,src,url}]}`. Live headlines, written only by `scripts/update_feed.py`. Never edit it by hand.
+- `scripts/update_feed.py` — pulls headlines from public feeds (News On AIR, RBI, The Hindu, The Indian Express, Google News limited to Indian publishers), keeps the exam-relevant ones for 10 days. Standard library only, no API key. Feed list and topic keywords are at the top of the file.
+- `.github/workflows/update.yml` — runs that script every hour on GitHub Actions, commits `data/feed.json` when it changed, and publishes the site to GitHub Pages. Also runs on every push to `main`.
+
+## How the site stays fresh
+- Live headlines: automatic and free, hourly, via GitHub Actions. Needs no computer and no Claude subscription.
+- Exam notes (`data/news.json`) and who's who (`data/people.json`): only change when the Claude update in `UPDATE_PROMPT.md` is run. The page header shows how old each one is.
+- Repository: https://github.com/vineetvsingh/-india-gk-desk (branch `main`). Commits are authored as Vineet Vikram Singh <smashvineer@gmail.com>, with no co-author or AI attribution lines.
 
 ## Run locally
 Double-click `start.bat`, or:
@@ -16,11 +24,11 @@ python -m http.server 8000
 ```
 
 ## What the page does
-- Daily news: search, category chips, "Test yourself" per story, "Mark revised" (saved in the browser), "Hide revised".
+- Daily news has two views. Live headlines: automatic, links out to the source. Exam notes: search, category chips, "Test yourself" per story, "Mark revised" (saved in the browser), "Hide revised".
 - Who's who: search with highlighting, "New in 2026 only", "Hide names" for self-testing.
 - 2026 changes: timeline (newest first by default) plus "Coming up" from `upcoming`.
 - Quiz: sets All / People / News / New in 2026 / Missed; rounds of 10, 20 or the whole set; keys 1–4 or A–D; wrong answers go into the Missed set until answered correctly.
-- Browser storage keys: `gk-theme`, `gk-read`, `gk-missed`, `gk-best-pct`. A news item is identified by `date|head` and a quiz question by section id + `post`, so renaming those resets that item's saved state.
+- Browser storage keys: `gk-theme`, `gk-newsmode`, `gk-read`, `gk-missed`, `gk-best-pct`. A news item is identified by `date|head` and a quiz question by section id + `post`, so renaming those resets that item's saved state.
 
 ## Rules for updates
 - Verify every appointment and news fact with a web search before adding it; cite the source URL.

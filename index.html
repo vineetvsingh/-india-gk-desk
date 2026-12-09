@@ -63,6 +63,18 @@ main.wrap{padding-block:28px 64px}
 .empty code{background:var(--pan);padding:2px 6px;border-radius:5px;font-size:15px}
 
 /* news */
+.seg{display:inline-flex;border:1px solid var(--ink);border-radius:10px;overflow:hidden;margin:0 0 10px}
+.seg[hidden]{display:none}
+.seg button{border:0;background:var(--bg);padding:9px 18px;min-height:44px;font-weight:600}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.seg button:focus-visible{outline-offset:-4px}
+.heads{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.heads li{display:grid;grid-template-columns:50px minmax(0,1fr);gap:12px}
+.heads .when{color:var(--mut);font-size:15px;font-variant-numeric:tabular-nums;padding-top:3px}
+.heads a{color:var(--ink);font-weight:600;font-size:18px;line-height:1.3;text-decoration:none}
+.heads a:hover{text-decoration:underline}
+.heads small{display:block;font-size:14px;color:var(--mut);margin-top:3px}
+.heads small b{color:var(--sat);font-weight:700;margin-right:8px}
 .day{display:grid;grid-template-columns:150px minmax(0,1fr);gap:8px 28px;padding:22px 0;border-top:2px solid var(--ink)}
 .day h2{font-size:22px}.day h2 small{display:block;font-size:14px;font-weight:500;font-stretch:100%;letter-spacing:0;color:var(--mut);margin-top:4px}
 .items{display:grid;gap:26px}
@@ -151,7 +163,7 @@ td.nt{color:var(--mut);font-size:15px}
 
 <header class="mast"><div class="wrap">
   <div><h1>India GK Desk</h1><p>Who holds India's top posts, and the news that matters for exams</p></div>
-  <div class="stamp"><b id="today">&nbsp;</b><span id="checked">Loading…</span><span id="updated"></span>
+  <div class="stamp"><b id="today">&nbsp;</b><span id="checked">Loading…</span><span id="updated"></span><span id="liveat"></span>
     <button class="theme" id="theme" type="button">Theme: auto</button></div>
 </div></header>
 <nav aria-label="Sections"><div class="wrap">
@@ -160,13 +172,28 @@ td.nt{color:var(--mut);font-size:15px}
 
 <main class="wrap">
 <section class="view" id="v-news" aria-label="Daily news">
-  <div class="bar">
-    <input class="search" id="nq" type="search" placeholder="Search the news" aria-label="Search the news">
-    <button class="chip" id="hideread" type="button" aria-pressed="false">Hide revised</button>
-    <span class="count" id="ncount" aria-live="polite"></span>
+  <div class="seg" id="seg" role="group" aria-label="Kind of news" hidden>
+    <button type="button" data-nm="live" aria-pressed="false">Live headlines</button>
+    <button type="button" data-nm="notes" aria-pressed="true">Exam notes</button>
   </div>
-  <div class="bar" id="catbar"></div>
-  <div id="newslist"><p class="empty">Loading news…</p></div>
+  <p class="lead" id="nlead" hidden></p>
+  <div id="p-notes">
+    <div class="bar">
+      <input class="search" id="nq" type="search" placeholder="Search the exam notes" aria-label="Search the exam notes">
+      <button class="chip" id="hideread" type="button" aria-pressed="false">Hide revised</button>
+      <span class="count" id="ncount" aria-live="polite"></span>
+    </div>
+    <div class="bar" id="catbar"></div>
+    <div id="newslist"><p class="empty">Loading news…</p></div>
+  </div>
+  <div id="p-live" hidden>
+    <div class="bar">
+      <input class="search" id="lq" type="search" placeholder="Search the headlines" aria-label="Search the headlines">
+      <span class="count" id="lcount" aria-live="polite"></span>
+    </div>
+    <div class="bar" id="lcatbar"></div>
+    <div id="livelist"></div>
+  </div>
 </section>
 
 <section class="view" id="v-whos-who" aria-label="Who's who" hidden>
@@ -214,6 +241,9 @@ const IST='Asia/Kolkata';
 const today=new Intl.DateTimeFormat('en-CA',{timeZone:IST,year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
 const daysAgo=s=>Math.round((parse(today)-parse(s))/864e5);
 const ago=s=>{const n=daysAgo(s);return n<=0?'today':n===1?'yesterday':n+' days ago'};
+const istDay=t=>new Intl.DateTimeFormat('en-CA',{timeZone:IST,year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date(t));
+const istTime=t=>new Date(t).toLocaleTimeString('en-GB',{timeZone:IST,hour:'2-digit',minute:'2-digit'});
+const since=t=>{const m=Math.max(0,Math.round((Date.now()-new Date(t))/6e4)),h=Math.round(m/60);return m<1?'just now':m<60?m+' min ago':h<24?h+(h===1?' hour ago':' hours ago'):ago(istDay(t))};
 const reEsc=s=>s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
 const hl=(v,term)=>{v=String(v??'');if(!term)return esc(v);return v.split(new RegExp('('+reEsc(term)+')','ig')).map((p,i)=>i%2?`<mark>${esc(p)}</mark>`:esc(p)).join('')};
 const pressed=b=>b.getAttribute('aria-pressed')==='true';
@@ -265,6 +295,47 @@ $('#newslist').addEventListener('click',e=>{
   read.has(k)?read.delete(k):read.add(k);store.set('gk-read',[...read]);
   const x=b.dataset.x;renderNews();$(`.tick[data-x="${x}"]`)?.focus();
 });
+
+/* ---------- live headlines (data/feed.json, refreshed hourly by GitHub Actions) ---------- */
+let F=null,lcat='All',nmode='notes';
+const leads={live:'Picked up automatically every hour from News On AIR, PIB, RBI, The Hindu and The Indian Express. Headlines only: open one to read the story.',
+  notes:'Stories written up with exam points and a practice question. New ones appear whenever the Claude update runs.'};
+function renderLive(){
+  const term=$('#lq').value.trim().toLowerCase();
+  const counts={};for(const i of F.items)counts[i.cat]=(counts[i.cat]||0)+1;
+  if(lcat!=='All'&&!counts[lcat])lcat='All';
+  const cats=[['All',F.items.length],...Object.entries(counts).sort((a,b)=>a[0].localeCompare(b[0]))];
+  $('#lcatbar').innerHTML=cats.map(([c,n])=>`<button class="chip" type="button" data-c="${esc(c)}" aria-pressed="${c===lcat}">${esc(c)}<span class="n">${n}</span></button>`).join('');
+  const items=F.items.filter(i=>(lcat==='All'||i.cat===lcat)&&(!term||(i.head+' '+i.src+' '+i.cat).toLowerCase().includes(term)));
+  $('#lcount').textContent=items.length===F.items.length?`${items.length} headlines`:`Showing ${items.length} of ${F.items.length}`;
+  const days=[...new Set(items.map(i=>i.d))];
+  $('#livelist').innerHTML=days.length?days.map(d=>`<div class="day"><h2>${esc(fmt(d))}<small>${esc(wk(d))}, ${esc(ago(d))}</small></h2><ul class="heads">${
+    items.filter(i=>i.d===d).map(i=>`<li><span class="when">${esc(i.h)}</span><div>${/^https?:\/\//.test(i.url)?`<a href="${esc(i.url)}" target="_blank" rel="noopener">${hl(i.head,term)}</a>`:hl(i.head,term)}<small><b>${esc(i.cat)}</b>${esc(i.src)}</small></div></li>`).join('')
+  }</ul></div>`).join(''):'<p class="empty">No headlines match. Clear the search or pick another topic.</p>';
+}
+function setMode(m,save){
+  nmode=m;if(save)store.set('gk-newsmode',m);
+  document.querySelectorAll('#seg button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.nm===m)));
+  $('#p-notes').hidden=m!=='notes';$('#p-live').hidden=m!=='live';$('#nlead').textContent=leads[m];
+}
+function paintStamp(){
+  if(!P)return;
+  const c=$('#checked'),pd=daysAgo(P.checked);c.textContent='Posts checked '+fmt(P.checked)+(pd>1?', '+ago(P.checked):'');c.classList.toggle('stale',pd>14);
+  const u=$('#updated');u.textContent='Exam notes updated '+ago(N.updated);u.classList.toggle('stale',daysAgo(N.updated)>1);
+  const l=$('#liveat');l.textContent=F?'Headlines updated '+since(F.updated):'';l.classList.toggle('stale',!!F&&Date.now()-new Date(F.updated)>864e5);
+}
+async function loadFeed(){
+  try{
+    const r=await fetch('data/feed.json',{cache:'no-store'});if(!r.ok)return;
+    const f=await r.json();if(!Array.isArray(f.items)||(F&&F.updated===f.updated))return;
+    f.items=f.items.filter(i=>i&&i.head&&!isNaN(new Date(i.t)));
+    f.items.forEach(i=>{i.d=istDay(i.t);i.h=istTime(i.t)});
+    F=f;$('#seg').hidden=false;$('#nlead').hidden=false;renderLive();paintStamp();
+  }catch(e){}
+}
+$('#seg').addEventListener('click',e=>{const b=e.target.closest('[data-nm]');if(b)setMode(b.dataset.nm,true)});
+$('#lcatbar').addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(!b)return;lcat=b.dataset.c;renderLive()});
+$('#lq').addEventListener('input',renderLive);
 
 /* ---------- who's who ---------- */
 function renderPeople(){
@@ -383,9 +454,14 @@ addEventListener('keydown',e=>{
 Promise.all(['data/people.json','data/news.json'].map(u=>fetch(u,{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(u);return r.json()})))
 .then(([p,n])=>{
   P=p;N=n;
-  $('#checked').textContent='Posts checked '+fmt(P.checked);
-  const u=$('#updated');u.textContent='News updated '+ago(N.updated);u.classList.toggle('stale',daysAgo(N.updated)>1);
-  renderNews();renderPeople();renderChanges();startQuiz();
+  paintStamp();renderNews();renderPeople();renderChanges();startQuiz();
+  /* Headlines are optional: without data/feed.json the page works as before. An open tab picks up new ones by itself. */
+  loadFeed().then(()=>{
+    const saved=store.get('gk-newsmode',null);
+    if(F)setMode(saved==='live'||saved==='notes'?saved:(F.items.length&&daysAgo(N.updated)>1?'live':'notes'));
+  });
+  setInterval(loadFeed,6e5);setInterval(paintStamp,6e4);
+  addEventListener('visibilitychange',()=>{if(!document.hidden)loadFeed()});
 }).catch(err=>{
   console.error(err);
   $('#checked').textContent='Data could not load';

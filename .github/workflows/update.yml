@@ -1,0 +1,59 @@
+# Keeps the site fresh without anyone's computer or any paid service:
+# every hour it pulls new headlines into data/feed.json, saves them to the
+# repository if anything changed, and publishes the site to GitHub Pages.
+# It also runs on every push to main, so manual or Claude-made updates to
+# data/news.json and data/people.json go live straight away.
+name: Update headlines and publish
+
+on:
+  schedule:
+    - cron: "23 * * * *"   # every hour, at 23 minutes past (UTC)
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: update-and-publish
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch new headlines
+        run: python3 scripts/update_feed.py
+
+      - name: Save new headlines to the repository
+        run: |
+          if [ -n "$(git status --porcelain data/feed.json)" ]; then
+            git config user.name "Vineet Vikram Singh"
+            git config user.email "smashvineer@gmail.com"
+            git add data/feed.json
+            git commit -m "Headlines: $(date -u +'%Y-%m-%d %H:%M') UTC"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          else
+            echo "No new headlines."
+          fi
+
+      - name: Collect the site files
+        run: |
+          mkdir _site
+          cp -r index.html data _site/
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deploy
+        uses: actions/deploy-pages@v4
