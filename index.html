@@ -153,7 +153,7 @@ td.nt{color:var(--mut);font-size:15px}
 /* side rail on the news page, progress panel on the quiz page */
 .withrail{display:grid;grid-template-columns:minmax(0,1fr) 290px;gap:24px 48px;align-items:start}
 .withrail>.railmain{grid-column:1;grid-row:1}
-.withrail>.rail{grid-column:2;grid-row:1;position:sticky;top:66px;display:grid;gap:16px}
+.withrail>.rail{grid-column:2;grid-row:1;position:sticky;top:66px;display:grid;gap:16px;max-height:calc(100vh - 80px);max-height:calc(100dvh - 80px);overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;border-radius:14px}
 .card{background:var(--pan);border-radius:14px;padding:18px 20px}
 .card h2{font-size:21px;margin-bottom:10px}
 .nums{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:0}
@@ -174,7 +174,8 @@ td.nt{color:var(--mut);font-size:15px}
 .prog td{padding:7px 8px 7px 0}.prog td+td{text-align:right;color:var(--mut);white-space:nowrap}
 td.nw{white-space:nowrap}
 .sec .intro{color:var(--mut);margin:8px 0 0;font-size:15px}
-@media(max-width:960px){.withrail{grid-template-columns:1fr}.withrail>.rail,.withrail>.railmain{grid-column:1;grid-row:auto}.withrail>.rail{position:static}}
+@media(max-width:960px){.withrail{grid-template-columns:1fr}.withrail>.rail,.withrail>.railmain{grid-column:1;grid-row:auto}.withrail>.rail{position:static;max-height:none;overflow:visible}
+  #rail{display:contents}#rail>.card{order:2}#rail>.card:first-child{order:0}#v-news .railmain{order:1}}
 
 @media print{
   nav,.bar,.theme,.tick,.acts,.keys,.reveal,.rail,.seg{display:none!important}
@@ -290,7 +291,7 @@ const istDay=t=>new Intl.DateTimeFormat('en-CA',{timeZone:IST,year:'numeric',mon
 const istTime=t=>new Date(t).toLocaleTimeString('en-GB',{timeZone:IST,hour:'2-digit',minute:'2-digit'});
 const since=t=>{const m=Math.max(0,Math.round((Date.now()-new Date(t))/6e4)),h=Math.round(m/60);return m<1?'just now':m<60?m+' min ago':h<24?h+(h===1?' hour ago':' hours ago'):ago(istDay(t))};
 const reEsc=s=>s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
-const hl=(v,term)=>{v=String(v??'');if(!term)return esc(v);return v.split(new RegExp('('+reEsc(term)+')','ig')).map((p,i)=>i%2?`<mark>${esc(p)}</mark>`:esc(p)).join('')};
+const hl=(v,term)=>{v=String(v??'');const w=String(term||'').split(/\s+/).filter(Boolean).sort((a,b)=>b.length-a.length);if(!w.length)return esc(v);return v.split(new RegExp('('+w.map(reEsc).join('|')+')','ig')).map((p,i)=>i%2?`<mark>${esc(p)}</mark>`:esc(p)).join('')};
 const pressed=b=>b.getAttribute('aria-pressed')==='true';
 const toggle=b=>b.setAttribute('aria-pressed',String(!pressed(b)));
 const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
@@ -311,7 +312,7 @@ function route(){
   for(const x of views)$('#v-'+x).hidden=x!==v;
   document.querySelectorAll('nav a').forEach(a=>a.setAttribute('aria-current',a.getAttribute('href')==='#'+v?'page':'false'));
 }
-addEventListener('hashchange',route);route();
+addEventListener('hashchange',()=>{route();const top=$('nav').offsetTop;if(scrollY>top)scrollTo(0,top)});route();
 
 /* ---------- news ---------- */
 const read=new Set(store.get('gk-read',[]));
@@ -384,6 +385,9 @@ $('#lq').addEventListener('input',renderLive);
 
 /* ---------- at-a-glance rail ---------- */
 const MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+/* "14 Dec 2026", "3–5 Feb 2027" or "Nov 2027": the last day it covers, or null if the text has no date */
+function lastDay(d){const m=String(d).match(/(?:(\d{1,2})\s+)?([A-Z][a-z]{2})[a-z]*\.?\s+(\d{4})\s*$/);if(!m)return null;const mi=MON.indexOf(m[2]);if(mi<0)return null;return m[1]?new Date(+m[3],mi,+m[1]):new Date(+m[3],mi+1,0)}
+const upcoming=()=>(P.upcoming||[]).filter(u=>{const e=lastDay(u.d);return !e||e>=parse(today)});
 function nextDays(n){
   const days=S.sections.find(s=>s.id==='days');if(!days)return[];
   const t=parse(today);
@@ -396,7 +400,7 @@ function renderRail(){
   if(N.glance&&N.glance.length)h+=`<section class="card"><h2>Key numbers</h2><dl class="nums">${N.glance.map(g=>`<div><dt>${esc(g.k)}</dt><dd class="v">${/^https?:\/\//.test(g.url||'')?`<a href="${esc(g.url)}" target="_blank" rel="noopener">${esc(g.v)}</a>`:esc(g.v)}</dd><dd class="s">${esc(g.d)}</dd></div>`).join('')}</dl></section>`;
   const nd=nextDays(6);
   if(nd.length)h+=`<section class="card"><h2>Days coming up</h2><ul class="mini">${nd.map(({r,gap})=>`<li${gap===0?' class="today"':''}><b>${esc(r[0])}</b><span>${esc(r[1])}<small>${gap===0?'Today':gap===1?'Tomorrow':'In '+gap+' days'}${r[2]?', '+esc(r[2]):''}</small></span></li>`).join('')}</ul><a class="more" href="#static" data-go="days">All important days</a></section>`;
-  const up=(P.upcoming||[]).slice(0,4);
+  const up=upcoming().slice(0,4);
   if(up.length)h+=`<section class="card"><h2>Coming up</h2><ul class="mini">${up.map(u=>`<li><b>${esc(u.d.replace(/ 20\d\d$/,''))}</b><span>${esc(u.t)}</span></li>`).join('')}</ul><a class="more" href="#changes">See every date</a></section>`;
   $('#rail').innerHTML=h;
 }
@@ -414,7 +418,7 @@ function renderStatic(){
     const rows=s.rows.filter(r=>{const hay=title+' '+r.join(' ').toLowerCase();return words.every(w=>hay.includes(w))});
     if(!rows.length)continue;shown+=rows.length;
     out+=`<div class="sec" id="st-${esc(s.id)}"><h2>${esc(s.title)}</h2>${s.intro?`<p class="intro">${esc(s.intro)}</p>`:''}<table class="stack"><thead><tr>${s.cols.map(c=>`<th>${esc(c)}</th>`).join('')}</tr></thead><tbody>${
-      rows.map(r=>`<tr>${s.cols.map((_,i)=>`<td class="${i===0?'nm':i===s.cols.length-1&&s.cols.length>2?'nt':''}${String(r[i]??'').length<=12?' nw':''}">${words.length>1?esc(r[i]??''):hl(r[i]??'',term)}</td>`).join('')}</tr>`).join('')
+      rows.map(r=>`<tr>${s.cols.map((_,i)=>`<td class="${i===0?'nm':i===s.cols.length-1&&s.cols.length>2?'nt':''}${String(r[i]??'').length<=12?' nw':''}">${hl(r[i]??'',term)}</td>`).join('')}</tr>`).join('')
     }</tbody></table></div>`;
   }
   $('#scount').textContent=shown===all?`${all} facts`:`Showing ${shown} of ${all}`;
@@ -451,14 +455,14 @@ $('#people').addEventListener('click',e=>{const b=e.target.closest('.reveal');if
 function renderChanges(){
   const list=pressed($('#newest'))?P.changes.slice().reverse():P.changes;
   $('#tl').innerHTML=list.map(c=>`<li><b>${esc(c.d)}</b><span>${esc(c.t)}</span></li>`).join('');
-  const up=P.upcoming||[];$('#soon').hidden=!up.length;
+  const up=upcoming();$('#soon').hidden=!up.length;
   $('#up').innerHTML=up.map(c=>`<li><b>${esc(c.d)}</b><span>${esc(c.t)}</span></li>`).join('');
 }
 $('#newest').addEventListener('click',e=>{toggle(e.currentTarget);renderChanges()});
 
 /* ---------- quiz ---------- */
 const sets=['All','People','News','Static GK','New in 2026','Missed'],lens=[[10,'10 questions'],[20,'20 questions'],[0,'Whole set']];
-let qset='All',qlen=10,quiz=[],res=[],misses=[],qi=0,answered=false;
+let qset='All',qlen=10,quiz=[],res=[],misses=[],qi=0,answered=false,retry=false;
 const missed=new Set(store.get('gk-missed',[]));
 /* Each chief minister can be asked two ways (state to name, name to state). A normal round
    picks one way at random so states do not crowd out the other sections; the Missed set keeps both. */
@@ -488,7 +492,7 @@ function pool(both){
 }
 function inSet(x){return qset==='All'||(qset==='Missed'?missed.has(x.id):qset==='New in 2026'?x.new:x.kind===qset)}
 function startQuiz(list){
-  quiz=list||shuffle(pool(qset==='Missed').filter(inSet));
+  retry=!!list;quiz=list||shuffle(pool(qset==='Missed').filter(inSet));
   if(!list&&qlen)quiz=quiz.slice(0,qlen);
   quiz.forEach(x=>x.opts=shuffle([x.a,...x.w]));
   res=[];misses=[];qi=0;showQ();
@@ -508,8 +512,8 @@ function showQ(){
   const score=res.filter(r=>r==='ok').length;
   if(qi>=quiz.length){
     const pct=Math.round(score/quiz.length*100),best=store.get('gk-best-pct',{}),old=best[qset];
-    if(old==null||pct>old){best[qset]=pct;store.set('gk-best-pct',best)}
-    box.innerHTML=`<h3>You scored ${score} of ${quiz.length}</h3><p class="ask">${pct}% this round. ${old==null?'First round in this set.':pct>old?`New best, up from ${old}%.`:`Best in this set: ${old}%.`}</p>${
+    if(!retry&&(old==null||pct>old)){best[qset]=pct;store.set('gk-best-pct',best)}
+    box.innerHTML=`<h3>You scored ${score} of ${quiz.length}</h3><p class="ask">${pct}% this round. ${retry?'Retry rounds do not change your best score.':old==null?'First round in this set.':pct>old?`New best, up from ${old}%.`:`Best in this set: ${old}%.`}</p>${
       misses.length?`<ol class="rev">${misses.map(m=>`<li><span>${m.x.ask?esc(m.x.ask)+' ':''}<b>${esc(m.x.q)}</b></span><span class="y">You marked: ${esc(m.pick)}</span><span class="c">Answer: ${esc(m.x.a)}</span></li>`).join('')}</ol>`:'<p>Nothing to review. Every answer was right.</p>'
     }<div class="acts"><button class="next" type="button" id="again">Start a new round</button>${misses.length?'<button class="next alt" type="button" id="retry">Retry the ones I missed</button>':''}</div>`;
     return;
@@ -557,6 +561,7 @@ const getJSON=u=>fetch(u,{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(u
 Promise.all([getJSON('data/people.json'),getJSON('data/news.json'),getJSON('data/static.json').catch(()=>({sections:[]}))])
 .then(([p,n,s])=>{
   P=p;N=n;S=s&&Array.isArray(s.sections)?s:{sections:[]};
+  const bank=new Set(pool(true).map(x=>x.id));for(const id of [...missed])if(!bank.has(id))missed.delete(id);store.set('gk-missed',[...missed]);
   renderStatic();renderRail();
   paintStamp();renderNews();renderPeople();renderChanges();startQuiz();
   /* Headlines are optional: without data/feed.json the page works as before. An open tab picks up new ones by itself. */
