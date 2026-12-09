@@ -4,6 +4,9 @@
 # repository if anything changed, and publishes the site to GitHub Pages.
 # It also runs on every push to main, so manual or Claude-made updates to
 # data/news.json and data/people.json go live (and get checked) straight away.
+# GitHub's own hourly schedule can be late or skipped, so a free outside timer
+# (cron-job.org, at 53 minutes past each hour) also starts it through the
+# workflow_dispatch API with a key that can only run this repository's workflows.
 name: Update headlines and publish
 
 on:
@@ -36,14 +39,15 @@ jobs:
       # data/feed.json and data/checks.json are machine-made, so if main moved while this
       # ran (another run, or a manual update), throw the attempt away and redo it on top
       # of the newest main. A failure here never blocks publishing.
-      # Source links are fetched once a day (the 01:23 UTC run, 06:53 IST) and on every
-      # push or manual run; other runs keep the last link results.
+      # Source links are fetched on every push and once a day, by any run in the
+      # 01:00 UTC hour (06:30 to 07:30 IST); other runs, the outside timer's and
+      # "Run workflow" included, keep the last link results.
       - name: Fetch new headlines, check the facts, and save both
         run: |
           git config user.name "Vineet Vikram Singh"
           git config user.email "smashvineer@gmail.com"
           links=""
-          if [ "$GITHUB_EVENT_NAME" != "schedule" ] || [ "$(date -u +%H)" = "01" ]; then links="--links"; fi
+          if [ "$GITHUB_EVENT_NAME" = "push" ] || [ "$(date -u +%H)" = "01" ]; then links="--links"; fi
           for attempt in 1 2 3; do
             python3 scripts/update_feed.py || true
             python3 scripts/check_facts.py $links || true
