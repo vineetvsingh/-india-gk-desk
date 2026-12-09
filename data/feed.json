@@ -1,6 +1,48 @@
 {
-"updated": "2026-12-09T05:44:19Z",
+"updated": "2026-12-09T07:12:23Z",
 "items": [
+{
+"t": "2026-12-09T07:11:52Z",
+"cat": "National",
+"head": "India and Canada set to conclude CEPA negotiations during PM Modi’s visit to Ottawa",
+"src": "News On AIR",
+"url": "https://newsonair.gov.in/india-and-canada-set-to-conclude-cepa-negotiations-during-pm-modis-visit-to-ottawa/"
+},
+{
+"t": "2026-12-09T07:05:10Z",
+"cat": "Polity",
+"head": "Dog-walking in Delhi stadium: Supreme Court orders reinstatement of IAS officer Rinku Dhugga",
+"src": "The Hindu",
+"url": "https://www.thehindu.com/news/cities/Delhi/dog-walking-in-delhi-stadium-supreme-court-orders-reinstatement-of-ias-officer-rinku-dhugga/article71794358.ece"
+},
+{
+"t": "2026-12-09T06:59:25Z",
+"cat": "World",
+"head": "US intelligence chief says world does not need Iranian oil amid fresh sanctions on Tehran",
+"src": "News On AIR",
+"url": "https://newsonair.gov.in/us-intelligence-chief-says-world-does-not-need-iranian-oil-amid-fresh-sanctions-on-tehran/"
+},
+{
+"t": "2026-12-09T06:56:21Z",
+"cat": "Polity",
+"head": "Hearing on Thirupparankundram dargah LIVE: Supreme Court relists the case for December 10",
+"src": "The Hindu",
+"url": "https://www.thehindu.com/news/national/sc-thirupparankundram-dargah-hearing-live-updates-uroos-festival-flag-hoisting-december-9-2026/article71794275.ece"
+},
+{
+"t": "2026-12-09T06:05:23Z",
+"cat": "National",
+"head": "Chief Labour Commissioner (Central) holds talks with FCI to strengthen implementation of four Labour Codes",
+"src": "News On AIR",
+"url": "https://newsonair.gov.in/chief-labour-commissioner-central-holds-talks-with-fci-to-strengthen-implementation-of-four-labour-codes/"
+},
+{
+"t": "2026-12-09T06:03:39Z",
+"cat": "World",
+"head": "Indian High Commission urges nationals in Maldives to remain alert amid forecast of severe weather",
+"src": "News On AIR",
+"url": "https://newsonair.gov.in/indian-high-commission-urges-nationals-in-maldives-to-remain-alert-amid-forecast-of-severe-weather/"
+},
 {
 "t": "2026-12-09T05:25:22Z",
 "cat": "World",
@@ -98,6 +140,13 @@
 "head": "Cyclone 'Kaani' LIVE: Cyclonic Storm likely to intensify by today evening",
 "src": "The Hindu",
 "url": "https://www.thehindu.com/news/national/cyclone-kaani-live-updates-imd-weather-forecast-indian-ocean-cyclone-bay-of-bengal-storm-news/article71794048.ece"
+},
+{
+"t": "2026-12-09T02:57:19Z",
+"cat": "Government",
+"head": "Catch the Rain",
+"src": "PIB",
+"url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9sR3JxTFQzdUc0NmRoTEM5bFo1ZmstRUZFZmM2c2M4VnZkaGxmWm80c1BZaHYxbTZwTXJSTFQ1MEx5S1p0b0lMbGdldHlqNnpOT0hPYktuS2g1Rl9uT3NxNFB1UlRiUVliWng0N25lbGp4Y1FfdzhR?oc=5"
 },
 {
 "t": "2026-12-09T02:50:15Z",
@@ -420,6 +469,13 @@
 "head": "The Preparatory meeting on “Prashasan Gaon Ki Ore” – Nationwide campaign 2026 for Redressal of Public Grievances and Improving Service Delivery was held with all AR Secretaries of the States and all DCs/DMs on 08.12.2026",
 "src": "PIB",
 "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBfRTV2akt3eUxkQlRHX2RsOF9tSUZ1ckYwNWl4b1RPVU93R1NCSUdrVFhUY0l0V0dyTmNuaklubmUyQ3FjN0dwanE5aFNmSnNNN05wcTZBSE44Y2V6dnNmbFJKR1FWWTdkMDFJ?oc=5"
+},
+{
+"t": "2026-12-08T14:02:00Z",
+"cat": "Government",
+"head": "INDIAN ECONOMIC SERVICE / INDIAN STATISTICAL SERVICE EXAMINATION, 2026",
+"src": "PIB",
+"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBZeWsyLTU1bjFDWkVXZl9sUEhvcXhULWhVMUhDOXZmSHBuM2tvbEZKS1Jxa3VpNUpPS2tVNlpVbmkxeC1ud1BnR2I2cTJwVUdRNzdjRVRTWnhPTXpEbkxtb3BxbUY4OGJXd0xz?oc=5"
 },
 {
 "t": "2026-12-08T14:01:09Z",
@@ -1498,13 +1554,6 @@
 "head": "The DMK factor in Delimitation Bill: From solid INDIA ally to threat, what changed within months?",
 "src": "The Indian Express",
 "url": "https://indianexpress.com/article/explained/explained-politics/dmk-delimitation-bill-rahul-gandhi-parliament-10983413/"
-},
-{
-"t": "2026-11-29T06:35:47Z",
-"cat": "Exam prep",
-"head": "The Bisleri Question: Why the green bottle offers ethics case study you can’t miss",
-"src": "The Indian Express",
-"url": "https://indianexpress.com/article/upsc-current-affairs/upsc-essentials/bisleri-upsc-ethics-case-study-fssai-drinking-water-chemicals-10983109/"
 }
 ]
 }
