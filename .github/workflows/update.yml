@@ -28,23 +28,33 @@ jobs:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
+        with:
+          ref: main   # always the newest main, including on re-runs
 
-      - name: Fetch new headlines
-        run: python3 scripts/update_feed.py
-
-      - name: Save new headlines to the repository
+      # data/feed.json is machine-made, so if main moved while this ran (another run,
+      # or a manual update), throw the attempt away and redo it on top of the newest main.
+      # A failure here never blocks publishing.
+      - name: Fetch new headlines and save them
         run: |
-          if [ -n "$(git status --porcelain data/feed.json)" ]; then
-            git config user.name "Vineet Vikram Singh"
-            git config user.email "smashvineer@gmail.com"
+          git config user.name "Vineet Vikram Singh"
+          git config user.email "smashvineer@gmail.com"
+          for attempt in 1 2 3; do
+            python3 scripts/update_feed.py || true
+            if [ -z "$(git status --porcelain data/feed.json)" ]; then
+              echo "No new headlines."
+              break
+            fi
             git add data/feed.json
-            git commit -m "Headlines: $(date -u +'%Y-%m-%d %H:%M') UTC"
-            git pull --rebase origin main
-            git push origin HEAD:main
-          else
-            echo "No new headlines."
-          fi
+            git commit -q -m "Headlines: $(date -u +'%Y-%m-%d %H:%M') UTC"
+            if git push -q origin HEAD:main; then
+              echo "Saved new headlines."
+              break
+            fi
+            echo "main moved while this ran; starting again from the newest main."
+            git fetch -q origin main
+            git reset -q --hard origin/main
+          done
 
       - name: Collect the site files
         run: |
@@ -52,7 +62,7 @@ jobs:
           cp -r index.html data _site/
 
       - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v4
         with:
           path: _site
       - id: deploy
