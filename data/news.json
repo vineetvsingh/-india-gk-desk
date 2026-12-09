@@ -140,14 +140,15 @@
 {
 "date": "2026-12-06",
 "cat": "Sports",
-"head": "India win all 10 Greco-Roman golds at Commonwealth Wrestling Championships",
-"sum": "India swept all ten senior Greco-Roman gold medals at the Commonwealth Wrestling Championships in Polokwane, South Africa, finishing the discipline with 19 medals.",
+"head": "India win all 30 senior golds at Commonwealth Wrestling Championships",
+"sum": "Indian wrestlers won every senior gold medal on offer, 10 in Greco-Roman and 20 in freestyle, at the Commonwealth Wrestling Championships in Polokwane, South Africa, finishing with 59 medals: 30 gold, 27 silver and 2 bronze.",
 "facts": [
 "Venue: Polokwane, South Africa",
-"Gold medallists included Sunil Kumar and Nitesh Siwach"
+"Greco-Roman: all 10 golds (19 medals in the style)",
+"Freestyle winners included Aman Sehrawat and Sujeet Kalkal"
 ],
-"src": "UNI",
-"url": "https://www.uniindia.com/sports/sports-wrestling-india-greco-roman-golds/268318",
+"src": "News On AIR",
+"url": "https://newsonair.gov.in/india-win-all-30-senior-gold-medals-at-2026-commonwealth-wrestling-championships-in-south-africa/",
 "q": "The 2026 Commonwealth Wrestling Championships were held in:",
 "a": "Polokwane, South Africa",
 "w": [
@@ -258,10 +259,10 @@
 "date": "2026-12-03",
 "cat": "Polity",
 "head": "Parliament passes the delimitation and women's reservation package",
-"sum": "The Rajya Sabha approved the Constitution (132nd Amendment) Bill, the Delimitation (Second) Bill and the Government of Union Territories (Amendment) Second Bill by 177 votes to 65, after the Lok Sabha passed them 363 to 166 on 1 Dec in a special session. The package now needs ratification by at least half the states.",
+"sum": "The Rajya Sabha approved the Constitution (132nd Amendment) Bill, the Delimitation (Second) Bill and the Union Territories Laws (Amendment) Second Bill by 177 votes to 65, after the Lok Sabha passed them 363 to 166 on 1 Dec in a special session. The package now needs ratification by at least half the states.",
 "facts": [
-"Maximum strength of the Lok Sabha goes up from 550 to 850 seats",
-"Delimitation will use the 2011 Census; each state's share of seats is frozen until 2051",
+"Maximum strength of the Lok Sabha goes up from 550 to 850 (815 states, 35 UTs); the first delimitation raises every state's seats by 50%, taking the House from 543 to 824",
+"Constituencies are redrawn on the latest census published when the amendment takes effect (2011 if brought in at once); each state's share of seats stays frozen until 2051",
 "One-third of seats reserved for women, for 15 years",
 "An earlier attempt, the 131st Amendment Bill, failed in the Lok Sabha on 17 Apr 2026"
 ],
@@ -273,44 +274,6 @@
 "Finance Commission",
 "Law Commission",
 "Inter-State Council"
-]
-},
-{
-"date": "2026-12-03",
-"cat": "Reports",
-"head": "UNDP HDR 2026: India enters 'High Human Development' for the first time",
-"sum": "In UNDP's Human Development Report 2026, India moved into the High Human Development category for the first time and ranks 127th.",
-"facts": [
-"HDR is published by UNDP",
-"HDI combines health, education and income"
-],
-"src": "AffairsCloud",
-"url": "https://affairscloud.com/?p=337577",
-"q": "India's rank in UNDP's Human Development Report 2026:",
-"a": "127th",
-"w": [
-"130th",
-"134th",
-"118th"
-]
-},
-{
-"date": "2026-12-03",
-"cat": "Economy",
-"head": "MoSPI releases first Index of Services Production",
-"sum": "The statistics ministry released its first overall Index of Services Production; the services sector grew 8.6% in September 2026.",
-"facts": [
-"MoSPI = Ministry of Statistics and Programme Implementation",
-"Works like the IIP, but for services"
-],
-"src": "AffairsCloud",
-"url": "https://affairscloud.com/?p=337577",
-"q": "Which ministry released India's first Index of Services Production?",
-"a": "MoSPI",
-"w": [
-"Ministry of Finance",
-"NITI Aayog",
-"Ministry of Commerce"
 ]
 },
 {
@@ -346,26 +309,6 @@
 },
 {
 "date": "2026-12-02",
-"cat": "Appointments",
-"head": "Jagannath Nayak takes charge as DRDO chairman",
-"sum": "Missile scientist Jagannath Nayak, who headed DRDO's missiles and strategic systems cluster, took over as chairman of the Defence Research and Development Organisation after approval by the Appointments Committee of the Cabinet. The post had been vacant since May.",
-"facts": [
-"Succeeded Samir V. Kamat",
-"The post of Secretary, Department of Defence R&D has been kept separate: Defence Secretary Rajesh Kumar Singh holds it till 31 Oct 2027",
-"DRDO works under the Ministry of Defence; set up in 1958"
-],
-"src": "Drishti IAS",
-"url": "https://www.drishtiias.com/state-pcs-current-affairs/dr-jagannath-nayak-appointed-new-drdo-chairman",
-"q": "Who became chairman of DRDO in December 2026?",
-"a": "Jagannath Nayak",
-"w": [
-"Samir V. Kamat",
-"G. Satheesh Reddy",
-"Rajesh Kumar Singh"
-]
-},
-{
-"date": "2026-12-02",
 "cat": "Science",
 "head": "K. VijayRaghavan becomes the Royal Society's first Indian Foreign Secretary",
 "sum": "Former Principal Scientific Adviser K. VijayRaghavan was appointed Foreign Secretary and a vice-president of the UK's Royal Society, the first Indian in the role and the first to hold it while based outside the UK, from Bengaluru.",
@@ -382,6 +325,86 @@
 "The Royal Institution",
 "The British Academy",
 "The Linnean Society"
+]
+},
+{
+"date": "2026-12-01",
+"cat": "Appointments",
+"head": "Jagannath Nayak appointed DRDO chairman",
+"sum": "The Appointments Committee of the Cabinet appointed missile scientist Jagannath Nayak, who headed DRDO's missiles and strategic systems cluster, as chairman of the Defence Research and Development Organisation. The post had been vacant since May.",
+"facts": [
+"Succeeded Samir V. Kamat",
+"The post of Secretary, Department of Defence R&D has been kept separate: Defence Secretary Rajesh Kumar Singh holds it till 31 Oct 2027",
+"DRDO works under the Ministry of Defence; set up in 1958"
+],
+"src": "ThePrint",
+"url": "https://theprint.in/defence/jagannath-nayak-new-drdo-chief-defence-secy-keeps-ministry-rd-dept-in-first-split-of-roles-in-40-yrs/3115013/",
+"q": "Who became chairman of DRDO in December 2026?",
+"a": "Jagannath Nayak",
+"w": [
+"Samir V. Kamat",
+"G. Satheesh Reddy",
+"Rajesh Kumar Singh"
+]
+},
+{
+"date": "2026-12-01",
+"cat": "Reports",
+"head": "UNDP HDR 2026: India enters 'High Human Development' for the first time",
+"sum": "In UNDP's Human Development Report 2026, India moved into the High Human Development category for the first time, with an HDI value of 0.700, and ranks 127th of 193 countries.",
+"facts": [
+"HDR is published by UNDP",
+"India's HDI rose from 0.632 in 2015 to 0.700 in 2025, about 11%",
+"HDI combines health, education and income"
+],
+"src": "ThePrint",
+"url": "https://theprint.in/india/india-enters-high-human-development-club-for-first-time-ranks-127th-in-undps-2026-report/3115437/",
+"q": "India's rank in UNDP's Human Development Report 2026:",
+"a": "127th",
+"w": [
+"130th",
+"134th",
+"118th"
+]
+},
+{
+"date": "2026-11-30",
+"cat": "Economy",
+"head": "MoSPI releases first overall Index of Services Production",
+"sum": "The statistics ministry released its first overall Index of Services Production, on a trial basis: services output grew 8.6% in September 2026 over September 2025, with 20 of 22 sub-sectors growing.",
+"facts": [
+"MoSPI = Ministry of Statistics and Programme Implementation",
+"Works like the IIP, but for services; a sub-sector trial index came first in July 2026",
+"Coverage now about 78% of services GVA"
+],
+"src": "MoSPI",
+"url": "https://www.mospi.gov.in/uploads/latestReleases/latest_release_1796030407183_47ecf5aa-b09a-4e2b-ae00-dbfbd558355f_PR_-_ISP_-_Sept-2026_30.11.26.pdf",
+"q": "Which ministry released India's first Index of Services Production?",
+"a": "MoSPI",
+"w": [
+"Ministry of Finance",
+"NITI Aayog",
+"Ministry of Commerce"
+]
+},
+{
+"date": "2026-11-30",
+"cat": "World",
+"head": "UN Security Council's 10th straw poll fails to pick next Secretary-General",
+"sum": "The Security Council's 10th straw poll on 30 Nov again produced no successor to António Guterres, whose term ends on 31 Dec 2026. Costa Rica's Rebeca Grynspan stayed in front, while the UAE's Lana Nusseibeh gained support among the permanent members. An 11th poll is planned for 11 Dec.",
+"facts": [
+"The SG is appointed by the General Assembly on the Security Council's recommendation (Article 97)",
+"To go forward a candidate needs at least 9 of 15 Council votes and no veto from a permanent member",
+"Guterres is the 9th Secretary-General"
+],
+"src": "The National",
+"url": "https://www.thenationalnews.com/news/2026/11/30/un-secretary-general-race-grynspan-stays-ahead-in-10th-straw-poll-and-nusseibeh-gains-veto-power-backing/",
+"q": "Under which Article of the UN Charter is the Secretary-General appointed?",
+"a": "Article 97",
+"w": [
+"Article 51",
+"Article 23",
+"Article 108"
 ]
 },
 {
@@ -402,25 +425,6 @@
 "Belém, Brazil",
 "Antalya, Türkiye",
 "Nairobi, Kenya"
-]
-},
-{
-"date": "2026-11-20",
-"cat": "World",
-"head": "UN still hasn't picked its next Secretary-General",
-"sum": "With António Guterres's term ending on 31 Dec 2026, the Security Council has yet to agree on a successor after months of straw polls. Candidates include Rafael Grossi (Argentina) and Rebeca Grynspan (Costa Rica).",
-"facts": [
-"The SG is appointed by the General Assembly on the Security Council's recommendation (Article 97)",
-"Guterres is the 9th Secretary-General"
-],
-"src": "Reuters via Daily Sabah",
-"url": "https://www.dailysabah.com/world/europe/un-faces-leadership-vacuum-as-guterres-exit-looms-large",
-"q": "Under which Article of the UN Charter is the Secretary-General appointed?",
-"a": "Article 97",
-"w": [
-"Article 51",
-"Article 23",
-"Article 108"
 ]
 },
 {
@@ -476,16 +480,16 @@
 {
 "k": "Services growth",
 "v": "8.6%",
-"d": "September 2026, first Index of Services Production",
-"src": "AffairsCloud",
-"url": "https://affairscloud.com/?p=337577"
+"d": "September 2026, first overall Index of Services Production",
+"src": "MoSPI",
+"url": "https://www.mospi.gov.in/uploads/latestReleases/latest_release_1796030407183_47ecf5aa-b09a-4e2b-ae00-dbfbd558355f_PR_-_ISP_-_Sept-2026_30.11.26.pdf"
 },
 {
 "k": "HDI rank",
 "v": "127th",
-"d": "UNDP HDR 2026; first time in 'High' category",
-"src": "AffairsCloud",
-"url": "https://affairscloud.com/?p=337577"
+"d": "UNDP HDR 2026; HDI 0.700, first time in 'High' category",
+"src": "ThePrint",
+"url": "https://theprint.in/india/india-enters-high-human-development-club-for-first-time-ranks-127th-in-undps-2026-report/3115437/"
 }
 ]
 }

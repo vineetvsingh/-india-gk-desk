@@ -14,7 +14,7 @@
 ["Himachal Pradesh","Shimla","25 Jan 1971","Dharamshala is the winter capital"],
 ["Jharkhand","Ranchi","15 Nov 2000","Formed on Birsa Munda's birth anniversary"],
 ["Karnataka","Bengaluru","1 Nov 1956","Called Mysore State until 1973"],
-["Kerala","Thiruvananthapuram","1 Nov 1956","Formed by joining Travancore-Cochin and Malabar"],
+["Keralam (Kerala)","Thiruvananthapuram","1 Nov 1956","Formed by joining Travancore-Cochin and Malabar; officially renamed Keralam from 25 Aug 2026"],
 ["Madhya Pradesh","Bhopal","1 Nov 1956","Second largest state by area"],
 ["Maharashtra","Mumbai","1 May 1960","Nagpur is the second (winter) capital"],
 ["Manipur","Imphal","21 Jan 1972","Became a state with Meghalaya and Tripura"],
@@ -114,13 +114,13 @@
 ["42nd","1976","Added 'socialist', 'secular' and 'integrity' to the Preamble and added Fundamental Duties"],
 ["44th","1978","Removed the right to property from the Fundamental Rights"],
 ["52nd","1985","Brought in the anti-defection law (Tenth Schedule)"],
-["61st","1989","Lowered the voting age from 21 to 18"],
+["61st","1988","Lowered the voting age from 21 to 18"],
 ["73rd","1992","Gave constitutional status to panchayats"],
 ["74th","1992","Gave constitutional status to municipalities"],
 ["86th","2002","Made elementary education a fundamental right (Article 21A)"],
 ["101st","2016","Introduced the Goods and Services Tax (GST)"],
 ["103rd","2019","Allowed 10% reservation for economically weaker sections"],
-["104th","2020","Ended nomination of Anglo-Indians and extended SC/ST seat reservation to 2030"],
+["104th","2019","Ended nomination of Anglo-Indians and extended SC/ST seat reservation to 2030"],
 ["106th","2023","Reserved one-third of seats in Lok Sabha and assemblies for women"]
 ]},
 {"id":"days","title":"Important days","intro":"National and international days most often asked in exams.","cols":["Date","Day","Why"],"quiz":{"q":"Which day is observed on {0}?","a":1},"rows":[
@@ -196,9 +196,11 @@
 ["Mother Teresa","Peace","1979"],
 ["Subrahmanyan Chandrasekhar","Physics","1983"],
 ["Amartya Sen","Economics","1998"],
+["V. S. Naipaul","Literature","2001"],
 ["Venkatraman Ramakrishnan","Chemistry","2009"],
 ["Kailash Satyarthi","Peace","2014"],
-["Abhijit Banerjee","Economics","2019"]
+["Abhijit Banerjee","Economics","2019"],
+["Navi Pillay","Peace","2026"]
 ]}
 ]
 }
