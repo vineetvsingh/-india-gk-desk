@@ -1,0 +1,170 @@
+{
+"updated": "2026-12-09",
+"items": [
+{
+"date": "2026-12-04",
+"cat": "Economy",
+"head": "RBI raises repo rate by 50 bps to 6.00%",
+"sum": "The Monetary Policy Committee voted 5–1 at its 64th meeting (2–4 Dec) to lift the repo rate from 5.50% to 6.00%, citing broad-based inflation. It is the second hike in a row after a 25 bps rise on 7 Oct.",
+"facts": [
+"MPC has 6 members and is chaired by the RBI Governor (Sanjay Malhotra)",
+"Stance: calibrated tightening",
+"Next MPC meeting: 3–5 Feb 2027"
+],
+"src": "RBI",
+"url": "https://www.rbi.org.in/scripts/FS_PressRelease.aspx?fn=2752&prid=64116",
+"q": "What is the RBI repo rate after the December 2026 policy?",
+"a": "6.00%",
+"w": [
+"5.50%",
+"5.75%",
+"6.25%"
+]
+},
+{
+"date": "2026-12-04",
+"cat": "Economy",
+"head": "India's GDP grew 7.9% in Q2 of 2026-27",
+"sum": "Real GDP grew 7.9% in the July–September quarter, which gave the RBI room to tighten policy against rising prices.",
+"facts": [
+"Q2 = July–September",
+"Data released by MoSPI (NSO)"
+],
+"src": "News On AIR",
+"url": "https://newsonair.gov.in/rbi-to-announce-its-bi-monthly-monetary-policy-this-morning/",
+"q": "India's real GDP growth in Q2 FY 2026-27 was:",
+"a": "7.9%",
+"w": [
+"6.8%",
+"7.2%",
+"8.4%"
+]
+},
+{
+"date": "2026-12-04",
+"cat": "Days",
+"head": "Navy Day observed on 4 December",
+"sum": "Navy Day marks Operation Trident (1971), when Indian Navy missile boats struck Karachi harbour during the India–Pakistan war.",
+"facts": [
+"Operation Trident: 4 Dec 1971",
+"Current Navy chief: Adm Krishna Swaminathan"
+],
+"src": "UnderstandUPSC",
+"url": "https://understandupsc.com/live/shorts/air-force-day-president-pm-modi-lead-nation-in-extending-greetings-to-indian-air-force-personnel/",
+"q": "Navy Day (4 Dec) commemorates which operation?",
+"a": "Operation Trident",
+"w": [
+"Operation Vijay",
+"Operation Sindoor",
+"Operation Meghdoot"
+]
+},
+{
+"date": "2026-12-03",
+"cat": "Polity",
+"head": "Parliament passes Constitution (132nd Amendment) and Delimitation (Second) Bills",
+"sum": "The Rajya Sabha approved the Constitution (132nd Amendment) Bill, the Delimitation (Second) Bill and the Government of Union Territories (Amendment) Second Bill on 3 Dec, completing their passage. The Monsoon Session had resumed on 30 Nov.",
+"facts": [
+"Delimitation (Second) Bill requires the government to set up a Delimitation Commission",
+"Delimitation is linked to the proposed 33% reservation for women"
+],
+"src": "PRS India",
+"url": "https://prsindia.org/policy/monthly-policy-review/november-2026",
+"q": "The Delimitation (Second) Bill, 2026 requires the government to constitute a:",
+"a": "Delimitation Commission",
+"w": [
+"Finance Commission",
+"Law Commission",
+"Inter-State Council"
+]
+},
+{
+"date": "2026-12-03",
+"cat": "Reports",
+"head": "UNDP HDR 2026: India enters 'High Human Development' for the first time",
+"sum": "In UNDP's Human Development Report 2026, India moved into the High Human Development category for the first time and ranks 127th.",
+"facts": [
+"HDR is published by UNDP",
+"HDI combines health, education and income"
+],
+"src": "AffairsCloud",
+"url": "https://affairscloud.com/?p=337577",
+"q": "India's rank in UNDP's Human Development Report 2026:",
+"a": "127th",
+"w": [
+"130th",
+"134th",
+"118th"
+]
+},
+{
+"date": "2026-12-03",
+"cat": "Economy",
+"head": "MoSPI releases first Index of Services Production",
+"sum": "The statistics ministry released its first overall Index of Services Production; the services sector grew 8.6% in September 2026.",
+"facts": [
+"MoSPI = Ministry of Statistics and Programme Implementation",
+"Works like the IIP, but for services"
+],
+"src": "AffairsCloud",
+"url": "https://affairscloud.com/?p=337577",
+"q": "Which ministry released India's first Index of Services Production?",
+"a": "MoSPI",
+"w": [
+"Ministry of Finance",
+"NITI Aayog",
+"Ministry of Commerce"
+]
+},
+{
+"date": "2026-12-03",
+"cat": "Defence",
+"head": "India and Germany finalise terms for six P-75(I) submarines",
+"sum": "India and Germany finalised in November commercial terms for a project worth about USD 8 billion (around ₹70,000 crore) to build six German Type 214 conventional submarines under Project-75 (India).",
+"facts": [
+"Project: P-75(I)",
+"Submarine type: Type 214 (German)"
+],
+"src": "AffairsCloud",
+"url": "https://affairscloud.com/?p=337577",
+"q": "Project-75(I) submarines are based on which German class?",
+"a": "Type 214",
+"w": [
+"Scorpène",
+"Kilo",
+"Type 212"
+]
+},
+{
+"date": "2026-12-02",
+"cat": "Health",
+"head": "NACO Sankalak 2026 records 49,760 new HIV infections",
+"sum": "The National AIDS Control Organisation's Sankalak report 2026 recorded 49,760 new HIV infections in India.",
+"facts": [
+"NACO works under the Ministry of Health & Family Welfare",
+"World AIDS Day: 1 December"
+],
+"src": "C4S Courses",
+"url": "https://c4scourses.in/current-affairs/daily-current-affairs-dca-02-december-2026/"
+},
+{
+"date": "2026-11-20",
+"cat": "World",
+"head": "UN still hasn't picked its next Secretary-General",
+"sum": "With António Guterres's term ending on 31 Dec 2026, the Security Council has yet to agree on a successor after months of straw polls. Candidates include Rafael Grossi (Argentina) and Rebeca Grynspan (Costa Rica).",
+"facts": [
+"The SG is appointed by the General Assembly on the Security Council's recommendation (Article 97)",
+"Guterres is the 9th Secretary-General"
+],
+"src": "Reuters via Daily Sabah",
+"url": "https://www.dailysabah.com/world/europe/un-faces-leadership-vacuum-as-guterres-exit-looms-large",
+"q": "Under which Article of the UN Charter is the Secretary-General appointed?",
+"a": "Article 97",
+"w": [
+"Article 51",
+"Article 23",
+"Article 108"
+]
+}
+]
+}

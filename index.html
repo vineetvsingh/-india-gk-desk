@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>India GK Desk</title>
+<meta name="claude:search" content="A study page for Indian general knowledge: who currently holds India's top posts, from the President and Union Cabinet to chief ministers, defence chiefs and heads of institutions, plus a daily feed of exam-relevant news with key facts. Includes a timeline of 2026 changes and a multiple-choice quiz built from the data. Works like a current-affairs almanac or who's-who register.">
+<script>try{const t=JSON.parse(localStorage.getItem('gk-theme'));if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23fff'/%3E%3Crect width='32' height='9' fill='%23e0691a'/%3E%3Crect y='23' width='32' height='9' fill='%230b6e4f'/%3E%3Ccircle cx='16' cy='16' r='4' fill='none' stroke='%2314171f' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anek+Latin:wdth,wght@75..125,400..800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: brisk exam desk, plain words, no filler
+   IDEA: a daily gazette and who's-who register you can test yourself against
+   PICTURE: the working lists themselves; the quiz answers like an OMR sheet
+   COLOUR: white paper, ink, saffron and India green from the flag
+   TYPE: Anek Latin only (Ek Type, India); condensed and heavy for titles, normal width for text
+   LAYOUT: masthead, tab row, one view at a time, 1100px column, left aligned */
+:root{color-scheme:light dark;
+  --bg:light-dark(#ffffff,#0f1412);--ink:light-dark(#14171f,#e8ece9);--mut:light-dark(#555c64,#9aa5a0);
+  --line:light-dark(#dfe3de,#26302c);--pan:light-dark(#f2f5f1,#17201c);
+  --sa:light-dark(#e0691a,#ff8a3d);--sat:light-dark(#b0440a,#ff9d5c);
+  --gr:light-dark(#0b6e4f,#4fc59a);--hl:light-dark(#ffe0b3,#6a3b12)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 "Anek Latin",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:700;font-stretch:82%;line-height:1.1;letter-spacing:-.01em;text-wrap:balance;margin:0}
+.wrap{max-width:1100px;margin:0 auto;padding:0 max(4vw,16px)}
+a{color:var(--gr)}button,input{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--sa);outline-offset:2px}
+mark{background:var(--hl);color:inherit;border-radius:3px;padding:0 2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* masthead and tabs */
+.mast{border-top:6px solid var(--sa);box-shadow:inset 0 -6px 0 0 var(--gr);padding:22px 0 28px}
+.mast .wrap{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:14px 24px}
+.mast h1{font-size:clamp(36px,7vw,58px);font-weight:800;font-stretch:76%}
+.mast p{margin:6px 0 0;color:var(--mut)}
+.stamp{font-size:15px;color:var(--mut);text-align:right;display:grid;gap:1px;justify-items:end}
+.stamp b{color:var(--ink);font-size:18px;font-weight:600}
+.stamp .stale{color:var(--sat);font-weight:600}
+.theme{margin-top:8px;border:1px solid var(--line);background:var(--bg);border-radius:8px;padding:6px 12px;min-height:36px;font-size:14px}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:4px;overflow-x:auto}
+nav a{flex:none;padding:14px;min-height:48px;text-decoration:none;color:var(--mut);font-weight:600;border-bottom:3px solid transparent}
+nav a[aria-current=page]{color:var(--ink);border-color:var(--sa)}
+nav .wrap{scrollbar-width:none}
+@media(max-width:600px){.stamp{text-align:left;justify-items:start}.mast{padding:16px 0 22px}nav .wrap{gap:0;padding:0 8px}nav a{padding:14px 9px;font-size:16px}}
+
+/* shared controls */
+main.wrap{padding-block:28px 64px}
+.view[hidden]{display:none}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 16px}
+.chip{border:1px solid var(--line);background:var(--bg);border-radius:999px;padding:7px 14px;min-height:40px;font-size:15px;font-weight:500}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chip .n{margin-left:5px;color:var(--mut);font-size:13px}
+.chip[aria-pressed=true] .n{color:inherit;opacity:.75}
+.search{flex:1 1 240px;padding:10px 14px;min-height:44px;border:1px solid var(--line);border-radius:10px;background:var(--pan)}
+.count{color:var(--mut);font-size:15px;margin-left:auto}
+.empty{color:var(--mut);padding:12px 0;max-width:62ch}
+.empty code{background:var(--pan);padding:2px 6px;border-radius:5px;font-size:15px}
+
+/* news */
+.day{display:grid;grid-template-columns:150px minmax(0,1fr);gap:8px 28px;padding:22px 0;border-top:2px solid var(--ink)}
+.day h2{font-size:22px}.day h2 small{display:block;font-size:14px;font-weight:500;font-stretch:100%;letter-spacing:0;color:var(--mut);margin-top:4px}
+.items{display:grid;gap:26px}
+.it{display:grid;gap:6px}
+.cat{font-size:14px;font-weight:700;color:var(--sat)}
+.it h3{font-size:clamp(21px,2.6vw,26px)}
+.it p{margin:0;max-width:68ch}
+.it.done h3,.it.done>p{color:var(--mut)}
+.facts{margin:4px 0 0;padding:10px 14px 10px 30px;background:var(--pan);border-radius:8px;font-size:16px;max-width:68ch}
+.facts li+li{margin-top:2px}
+.try{max-width:68ch;border-left:3px solid var(--gr);padding:2px 0 2px 12px;margin-top:2px}
+.try summary{cursor:pointer;font-weight:600;padding:4px 0}
+.try p{margin:2px 0 4px}
+.foot{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:space-between;max-width:68ch}
+.src{font-size:14px;color:var(--mut)}
+.tick{border:1px solid var(--line);background:var(--bg);border-radius:8px;padding:5px 12px;min-height:36px;font-size:14px;font-weight:500}
+.tick[aria-pressed=true]{border-color:var(--gr);color:var(--gr);font-weight:700}
+@media(max-width:700px){.day{grid-template-columns:1fr}}
+
+/* who's who */
+.sec{margin:0 0 34px}
+.sec h2{font-size:26px;display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline;padding-bottom:8px;border-bottom:2px solid var(--ink)}
+.sec h2 small{font-size:14px;font-weight:400;font-stretch:100%;letter-spacing:0;color:var(--mut)}
+table{width:100%;border-collapse:collapse}
+th{text-align:left;font-size:14px;color:var(--mut);font-weight:600;padding:10px 12px 8px 0}
+td{padding:10px 12px 10px 0;border-top:1px solid var(--line);vertical-align:top}
+td.nm{font-weight:700}
+td.dt{white-space:nowrap;color:var(--mut);font-size:15px}
+td.nt{color:var(--mut);font-size:15px}
+.new{display:inline-block;margin-left:6px;padding:0 7px;border-radius:5px;background:var(--gr);color:var(--bg);font-size:13px;font-weight:700;white-space:nowrap}
+.reveal{border:1px dashed var(--mut);background:var(--pan);border-radius:6px;padding:2px 12px;min-height:30px;font-size:14px;font-weight:500;color:var(--mut)}
+@media(max-width:600px){table{font-size:15px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-top:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-7em;color:var(--mut);font-size:14px;font-weight:400}.stack td:empty{display:none}}
+
+/* changes */
+.cols{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:28px 56px;align-items:start}
+.cols h2{font-size:28px;margin-bottom:6px}
+.lead{color:var(--mut);margin:0 0 14px;max-width:60ch}
+.tl{list-style:none;margin:0;padding:0}
+.tl li{display:grid;grid-template-columns:104px minmax(0,1fr);gap:16px;padding:13px 0;border-top:1px solid var(--line)}
+.tl b{font-weight:700;font-stretch:82%;font-size:18px;color:var(--sat);white-space:nowrap}
+.soon{background:var(--pan);border-radius:14px;padding:20px 22px}
+.soon h2{font-size:22px}
+.soon .tl li{grid-template-columns:1fr;gap:0;border-color:var(--line)}
+.soon .tl b{color:var(--gr)}
+@media(max-width:800px){.cols{grid-template-columns:1fr}}
+
+/* quiz: answers are filled in like an OMR sheet */
+.qz{max-width:680px;background:var(--pan);border-radius:14px;padding:clamp(18px,4vw,32px)}
+.qz .meta{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 16px;font-size:15px;color:var(--mut);margin-bottom:10px}
+.dots{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:18px}
+.dots i{width:13px;height:13px;border-radius:50%;border:1.5px solid var(--mut)}
+.dots i.ok{background:var(--gr);border-color:var(--gr)}
+.dots i.no{background:var(--sa);border-color:var(--sa)}
+.dots i.cur{border-color:var(--ink);border-width:3px}
+.ask{margin:0 0 4px;color:var(--mut)}
+.qz h3{font-size:clamp(24px,3.4vw,32px);margin-bottom:18px}
+.opts{display:grid;gap:10px}
+.opt{display:flex;gap:12px;align-items:center;text-align:left;padding:10px 14px;min-height:54px;border:1px solid var(--line);border-radius:10px;background:var(--bg);font-weight:500}
+.bub{flex:none;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;border:2px solid var(--ink);font-size:15px;font-weight:700;line-height:1}
+.opt:disabled{cursor:default;color:inherit}
+.opt.ok{border-color:var(--gr)}.opt.ok .bub{background:var(--gr);border-color:var(--gr);color:var(--bg)}
+.opt.no{border-color:var(--sa)}.opt.no .bub{background:var(--sa);border-color:var(--sa);color:var(--bg)}
+.opt .mk{margin-left:auto;font-size:14px;font-weight:700;white-space:nowrap}
+.opt.ok .mk{color:var(--gr)}.opt.no .mk{color:var(--sat)}
+.fb{min-height:26px;margin:14px 0 0;max-width:60ch}
+.fb b{display:block}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.next{padding:11px 20px;min-height:46px;border:0;border-radius:10px;background:var(--ink);color:var(--bg);font-weight:600}
+.next.alt{background:none;color:var(--ink);border:1px solid var(--ink)}
+.keys{margin:14px 0 0;font-size:14px;color:var(--mut)}
+@media(hover:none){.keys{display:none}}
+.rev{margin:16px 0 0;padding:0;list-style:none}
+.rev li{padding:11px 0;border-top:1px solid var(--line);display:grid;gap:2px}
+.rev .y{color:var(--sat)}.rev .c{color:var(--gr);font-weight:600}
+
+@media print{
+  nav,.bar,.theme,.tick,.acts,.keys,.reveal{display:none!important}
+  .mast{padding:0 0 10px;box-shadow:none;border-top-width:3px}
+  main.wrap{padding-block:10px}body{font-size:12pt}a{color:inherit;text-decoration:none}
+  .it,.tl li,tr{break-inside:avoid}.try{display:none}
+}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<header class="mast"><div class="wrap">
+  <div><h1>India GK Desk</h1><p>Who holds India's top posts, and the news that matters for exams</p></div>
+  <div class="stamp"><b id="today">&nbsp;</b><span id="checked">Loading…</span><span id="updated"></span>
+    <button class="theme" id="theme" type="button">Theme: auto</button></div>
+</div></header>
+<nav aria-label="Sections"><div class="wrap">
+  <a href="#news">Daily news</a><a href="#whos-who">Who's who</a><a href="#changes">2026 changes</a><a href="#quiz">Quiz</a>
+</div></nav>
+
+<main class="wrap">
+<section class="view" id="v-news" aria-label="Daily news">
+  <div class="bar">
+    <input class="search" id="nq" type="search" placeholder="Search the news" aria-label="Search the news">
+    <button class="chip" id="hideread" type="button" aria-pressed="false">Hide revised</button>
+    <span class="count" id="ncount" aria-live="polite"></span>
+  </div>
+  <div class="bar" id="catbar"></div>
+  <div id="newslist"><p class="empty">Loading news…</p></div>
+</section>
+
+<section class="view" id="v-whos-who" aria-label="Who's who" hidden>
+  <div class="bar">
+    <input class="search" id="q" type="search" placeholder="Search a post, person, state or party" aria-label="Search who's who">
+    <button class="chip" id="onlynew" type="button" aria-pressed="false">New in 2026 only</button>
+    <button class="chip" id="hidenames" type="button" aria-pressed="false">Hide names</button>
+  </div>
+  <div class="bar"><div class="bar" id="secbar" style="margin:0"></div><span class="count" id="pcount" aria-live="polite"></span></div>
+  <div id="people"></div>
+</section>
+
+<section class="view" id="v-changes" aria-label="2026 changes" hidden>
+  <div class="cols">
+    <div>
+      <h2>What changed in 2026</h2>
+      <p class="lead">The appointments and power shifts most likely to show up as one-mark questions.</p>
+      <div class="bar"><button class="chip" id="newest" type="button" aria-pressed="true">Newest first</button></div>
+      <ol class="tl" id="tl"></ol>
+    </div>
+    <aside class="soon" id="soon" hidden>
+      <h2>Coming up</h2>
+      <p class="lead">Dates already fixed. Expect a question when each one arrives.</p>
+      <ul class="tl" id="up"></ul>
+    </aside>
+  </div>
+</section>
+
+<section class="view" id="v-quiz" aria-label="Quiz" hidden>
+  <div class="bar" id="qbar"></div>
+  <div class="bar" id="lenbar"></div>
+  <div class="qz" id="qz"><p>Loading questions…</p></div>
+</section>
+</main>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const store={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const parse=s=>{const [y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)};
+const fmt=s=>parse(s).toLocaleDateString('en-IN',{day:'numeric',month:'short',year:'numeric'});
+const wk=s=>parse(s).toLocaleDateString('en-IN',{weekday:'long'});
+const IST='Asia/Kolkata';
+const today=new Intl.DateTimeFormat('en-CA',{timeZone:IST,year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
+const daysAgo=s=>Math.round((parse(today)-parse(s))/864e5);
+const ago=s=>{const n=daysAgo(s);return n<=0?'today':n===1?'yesterday':n+' days ago'};
+const reEsc=s=>s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
+const hl=(v,term)=>{v=String(v??'');if(!term)return esc(v);return v.split(new RegExp('('+reEsc(term)+')','ig')).map((p,i)=>i%2?`<mark>${esc(p)}</mark>`:esc(p)).join('')};
+const pressed=b=>b.getAttribute('aria-pressed')==='true';
+const toggle=b=>b.setAttribute('aria-pressed',String(!pressed(b)));
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+
+$('#today').textContent=new Date().toLocaleDateString('en-IN',{timeZone:IST,weekday:'long',day:'numeric',month:'long',year:'numeric'});
+
+/* theme: auto follows the device, then light, then dark */
+const themes=['auto','light','dark'];let theme=store.get('gk-theme','auto');if(!themes.includes(theme))theme='auto';
+function paintTheme(){if(theme==='auto')delete document.documentElement.dataset.theme;else document.documentElement.dataset.theme=theme;$('#theme').textContent='Theme: '+theme}
+$('#theme').addEventListener('click',()=>{theme=themes[(themes.indexOf(theme)+1)%3];store.set('gk-theme',theme);paintTheme()});paintTheme();
+
+let P=null,N=null,cat='All',sec='all';
+
+const views=['news','whos-who','changes','quiz'];
+const view=()=>{const h=location.hash.slice(1);return views.includes(h)?h:'news'};
+function route(){
+  const v=view();
+  for(const x of views)$('#v-'+x).hidden=x!==v;
+  document.querySelectorAll('nav a').forEach(a=>a.setAttribute('aria-current',a.getAttribute('href')==='#'+v?'page':'false'));
+}
+addEventListener('hashchange',route);route();
+
+/* ---------- news ---------- */
+const read=new Set(store.get('gk-read',[]));
+const nkey=i=>i.date+'|'+i.head;
+function renderNews(){
+  const term=$('#nq').value.trim().toLowerCase(),hide=pressed($('#hideread'));
+  const counts={};for(const i of N.items)counts[i.cat]=(counts[i.cat]||0)+1;
+  const cats=[['All',N.items.length],...Object.entries(counts).sort((a,b)=>a[0].localeCompare(b[0]))];
+  $('#catbar').innerHTML=cats.map(([c,n])=>`<button class="chip" type="button" data-c="${esc(c)}" aria-pressed="${c===cat}">${esc(c)}<span class="n">${n}</span></button>`).join('');
+  $('#ncount').textContent=`${N.items.filter(i=>read.has(nkey(i))).length} of ${N.items.length} revised`;
+  const items=N.items.map((i,x)=>({i,x})).filter(({i})=>(cat==='All'||i.cat===cat)&&(!hide||!read.has(nkey(i)))&&(!term||[i.head,i.sum,i.cat,i.src,...(i.facts||[])].join(' ').toLowerCase().includes(term)))
+    .sort((a,b)=>b.i.date.localeCompare(a.i.date));
+  const days=[...new Set(items.map(o=>o.i.date))];
+  $('#newslist').innerHTML=days.length?days.map(d=>`<div class="day"><h2>${esc(fmt(d))}<small>${esc(wk(d))}, ${esc(ago(d))}</small></h2><div class="items">${
+    items.filter(o=>o.i.date===d).map(({i,x})=>{const done=read.has(nkey(i));return `<article class="it${done?' done':''}"><span class="cat">${esc(i.cat)}</span><h3>${hl(i.head,term)}</h3><p>${hl(i.sum,term)}</p>${
+      i.facts&&i.facts.length?`<ul class="facts">${i.facts.map(f=>`<li>${hl(f,term)}</li>`).join('')}</ul>`:''}${
+      i.q&&i.a?`<details class="try"><summary>Test yourself: ${esc(i.q)}</summary><p>Answer: <b>${esc(i.a)}</b></p></details>`:''
+      }<div class="foot"><span class="src">Source: ${i.url?`<a href="${esc(i.url)}" target="_blank" rel="noopener">${esc(i.src)}</a>`:esc(i.src)}</span><button class="tick" type="button" data-x="${x}" aria-pressed="${done}">${done?'Revised ✓':'Mark revised'}</button></div></article>`}).join('')
+  }</div></div>`).join(''):`<p class="empty">${N.items.length?'No stories match. Clear the search, pick another category, or turn off “Hide revised”.':'No news yet. Run the daily update to add today’s stories.'}</p>`;
+}
+$('#catbar').addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(!b)return;cat=b.dataset.c;renderNews()});
+$('#nq').addEventListener('input',renderNews);
+$('#hideread').addEventListener('click',e=>{toggle(e.currentTarget);renderNews()});
+$('#newslist').addEventListener('click',e=>{
+  const b=e.target.closest('.tick');if(!b)return;const k=nkey(N.items[+b.dataset.x]);
+  read.has(k)?read.delete(k):read.add(k);store.set('gk-read',[...read]);
+  const x=b.dataset.x;renderNews();$(`.tick[data-x="${x}"]`)?.focus();
+});
+
+/* ---------- who's who ---------- */
+function renderPeople(){
+  const term=$('#q').value.trim().toLowerCase(),onlyNew=pressed($('#onlynew')),hide=pressed($('#hidenames'));
+  $('#secbar').innerHTML=[{id:'all',title:'All',rows:P.sections.flatMap(s=>s.rows)},...P.sections].map(s=>`<button class="chip" type="button" data-s="${esc(s.id)}" aria-pressed="${s.id===sec}">${esc(s.title)}<span class="n">${s.rows.length}</span></button>`).join('');
+  let out='',shown=0,total=0;
+  for(const s of P.sections){
+    total+=s.rows.length;
+    if(sec!=='all'&&s.id!==sec)continue;
+    const rows=s.rows.filter(r=>(!onlyNew||r.new)&&(!term||[r.post,r.name,r.note,r.since].join(' ').toLowerCase().includes(term)));
+    if(!rows.length)continue;shown+=rows.length;
+    const label=s.id==='cms'?'State / UT':s.id==='cabinet'?'Ministry':'Post';
+    out+=`<div class="sec"><h2>${esc(s.title)}${s.source?`<small>${esc(s.source)}</small>`:''}</h2><table class="stack"><thead><tr><th>${label}</th><th>Name</th><th>Since</th><th>Note</th></tr></thead><tbody>${
+      rows.map(r=>`<tr><td>${hl(r.post,term)}</td><td class="nm">${hide?`<button class="reveal" type="button" data-n="${esc(r.name)}">Show name</button>`:hl(r.name,term)}${r.new?'<span class="new">New in 2026</span>':''}</td><td class="dt">${hl(r.since||'',term)}</td><td class="nt">${hide?'':hl(r.note||'',term)}</td></tr>`).join('')
+    }</tbody></table></div>`;
+  }
+  $('#pcount').textContent=shown===total?`${total} posts`:`Showing ${shown} of ${total} posts`;
+  $('#people').innerHTML=out||'<p class="empty">Nothing matches. Try a shorter search, or turn off “New in 2026 only”.</p>';
+}
+$('#q').addEventListener('input',renderPeople);
+$('#onlynew').addEventListener('click',e=>{toggle(e.currentTarget);renderPeople()});
+$('#hidenames').addEventListener('click',e=>{toggle(e.currentTarget);renderPeople()});
+$('#secbar').addEventListener('click',e=>{const b=e.target.closest('[data-s]');if(!b)return;sec=b.dataset.s;renderPeople()});
+$('#people').addEventListener('click',e=>{const b=e.target.closest('.reveal');if(b)b.replaceWith(b.dataset.n)});
+
+/* ---------- changes ---------- */
+function renderChanges(){
+  const list=pressed($('#newest'))?P.changes.slice().reverse():P.changes;
+  $('#tl').innerHTML=list.map(c=>`<li><b>${esc(c.d)}</b><span>${esc(c.t)}</span></li>`).join('');
+  const up=P.upcoming||[];$('#soon').hidden=!up.length;
+  $('#up').innerHTML=up.map(c=>`<li><b>${esc(c.d)}</b><span>${esc(c.t)}</span></li>`).join('');
+}
+$('#newest').addEventListener('click',e=>{toggle(e.currentTarget);renderChanges()});
+
+/* ---------- quiz ---------- */
+const sets=['All','People','News','New in 2026','Missed'],lens=[[10,'10 questions'],[20,'20 questions'],[0,'Whole set']];
+let qset='All',qlen=10,quiz=[],res=[],misses=[],qi=0,answered=false;
+const missed=new Set(store.get('gk-missed',[]));
+/* Each chief minister can be asked two ways (state to name, name to state). A normal round
+   picks one way at random so states do not crowd out the other sections; the Missed set keeps both. */
+function pool(both){
+  const qs=[];
+  for(const s of P.sections){
+    const names=[...new Set(s.rows.map(r=>r.name))],posts=s.rows.map(r=>r.post);
+    const ask=s.id==='cms'?'Who is the Chief Minister?':s.id==='cabinet'?'Which Union minister holds this portfolio?':'Who holds this post?';
+    for(const r of s.rows){
+      const why=[r.name+(s.id==='cms'?' is Chief Minister of ':s.id==='cabinet'?' holds ':' is ')+r.post,r.note,r.since?'In office since '+r.since:''].filter(Boolean).join('. ')+'.';
+      const flip=s.id==='cms'&&(both||Math.random()<.5);
+      if(!flip||both)qs.push({id:`p|${s.id}|${r.post}`,kind:'People',ask,q:r.post,a:r.name,w:shuffle(names.filter(n=>n!==r.name)).slice(0,3),tag:s.title,new:!!r.new,why});
+      if(flip)qs.push({id:`r|${s.id}|${r.post}`,kind:'People',ask:'Chief Minister of which state or UT?',q:r.name,a:r.post,w:shuffle(posts.filter(p=>p!==r.post)).slice(0,3),tag:s.title,new:!!r.new,why});
+    }
+  }
+  for(const i of N.items)if(i.q&&i.a&&Array.isArray(i.w)&&i.w.length)qs.push({id:`n|${i.date}|${i.head}`,kind:'News',ask:'',q:i.q,a:i.a,w:i.w.slice(0,3),tag:'News, '+fmt(i.date),why:i.sum});
+  return qs;
+}
+function inSet(x){return qset==='All'||(qset==='Missed'?missed.has(x.id):qset==='New in 2026'?x.new:x.kind===qset)}
+function startQuiz(list){
+  quiz=list||shuffle(pool(qset==='Missed').filter(inSet));
+  if(!list&&qlen)quiz=quiz.slice(0,qlen);
+  quiz.forEach(x=>x.opts=shuffle([x.a,...x.w]));
+  res=[];misses=[];qi=0;showQ();
+}
+function showQ(){
+  $('#qbar').innerHTML=sets.map(m=>`<button class="chip" type="button" data-m="${m}" aria-pressed="${m===qset}">${m}${m==='Missed'?`<span class="n">${missed.size}</span>`:''}</button>`).join('');
+  $('#lenbar').innerHTML=lens.map(([n,t])=>`<button class="chip" type="button" data-n="${n}" aria-pressed="${n===qlen}">${t}</button>`).join('');
+  const box=$('#qz');
+  if(!quiz.length){box.innerHTML=`<p>${qset==='Missed'?'Nothing missed yet. Questions you get wrong collect here so you can try them again.':'No questions in this set yet.'}</p>`;return}
+  const score=res.filter(r=>r==='ok').length;
+  if(qi>=quiz.length){
+    const pct=Math.round(score/quiz.length*100),best=store.get('gk-best-pct',{}),old=best[qset];
+    if(old==null||pct>old){best[qset]=pct;store.set('gk-best-pct',best)}
+    box.innerHTML=`<h3>You scored ${score} of ${quiz.length}</h3><p class="ask">${pct}% this round. ${old==null?'First round in this set.':pct>old?`New best, up from ${old}%.`:`Best in this set: ${old}%.`}</p>${
+      misses.length?`<ol class="rev">${misses.map(m=>`<li><span>${m.x.ask?esc(m.x.ask)+' ':''}<b>${esc(m.x.q)}</b></span><span class="y">You marked: ${esc(m.pick)}</span><span class="c">Answer: ${esc(m.x.a)}</span></li>`).join('')}</ol>`:'<p>Nothing to review. Every answer was right.</p>'
+    }<div class="acts"><button class="next" type="button" id="again">Start a new round</button>${misses.length?'<button class="next alt" type="button" id="retry">Retry the ones I missed</button>':''}</div>`;
+    return;
+  }
+  const x=quiz[qi];answered=false;
+  box.innerHTML=`<div class="meta"><span>${esc(x.tag)}</span><span>Question ${qi+1} of ${quiz.length}</span><span>Score ${score}</span></div>${
+    quiz.length<=20?`<div class="dots" aria-hidden="true">${quiz.map((_,i)=>`<i class="${res[i]||(i===qi?'cur':'')}"></i>`).join('')}</div>`:''
+    }${x.ask?`<p class="ask">${esc(x.ask)}</p>`:''}<h3>${esc(x.q)}</h3><div class="opts">${
+    x.opts.map((o,i)=>`<button class="opt" type="button" data-i="${i}"><span class="bub">${'ABCD'[i]}</span><span>${esc(o)}</span></button>`).join('')
+    }</div><div class="fb" id="fb" aria-live="polite"></div><p class="keys" id="keys">Keyboard: press 1 to 4 or A to D to answer, then Enter for the next question.</p>`;
+}
+function answer(i){
+  if(answered||qi>=quiz.length)return;const x=quiz[qi],pick=x.opts[i];if(pick==null)return;
+  answered=true;const ok=pick===x.a;res[qi]=ok?'ok':'no';
+  if(ok)missed.delete(x.id);else{missed.add(x.id);misses.push({x,pick})}
+  store.set('gk-missed',[...missed]);
+  document.querySelectorAll('.opt').forEach((b,j)=>{
+    b.disabled=true;
+    if(x.opts[j]===x.a){b.classList.add('ok');b.insertAdjacentHTML('beforeend','<span class="mk">Correct answer</span>')}
+    else if(j===i){b.classList.add('no');b.insertAdjacentHTML('beforeend','<span class="mk">Your answer</span>')}
+  });
+  $('.dots i.cur')?.classList.replace('cur',res[qi]);
+  $('#fb').innerHTML=`<b>${ok?'Correct.':'Not quite. The answer is '+esc(x.a)+'.'}</b>${x.why?esc(x.why):''}`;
+  $('#keys')?.remove();
+  $('#qz').insertAdjacentHTML('beforeend',`<div class="acts"><button class="next" type="button" id="nextq">${qi+1<quiz.length?'Next question':'See my result'}</button></div>`);
+  $('#nextq').focus();
+  $('#qbar [data-m="Missed"] .n').textContent=missed.size;
+}
+$('#qbar').addEventListener('click',e=>{const b=e.target.closest('[data-m]');if(!b)return;qset=b.dataset.m;startQuiz()});
+$('#lenbar').addEventListener('click',e=>{const b=e.target.closest('[data-n]');if(!b)return;qlen=+b.dataset.n;startQuiz()});
+$('#qz').addEventListener('click',e=>{
+  if(e.target.id==='again'){startQuiz();return}
+  if(e.target.id==='retry'){startQuiz(shuffle(misses.map(m=>m.x)));return}
+  if(e.target.id==='nextq'){qi++;showQ();return}
+  const b=e.target.closest('.opt');if(b)answer(+b.dataset.i);
+});
+addEventListener('keydown',e=>{
+  if(!P||view()!=='quiz'||e.ctrlKey||e.metaKey||e.altKey||e.target.matches('input,textarea'))return;
+  const i='1234'.indexOf(e.key)>=0?'1234'.indexOf(e.key):'abcd'.indexOf(e.key.toLowerCase());
+  if(e.key.length===1&&i>=0)answer(i);
+});
+
+/* ---------- load ---------- */
+Promise.all(['data/people.json','data/news.json'].map(u=>fetch(u,{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(u);return r.json()})))
+.then(([p,n])=>{
+  P=p;N=n;
+  $('#checked').textContent='Posts checked '+fmt(P.checked);
+  const u=$('#updated');u.textContent='News updated '+ago(N.updated);u.classList.toggle('stale',daysAgo(N.updated)>1);
+  renderNews();renderPeople();renderChanges();startQuiz();
+}).catch(err=>{
+  console.error(err);
+  $('#checked').textContent='Data could not load';
+  $('#newslist').innerHTML=location.protocol==='file:'
+    ?'<p class="empty">This page reads its data over a local web server, so it cannot run by double-clicking <code>index.html</code>. Double-click <code>start.bat</code> in this folder instead, or run <code>python -m http.server 8000</code> here and open <code>http://localhost:8000</code>.</p>'
+    :'<p class="empty">The data files did not load. Check that <code>data/people.json</code> and <code>data/news.json</code> exist and are valid JSON, then reload.</p>';
+});
+}
+</script>
+</body>
+</html>
