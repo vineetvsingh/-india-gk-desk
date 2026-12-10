@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-09T23:53:15Z",
+"updated": "2026-12-10T00:53:15Z",
 "items": [
 {
 "t": "2026-12-09T23:07:03Z",
@@ -21,6 +21,13 @@
 "head": "U.S. Fed rate hike: Fed chair says not late in raising rates to fight inflation",
 "src": "The Hindu",
 "url": "https://www.thehindu.com/business/Economy/us-fed-rate-hike-fed-chair-says-not-late-in-raising-rates-to-fight-inflation/article71797209.ece"
+},
+{
+"t": "2026-12-09T20:05:29Z",
+"cat": "Economy",
+"head": "Inflation pushes families into debt trap in Tamil Nadu",
+"src": "The Hindu",
+"url": "https://www.thehindu.com/news/national/tamil-nadu/inflation-pushes-families-into-debt-trap-in-tamil-nadu/article71796368.ece"
 },
 {
 "t": "2026-12-09T19:06:56Z",
@@ -105,6 +112,13 @@
 "head": "Bangladesh seeks new Ganga Water Treaty with guarantee clause from 1977 pact",
 "src": "The Hindu",
 "url": "https://www.thehindu.com/news/international/bangladesh-proposes-new-ganges-water-pact-seeks-guarantee-clause-to-prevent-deprivation/article71795069.ece"
+},
+{
+"t": "2026-12-09T17:24:03Z",
+"cat": "Science",
+"head": "Seeing COP31 through a metaphor",
+"src": "The Hindu",
+"url": "https://www.thehindu.com/news/international/seeing-cop31-through-a-metaphor/article71795262.ece"
 },
 {
 "t": "2026-12-09T16:57:20Z",
@@ -2695,20 +2709,6 @@
 "head": "RBI may raise rates again as inflation bites: What it means for your EMIs",
 "src": "The Indian Express",
 "url": "https://indianexpress.com/article/explained/explained-economics/rbi-repo-rate-hike-2026-home-loan-emi-impact-10983822/"
-},
-{
-"t": "2026-11-30T00:15:40Z",
-"cat": "Polity",
-"head": "Delimitation: Why Constituent Assembly linked Lok Sabha seats to population",
-"src": "The Indian Express",
-"url": "https://indianexpress.com/article/explained/explained-history/delimitation-constituent-assembly-lok-sabha-seats-population-10984041/"
-},
-{
-"t": "2026-11-29T23:58:12Z",
-"cat": "Science",
-"head": "China’s Shenzhou-23 spacecraft with Pakistani astronaut returns safely: state media",
-"src": "The Hindu",
-"url": "https://www.thehindu.com/sci-tech/science/chinas-shenzhou-23-spacecraft-with-pakistani-astronaut-returns-safely-state-media/article71759342.ece"
 }
 ]
 }
