@@ -1,6 +1,111 @@
 {
-"updated": "2026-12-10T05:53:14Z",
+"updated": "2026-12-10T06:53:14Z",
 "items": [
+{
+"t": "2026-12-10T06:53:14Z",
+"cat": "Economy",
+"head": "Foreign Exchange Turnover Data: November 23, 2026 – November 27, 2026",
+"src": "RBI",
+"url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64168"
+},
+{
+"t": "2026-12-10T06:53:14Z",
+"cat": "Economy",
+"head": "Foreign Exchange Turnover Data: November 16, 2026 – November 20, 2026",
+"src": "RBI",
+"url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64167"
+},
+{
+"t": "2026-12-10T06:53:14Z",
+"cat": "Economy",
+"head": "Foreign Exchange Turnover Data: November 09, 2026 – November 13, 2026",
+"src": "RBI",
+"url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64166"
+},
+{
+"t": "2026-12-10T06:53:14Z",
+"cat": "Economy",
+"head": "Foreign Exchange Turnover Data: November 02, 2026 – November 06, 2026",
+"src": "RBI",
+"url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64165"
+},
+{
+"t": "2026-12-10T06:43:22Z",
+"cat": "National",
+"head": "I&B Ministry to establish two new CBFC regional offices in Chandigarh and Ahmedabad",
+"src": "News On AIR",
+"url": "https://newsonair.gov.in/ib-ministry-to-establish-two-new-cbfc-regional-offices-in-chandigarh-and-ahmedabad/"
+},
+{
+"t": "2026-12-10T06:41:43Z",
+"cat": "National",
+"head": "Vice President urges citizens to treat human rights as a shared responsibility at Human Rights Day event",
+"src": "News On AIR",
+"url": "https://newsonair.gov.in/vice-president-urges-citizens-to-treat-human-rights-as-a-shared-responsibility-at-human-rights-day-event/"
+},
+{
+"t": "2026-12-10T06:28:00Z",
+"cat": "Days",
+"head": "Prime Minister pays tribute to martyrs of Assam Movement on Swahid Diwas",
+"src": "PIB",
+"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE53WmxTSlV0WDRaWGhZUGJ3MXNxOUlCaF9yNUNnZVpyMzJtRkQxRk9IVUFJSXpHVnZIX3JjWVJzSzhJM1ZlcFpDV1RDTG9RQ3VaNVVudDQya0NVZmRhb0FLQkVvbEQtT0pGUmlF?oc=5"
+},
+{
+"t": "2026-12-10T06:23:00Z",
+"cat": "Government",
+"head": "Prime Minister shares Sanskrit Subhashitam emphasizing on righteousness, selflessness and duty",
+"src": "PIB",
+"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5FY3NxV1JDNnowXzZGVG9LMUt2MmpESUVxQTBTb3Z0OFEwX3dTNXAwb295NGNJVW9QWnlEZmotYk5pUkJ0TW45N2RkY055UDh4c3dTb0NvbnNPLVhra2FXQmdGTVRnVmhtLVUw?oc=5"
+},
+{
+"t": "2026-12-10T06:15:23Z",
+"cat": "World",
+"head": "India’s Infosys signs contract with Sri Lanka’s Ministry of Digital Economy for Unique Digital Identity project",
+"src": "News On AIR",
+"url": "https://newsonair.gov.in/indias-infosys-signs-contract-with-sri-lankas-ministry-of-digital-economy-for-unique-digital-identity-project/"
+},
+{
+"t": "2026-12-10T06:14:11Z",
+"cat": "World",
+"head": "What is the 30-year-old Ganga Water Treaty about?",
+"src": "The Hindu",
+"url": "https://www.thehindu.com/news/national/what-is-the-ganga-water-treaty-and-where-do-india-and-bangladesh-stand/article71794735.ece"
+},
+{
+"t": "2026-12-10T06:09:23Z",
+"cat": "World",
+"head": "Bangladesh urges India to begin talks on Ganga Water Treaty",
+"src": "The Hindu",
+"url": "https://www.thehindu.com/news/international/bangladesh-urges-india-to-begin-talks-on-ganga-water-treaty/article71774783.ece"
+},
+{
+"t": "2026-12-10T06:06:42Z",
+"cat": "World",
+"head": "Will consider Bihar’s concerns before Ganga treaty renewal, says Jaishankar",
+"src": "The Hindu",
+"url": "https://www.thehindu.com/news/national/will-consider-bihars-concerns-before-ganga-treaty-renewal-says-jaishankar/article71419960.ece"
+},
+{
+"t": "2026-12-10T06:01:36Z",
+"cat": "World",
+"head": "Ganga Water Treaty is ‘flawed’, needs to be updated: Bangladesh river expert",
+"src": "The Hindu",
+"url": "https://www.thehindu.com/news/international/ganga-water-treaty-is-flawed-needs-to-be-updated-bangladesh-river-expert/article71552590.ece"
+},
+{
+"t": "2026-12-10T05:59:46Z",
+"cat": "World",
+"head": "Iran reports explosions and fires involving oil tankers in Strait of Hormuz",
+"src": "News On AIR",
+"url": "https://newsonair.gov.in/iran-reports-explosions-and-fires-involving-oil-tankers-in-strait-of-hormuz/"
+},
+{
+"t": "2026-12-10T05:57:42Z",
+"cat": "World",
+"head": "Bangladesh Police arrest former Awami League MP and two other senior party leaders",
+"src": "News On AIR",
+"url": "https://newsonair.gov.in/bangladesh-police-arrest-former-awami-league-mp-and-two-other-senior-party-leaders/"
+},
 {
 "t": "2026-12-10T05:52:19Z",
 "cat": "National",
@@ -9,11 +114,25 @@
 "url": "https://newsonair.gov.in/sri-lanka-invites-indian-investors-to-partner-in-affordable-housing-and-water-infrastructure-projects/"
 },
 {
+"t": "2026-12-10T05:45:36Z",
+"cat": "Government",
+"head": "FAQ: Press Information Bureau",
+"src": "PIB",
+"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1LWGhBRTFIMTRscHVvcEtLYkdDenREekdHMHdUUk14cTBNOG5nRTZ2OG5pYVVIMW10R1hYbDQ4YzVKYkJ1cl9hcVZ1Sk5XWGowdkRvcVIyZ204NjNlQ3VHa1pVdmcxTVVKS3c4?oc=5"
+},
+{
 "t": "2026-12-10T05:43:55Z",
 "cat": "Sports",
 "head": "FIH Youth Hockey5s World Cup: Indian women’s team wins both pool matches, men’s team defeats Bangladesh",
 "src": "News On AIR",
 "url": "https://newsonair.gov.in/fih-youth-hockey5s-world-cup-indian-womens-team-wins-both-pool-matches-mens-team-defeats-bangladesh/"
+},
+{
+"t": "2026-12-10T05:25:58Z",
+"cat": "Government",
+"head": "Apply for Fresh Accreditation",
+"src": "PIB",
+"url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRlVCblhHY21HUkhsMlFzdmstR0hJdzVoWHpoaFU2bDdEaDNxQ0RoMjVIQzFGNGZYTzFqTzJMMXItSEhvcnBUcUg5cGlkR2Q3Q3poUDF3aW1zYVh6MG5mR3BMV2JaMHIzVzYtQVRUamhweUZrdEd5R21mLVRVVGstV1IxMHVyUQ?oc=5"
 },
 {
 "t": "2026-12-10T04:54:49Z",
@@ -28,6 +147,13 @@
 "head": "Defence Minister Rajnath Singh pays tribute to freedom fighter Prafulla Chaki on his birth anniversary",
 "src": "News On AIR",
 "url": "https://newsonair.gov.in/defence-minister-rajnath-singh-pays-tribute-to-freedom-fighter-prafulla-chaki-on-his-birth-anniversary/"
+},
+{
+"t": "2026-12-10T04:36:32Z",
+"cat": "Sports",
+"head": "Indian Army successfully hosts U-19 & U-23 Asian Rowing Championships 2026 at Pune",
+"src": "PIB",
+"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1hbnBRcDc3eHVQM3lvM0Y3YXhwbmZ6S3hTX0RFR2NkbEhVVy1scHNvbFowZ25pUjNFUWdaYk9nNGhOTWNFaW52Y3R5TVJ1eVhXbFlKQnR4THdacVN4OEg0cGpjYzVfeTF1Vm1z?oc=5"
 },
 {
 "t": "2026-12-10T04:20:55Z",
@@ -2674,132 +2800,6 @@
 "head": "UPSC Mains Answer Practice — GS 2: social conscience deficit and delimitation (Week 183)",
 "src": "The Indian Express",
 "url": "https://indianexpress.com/article/upsc-current-affairs/upsc-essentials/upsc-mains-answer-practice-gs-2-week-183-10987908/"
-},
-{
-"t": "2026-12-02T05:51:31Z",
-"cat": "Polity",
-"head": "Lok Sabha to have 850 members now: What history, data say on MPs’ role, limitations",
-"src": "The Indian Express",
-"url": "https://indianexpress.com/article/explained/explained-politics/mp-responsibilities-lok-sabha-role-duties-powers-delimitation-10987798/"
-},
-{
-"t": "2026-12-02T02:57:09Z",
-"cat": "Appointments",
-"head": "All eyes on new chairman Jagannath Nayak as Centre splits DRDO leadership",
-"src": "The Hindu",
-"url": "https://www.thehindu.com/sci-tech/science/all-eyes-on-new-chairman-jagannath-nayak-as-centre-splits-drdo-leadership/article71767712.ece"
-},
-{
-"t": "2026-12-02T00:28:26Z",
-"cat": "Polity",
-"head": "Delimitation Bills likely to clear Rajya Sabha, but why Upper House stands to lose",
-"src": "The Indian Express",
-"url": "https://indianexpress.com/article/explained/explained-politics/rajya-sabha-delimitation-bills-numbers-impact-10986973/"
-},
-{
-"t": "2026-12-01T19:29:05Z",
-"cat": "Appointments",
-"head": "Scientist Jagannath Nayak appointed new DRDO chief",
-"src": "The Hindu",
-"url": "https://www.thehindu.com/news/national/scientist-jagannath-nayak-appointed-new-drdo-chief/article71766718.ece"
-},
-{
-"t": "2026-12-01T14:11:41Z",
-"cat": "Economy",
-"head": "UPSC Key: The Constitution amendment Bill, Latest Census Figures and Fiscal Deficit",
-"src": "The Indian Express",
-"url": "https://indianexpress.com/article/upsc-current-affairs/upsc-key-the-constitution-amendment-bill-latest-census-figures-and-fiscal-deficit-10987037/"
-},
-{
-"t": "2026-12-01T13:19:47Z",
-"cat": "Polity",
-"head": "Why Indira Gandhi froze delimitation in 1976, and why Vajpayee extended that in 2001",
-"src": "The Indian Express",
-"url": "https://indianexpress.com/article/explained/explained-politics/delimitation-why-indira-gandhi-froze-1976-vajpayee-extend-2001-10986944/"
-},
-{
-"t": "2026-12-01T12:44:54Z",
-"cat": "Exam prep",
-"head": "Knowledge Nugget | Cheer Pheasant: How conservation breeding is helping revive its wild population",
-"src": "The Indian Express",
-"url": "https://indianexpress.com/article/upsc-current-affairs/upsc-essentials/nugget-cheer-pheasant-conservation-breedin-revive-himalyan-bird-upsc-10985861/"
-},
-{
-"t": "2026-12-01T10:45:12Z",
-"cat": "Science",
-"head": "Scientists urge end to impasse over IPCC climate reports",
-"src": "The Hindu",
-"url": "https://www.thehindu.com/sci-tech/energy-and-environment/scientists-urge-end-to-impasse-over-ipcc-climate-reports/article71764643.ece"
-},
-{
-"t": "2026-12-01T09:58:21Z",
-"cat": "Economy",
-"head": "Centre’s GST collections jump 27% to ₹2.16 lakh crore in November, reflecting festive season activity",
-"src": "The Hindu",
-"url": "https://www.thehindu.com/business/Economy/gross-gst-mop-up-rises-27-to-over-216-lakh-crore-in-november/article71764021.ece"
-},
-{
-"t": "2026-12-01T09:14:41Z",
-"cat": "Economy",
-"head": "UPI transactions ease from festive high to ₹31.13 lakh crore in November",
-"src": "The Hindu",
-"url": "https://www.thehindu.com/business/Economy/upi-transactions-ease-from-festive-high-to-3113-lakh-crore-in-november/article71764209.ece"
-},
-{
-"t": "2026-12-01T09:10:52Z",
-"cat": "Exam prep",
-"head": "UPSC Mains Answer Practice — GS 3: wildlife conservation and India’s progress in energy transition (Week 183)",
-"src": "The Indian Express",
-"url": "https://indianexpress.com/article/upsc-current-affairs/upsc-essentials/upsc-mains-answer-practice-gs-3-week-183-10986106/"
-},
-{
-"t": "2026-12-01T08:30:59Z",
-"cat": "Polity",
-"head": "How ‘Abdul’ became a trope in India’s political lexicon, from a slur to Parliament",
-"src": "The Indian Express",
-"url": "https://indianexpress.com/article/explained/explained-politics/how-abdul-became-a-trope-owaisi-amit-shah-10986380/"
-},
-{
-"t": "2026-12-01T07:26:53Z",
-"cat": "Economy",
-"head": "‘Sizzling’ exports gave GDP growth a lift in Sept quarter. Will it hold?",
-"src": "The Indian Express",
-"url": "https://indianexpress.com/article/explained/explained-economics/sizzling-exports-gave-gdp-growth-a-lift-in-sept-quarter-will-it-hold-10986184/"
-},
-{
-"t": "2026-12-01T05:17:09Z",
-"cat": "Polity",
-"head": "Delimitation and women’s reservation bills: How the RJD and JD(U)’s stands have evolved",
-"src": "The Indian Express",
-"url": "https://indianexpress.com/article/explained/explained-politics/delimitation-womens-reservation-bills-rjd-jdu-stands-explained-10985953/"
-},
-{
-"t": "2026-12-01T00:36:41Z",
-"cat": "Economy",
-"head": "From capex to exports: Why India is delivering world-beating growth",
-"src": "The Indian Express",
-"url": "https://indianexpress.com/article/explained/explained-economics/india-gdp-growth-q2-fy27-key-drivers-10985451/"
-},
-{
-"t": "2026-11-30T16:40:37Z",
-"cat": "Economy",
-"head": "IIP growth surges to series-high of 13.2% in October 2026 on low-base effect",
-"src": "The Hindu",
-"url": "https://www.thehindu.com/business/Economy/iip-growth-surges-to-series-high-of-132-in-october-2026-on-low-base-effect/article71761184.ece"
-},
-{
-"t": "2026-11-30T15:31:36Z",
-"cat": "Economy",
-"head": "GDP growth quickens to 7.9% in Q2 on the back of manufacturing, construction and utilities",
-"src": "The Hindu",
-"url": "https://www.thehindu.com/business/Economy/indias-gdp-grows-79-in-july-september-2026-quarter-fy/article71760815.ece"
-},
-{
-"t": "2026-11-30T14:39:42Z",
-"cat": "Exam prep",
-"head": "UPSC Key: Gerrymandering, OTT Platforms and Karthigai Deepam festival",
-"src": "The Indian Express",
-"url": "https://indianexpress.com/article/upsc-current-affairs/upsc-key-gerrymandering-ott-platforms-and-karthigai-deepam-festival-10985355/"
 }
 ]
 }
