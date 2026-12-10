@@ -1,6 +1,13 @@
 {
-"updated": "2026-12-10T20:53:17Z",
+"updated": "2026-12-10T21:53:18Z",
 "items": [
+{
+"t": "2026-12-10T21:02:00Z",
+"cat": "Government",
+"head": "Prime Minister meets with Prime Minister of the Czech Republic",
+"src": "PIB",
+"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBINkloMER0UXB4Z1JaUGxVQjBjNFV6MFBweTJOUGRhd25aQW0yVlN5WHRVamMwZ3hMOC1qQmFvSi0zcnU2YzBmaVl6OUsyZW14aUkwLXBxYjhpOWEzaEtTRkdfZGVQTG53S19r?oc=5"
+},
 {
 "t": "2026-12-10T20:39:33Z",
 "cat": "Polity",
@@ -812,6 +819,13 @@
 "head": "US Secretary of State Marco Rubio says Russia-Ukraine war likely to continue, urges NATO allies to prepare for prolonged conflict",
 "src": "News On AIR",
 "url": "https://newsonair.gov.in/us-secretary-of-state-marco-rubio-says-russia-ukraine-war-likely-to-continue-urges-nato-allies-to-prepare-for-prolonged-conflict/"
+},
+{
+"t": "2026-12-10T07:34:03Z",
+"cat": "Polity",
+"head": "Rahul Gandhi, Modi and the Congress revival after delimitation",
+"src": "Frontline Magazine",
+"url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUWxobmZxcUlQd3dROS1MQ0ZrSDJPVWRMb3Nqd2kzeEh0RTA5YkhuZ2dOT205SVJDVmtTdnZSQWZ6YVIyMjJ1Ukx2TURsVElTd3BfX05RLUFpM1JlNERKbFBLSTRiMTQ0WXlTTmV0X0prR1V2MUpDOENiY2NILUZtTVVlaURVZm1hYmppSW03M0hwV01WaUs0T9IBnwFBVV95cUxNRUVfNl9KODd5NTdzcjUxSFNFWGFiZnBVc25WYTZsZG5GcC1kckJQTU1aUlUwVG0wUUgtSW5rRGhkVzVuVUZObmZ0cVNuZC1reXA2Rkp6VXl3dmVZVFNXYWxTOEV5ZjlnTWtPLXB0YXJWekhDSkNrZFlaOW84T1h0NWNqNHRsVTRDYS03MVUtQTN0RUhuR2U2T2FpTk44WE0?oc=5"
 },
 {
 "t": "2026-12-10T07:33:27Z",
@@ -2786,20 +2800,6 @@
 "head": "RBI issues Draft Amendment Directions for ‘Disclosure of Interest Rates on Loans by Regulated Entities’",
 "src": "RBI",
 "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64150"
-},
-{
-"t": "2026-12-08T16:05:00Z",
-"cat": "Government",
-"head": "National Zoological Park organises One Health Sensitisation Workshop and Health Check-up Camp to promote Integrated Health Awareness",
-"src": "PIB",
-"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ZM1pZek9VVFExeUhCX0ZMMnpCZEVlMG1zd2FnQmZERGVRZzJrdlNpTU03cW11Z0Y0bGhGZUU4b1JlTXFsRkdvYUZCbkRKOVdrUWdlWGQ3eVZuTFlsWXBWdUY5RnAzbEp6ZWxF?oc=5"
-},
-{
-"t": "2026-12-08T15:49:34Z",
-"cat": "Defence",
-"head": "India-Nepal joint Military exercise SURYAKIRAN concludes",
-"src": "News On AIR",
-"url": "https://newsonair.gov.in/india-nepal-joint-military-exercise-suryakiran-concludes/"
 }
 ]
 }
