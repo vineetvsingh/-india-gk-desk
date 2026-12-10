@@ -1,6 +1,20 @@
 {
-"updated": "2026-12-10T17:53:16Z",
+"updated": "2026-12-10T18:53:16Z",
 "items": [
+{
+"t": "2026-12-10T18:03:03Z",
+"cat": "Science",
+"head": "Mountain communities bear brunt of climate change, says economist",
+"src": "The Hindu",
+"url": "https://www.thehindu.com/news/national/kerala/mountain-communities-bear-brunt-of-climate-change-says-economist/article71799536.ece"
+},
+{
+"t": "2026-12-10T17:57:28Z",
+"cat": "Polity",
+"head": "Supreme Court seeks Bengal’s response on plea alleging denial of benefits to deleted voters",
+"src": "The Hindu",
+"url": "https://www.thehindu.com/news/national/west-bengal/supreme-court-seeks-bengals-response-on-plea-alleging-denial-of-benefits-to-deleted-voters/article71800894.ece"
+},
 {
 "t": "2026-12-10T17:51:19Z",
 "cat": "Sports",
@@ -1647,6 +1661,13 @@
 "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64162"
 },
 {
+"t": "2026-12-09T13:52:39Z",
+"cat": "World",
+"head": "Hasina ‘key factor’ in tensions over Ganges water treaty with India: Bangladesh",
+"src": "The Hindu",
+"url": "https://www.thehindu.com/news/international/hasina-key-factor-in-tensions-over-ganges-water-treaty-with-india-bangladesh/article71791848.ece"
+},
+{
 "t": "2026-12-09T13:50:00Z",
 "cat": "Government",
 "head": "National Policy for Heritage Public-Private Partnerships",
@@ -2779,27 +2800,6 @@
 "head": "Union Minister Dr. Mansukh Mandaviya to inaugurate 87 new MY Bharat district offices across 18 States/UTs on December 9",
 "src": "PIB",
 "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE12SVhqRG5yNVM5QnJ3OG1Vcmc3UVo2X2ZVb2NwUmwwNG9sbVhCbXJtWUdJazVHeERrSjJGVGlyRS0yMnJDZmRMVkk3Y0hjUG5mNHJURTBVdkN1dFJwMEZCM0gwdTZiU3RFc2xN?oc=5"
-},
-{
-"t": "2026-12-08T14:45:13Z",
-"cat": "National",
-"head": "Eight SIPs approved for ITI clusters across six states",
-"src": "News On AIR",
-"url": "https://newsonair.gov.in/eight-sips-approved-for-iti-clusters-across-six-states/"
-},
-{
-"t": "2026-12-08T14:42:38Z",
-"cat": "Sports",
-"head": "Esha Singh crowned ISSF Women’s Pistol Shooter of the Year",
-"src": "News On AIR",
-"url": "https://newsonair.gov.in/esha-singh-crowned-issf-womens-pistol-shooter-of-the-year/"
-},
-{
-"t": "2026-12-08T14:35:10Z",
-"cat": "World",
-"head": "India and Kenya sign Extradition Treaty after Joint Commission Meeting",
-"src": "News On AIR",
-"url": "https://newsonair.gov.in/india-and-kenya-sign-extradition-treaty-after-joint-commission-meeting/"
 }
 ]
 }
