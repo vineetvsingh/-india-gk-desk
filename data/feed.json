@@ -1,6 +1,48 @@
 {
-"updated": "2026-12-11T15:53:14Z",
+"updated": "2026-12-11T16:34:28Z",
 "items": [
+{
+"t": "2026-12-11T16:31:38Z",
+"cat": "Polity",
+"head": "Karnataka will not accept delimitation Bill, says Shivakumar; BJP protests",
+"src": "The Hindu",
+"url": "https://www.thehindu.com/news/national/karnataka/karnataka-will-not-accept-delimitation-bill-says-shivakumar-bjp-protests/article71805159.ece"
+},
+{
+"t": "2026-12-11T16:22:21Z",
+"cat": "Defence",
+"head": "Army chief reviews 32 shortlisted innovations at Inno-Yoddha 2026-27",
+"src": "The Hindu",
+"url": "https://www.thehindu.com/news/national/army-chief-reviews-32-shortlisted-innovations-at-inno-yoddha-2026-27/article71804909.ece"
+},
+{
+"t": "2026-12-11T16:15:16Z",
+"cat": "World",
+"head": "India-Bangladesh Ganga treaty expires; deadlock continues",
+"src": "The Hindu",
+"url": "https://www.thehindu.com/news/national/india-bangladesh-ganga-treaty-expires-deadlock-continues/article71804891.ece"
+},
+{
+"t": "2026-12-11T15:59:29Z",
+"cat": "Sports",
+"head": "Kannur varsity to host three sports championships",
+"src": "The Hindu",
+"url": "https://www.thehindu.com/news/national/kerala/kannur-varsity-to-host-three-sports-championships/article71804906.ece"
+},
+{
+"t": "2026-12-11T15:58:44Z",
+"cat": "National",
+"head": "HM Amit Shah says govt will eradicate drug cartels from India by Dec 2029",
+"src": "News On AIR",
+"url": "https://newsonair.gov.in/hm-amit-shah-says-govt-will-eradicate-drug-cartels-from-india-by-dec-2029/"
+},
+{
+"t": "2026-12-11T15:49:15Z",
+"cat": "Polity",
+"head": "CPI(M) cautions against ‘Modimandering’ through delimitation exercise",
+"src": "The Hindu",
+"url": "https://www.thehindu.com/news/national/telangana/cpim-cautions-against-modimandering-through-delimitation-exercise/article71805176.ece"
+},
 {
 "t": "2026-12-11T15:44:44Z",
 "cat": "Awards",
@@ -56,6 +98,13 @@
 "head": "Union Home Minister and Minister of Cooperation Shri Amit Shah says, drug cartels have no space to hide now",
 "src": "PIB",
 "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9vWHU4RW5rZ2piTDYtY190cXgzcmU5dDlZZEl3M3Q2Sm5BZGllYXBlRFhrTjZOemh4STlmNjRNLU1KSWV4dzZudWt4UVZKWExUWHc4VGd6b2lVek1FTURDRVE4N2VDWUM0SDVn?oc=5"
+},
+{
+"t": "2026-12-11T14:52:00Z",
+"cat": "Government",
+"head": "CCRAS Organises Nationwide Open House ‘Abhyudaya Darshan 2026’ on 58th Foundation Day",
+"src": "PIB",
+"url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE14RGJvV3ZjT2tnX0FjTnJKRWxkMXFyZHJ6MUVNVmtuOURLeEc5UWFybmxob0NvMDUwY2h2TVBjOFRFczNvd0xRWkxqVUdudWQ3bkRWeHpENnA0XzZNdDNsSGtEN2pnSzhEMUNyaWNObFNRM2pzNmJQNnJkaE0?oc=5"
 },
 {
 "t": "2026-12-11T14:47:21Z",
@@ -175,6 +224,20 @@
 "head": "MTAR Tech plans ₹1,000 crore expansion, inks MoU for 60 acres with Telangana govt.",
 "src": "The Hindu",
 "url": "https://www.thehindu.com/news/cities/Hyderabad/mtar-tech-plans-1000-crore-expansion-inks-mou-for-60-acres-with-telangana-govt/article71804001.ece"
+},
+{
+"t": "2026-12-11T13:20:51Z",
+"cat": "Government",
+"head": "PM video",
+"src": "PIB",
+"url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBxaUZCVk9lZUI3bXdnbEstWkVpa19sVVVYUzRJZzNGOV9WVWpLV1JSYndycjR0SlJ0ZFY1ZmJhbTBLa00zck11N3cxWmE4UnNsMjhBMzZXNlFuTi1oeGZfag?oc=5"
+},
+{
+"t": "2026-12-11T13:18:40Z",
+"cat": "Science",
+"head": "Cyclone Kanni weakens; Maldives to resume suspended flights gradually",
+"src": "News On AIR",
+"url": "https://newsonair.gov.in/cyclone-kanni-weakens-maldives-to-resume-suspended-flights-gradually/"
 },
 {
 "t": "2026-12-11T13:08:00Z",
@@ -2704,6 +2767,13 @@
 "url": "https://newsonair.gov.in/ib-ministry-to-set-up-2-new-regional-offices-of-cbfc-in-chandigarh-ahmedabad/"
 },
 {
+"t": "2026-12-09T15:06:21Z",
+"cat": "Economy",
+"head": "RBI eyes durable liquidity tools as core surplus seen narrowing to ₹2 trillion",
+"src": "The Hindu",
+"url": "https://www.thehindu.com/business/Economy/rbi-eyes-durable-liquidity-tools-as-core-surplus-seen-narrowing-to-2-trillion/article71795758.ece"
+},
+{
 "t": "2026-12-09T15:01:31Z",
 "cat": "National",
 "head": "Govt working to connect traditional art forms with economic development: Union Minister Giriraj Singh",
@@ -2730,76 +2800,6 @@
 "head": "NHRC takes suo motu cognizance of reported deaths of 42 students during last 3 years in Karnataka govt welfare institutions",
 "src": "News On AIR",
 "url": "https://newsonair.gov.in/nhrc-takes-suo-motu-cognizance-of-reported-deaths-of-42-students-during-last-3-years-in-karnataka-govt-welfare-institutions/"
-},
-{
-"t": "2026-12-09T14:49:33Z",
-"cat": "Science",
-"head": "Climate Conclave should mark beginning of journey for drought-proof Telangana: Minister",
-"src": "The Hindu",
-"url": "https://www.thehindu.com/news/cities/Hyderabad/climate-conclave-should-mark-beginning-of-journey-for-drought-proof-telangana-minister/article71792773.ece"
-},
-{
-"t": "2026-12-09T14:44:02Z",
-"cat": "National",
-"head": "SC upholds MP High Court’s decision in Vijaypur bypoll case; BJP’s Ramniwas Rawat to be MLA",
-"src": "News On AIR",
-"url": "https://newsonair.gov.in/sc-upholds-mp-high-courts-decision-in-vijaypur-bypoll-case-bjps-ramniwas-rawat-to-be-mla/"
-},
-{
-"t": "2026-12-09T14:37:08Z",
-"cat": "National",
-"head": "Two cyclonic systems develop on either side of Equator in Indian Ocean",
-"src": "News On AIR",
-"url": "https://newsonair.gov.in/two-cyclonic-systems-develop-on-either-side-of-equator-in-indian-ocean/"
-},
-{
-"t": "2026-12-09T14:31:18Z",
-"cat": "Days",
-"head": "West Bengal to host 19th Pravasi Bharatiya Divas, PM Modi to inaugurate convention in Kolkata",
-"src": "The Hindu",
-"url": "https://www.thehindu.com/news/national/west-bengal-to-host-19th-pravasi-bharatiya-divas-pm-modi-to-inaugurate-convention-in-kolkata/article71795914.ece"
-},
-{
-"t": "2026-12-09T14:30:36Z",
-"cat": "National",
-"head": "India, Romania discuss ways to strengthen parliamentary cooperation",
-"src": "News On AIR",
-"url": "https://newsonair.gov.in/india-romania-discuss-ways-to-strengthen-parliamentary-cooperation/"
-},
-{
-"t": "2026-12-09T14:26:34Z",
-"cat": "World",
-"head": "Law Minister Arjun Ram Meghwal calls for enhanced cooperation among notarial authorities of SCO member nations",
-"src": "News On AIR",
-"url": "https://newsonair.gov.in/law-minister-arjun-ram-meghwal-calls-enhanced-cooperation-among-notarial-authorities-of-sco-member-nations/"
-},
-{
-"t": "2026-12-09T14:25:20Z",
-"cat": "Exam prep",
-"head": "UPSC Key: Nipah Virus, MTBVac and Tirumala Temple Inscriptions",
-"src": "The Indian Express",
-"url": "https://indianexpress.com/article/upsc-current-affairs/upsc-key-nipah-virus-mtbvac-and-tirumala-temple-inscriptions-10998813/"
-},
-{
-"t": "2026-12-09T14:24:47Z",
-"cat": "National",
-"head": "PM Modi to undertake 4-nation visit to Czech Republic, Canada, US & Belgium from Dec 10",
-"src": "News On AIR",
-"url": "https://newsonair.gov.in/pm-modi-to-undertake-4-nation-visit-to-czech-republic-canada-us-belgium-from-dec-10/"
-},
-{
-"t": "2026-12-09T14:21:23Z",
-"cat": "Science",
-"head": "IIL's Japanese encephalitis vaccine shows positive results in Phase I trial",
-"src": "Business Standard",
-"url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQT3QxaF9JSFBQLXpqb3FpN3FBNndVZ2V0Y0gtS3MwUnAwcW5vd0VuYW5qNzdlOGJYZ1V1S3YxQ3JLdjZKblE0M3h6QXI0NHh3cUFwSFZLRlpoMnRVbnRmRERHQW9CeU1HdjdDeG9MOFpob3pwVGNLamVoTmVmVE4wejg3SWhKeXZvd0J0R1JYbGRGTFIyUzdldnFKMmJybzAycEhvLTlxUm5HbzA2N3FrU3Jad3l5ZDhGMVlzY2lUeVhudWhKZXZ6TjlDckx4elZyV1pHQ2QxZ08tSW_SAeABQVVfeXFMTktZVWM4Zkk5eHVXeUlXN1ZSdHdpZnhvYlRjY2lsNk05OE85ZGowMlFtTEpSclRPZ2ptYVB2TGM0WnU0OU1nNk0zWVZvM25razE2dkszVGVyX0s0Q1ZrcnVvQlI0dGNkc19LdkVxdVBON3duc2U0WW00cUxGRENGMmlETkQ4dzBGYWZJWlgxclpRdWtTNHhvTy1mc0lnZ0pSdmlNTDBDS2N5TE0yY2tRYmh2Y0xnLU1DekdadUZpZGFZVUtaLVYyR2hCa3FlSjZXTHN5cWFmX2UzSGhlc2pjMEE?oc=5"
-},
-{
-"t": "2026-12-09T14:20:36Z",
-"cat": "Appointments",
-"head": "New Mayors take charge in Rajamahendravaram, Kakinada",
-"src": "The Hindu",
-"url": "https://www.thehindu.com/news/national/andhra-pradesh/new-mayors-take-charge-in-rajamahendravaram-kakinada/article71795861.ece"
 }
 ]
 }
