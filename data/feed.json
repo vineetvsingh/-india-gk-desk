@@ -1,6 +1,20 @@
 {
-"updated": "2026-12-11T03:53:12Z",
+"updated": "2026-12-11T04:53:13Z",
 "items": [
+{
+"t": "2026-12-11T04:13:37Z",
+"cat": "Economy",
+"head": "Food inflation to be elevated for longer: Morgan Stanley chief India economist",
+"src": "Livemint",
+"url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQaHRiTzBiU3FZOFBqVUpLTFA0dnVMU1VfcVJhU0dwMkV6ZTd6S0t0Y0ZkZDd6Q0FDejlhRDdxMGsxWDI0cVM5T3dSQVNsRXlxdC1RZEdac2lRUmlUeWx5ZEVrOEk2bzZYQkRlc2ZXS1VGUWE3d09BTHBrdGxBSndWQm9sdFQ4UkZhLTRBcmFlemNxa0dHcmNWUWRDMWtlQTk0Z0NhSWduMEpZcFgxSEVEQkNha3NQdWc5UXJjYWhRU0luNHdZWHMxZw?oc=5"
+},
+{
+"t": "2026-12-11T04:08:58Z",
+"cat": "World",
+"head": "Indian participation at GITEX 2026, Dubai showcases growing technology capabilities",
+"src": "News On AIR",
+"url": "https://newsonair.gov.in/indian-participation-at-gitex-2026-dubai-showcases-growing-technology-capabilities/"
+},
 {
 "t": "2026-12-11T03:39:51Z",
 "cat": "World",
@@ -371,6 +385,13 @@
 "head": "Union cabinet approves ratification of UN high seas treaty for conservation of marine biodiversity in international waters",
 "src": "News On AIR",
 "url": "https://newsonair.gov.in/union-cabinet-approves-ratification-of-un-high-seas-treaty-for-conservation-of-marine-biodiversity-in-international-waters/"
+},
+{
+"t": "2026-12-10T15:23:07Z",
+"cat": "Government",
+"head": "Doloo Greenfield Airport, Silchar",
+"src": "PIB",
+"url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWFNVQ0d4Smozb256NXdYUDBzbTBpbkZZWmU4VlV6eGJfNGpYTDZoOUM0WFRVTVNuWjE1blhXVU5mTW83U3lia2w5Ym5QSWZicUpxdXVZb29XRnhKZ2hUTjNqVXhoRDRjOWhjUEhFbmdNbWlEVmJJYnZ2OXBaekkybVktQnRyZzA?oc=5"
 },
 {
 "t": "2026-12-10T15:22:59Z",
@@ -2779,27 +2800,6 @@
 "head": "India reaffirms commitment to equitable access to next-generation TB vaccines at global summit",
 "src": "News On AIR",
 "url": "https://newsonair.gov.in/india-reaffirms-commitment-to-equitable-access-to-next-generation-tb-vaccines-at-global-summit/"
-},
-{
-"t": "2026-12-09T02:35:46Z",
-"cat": "National",
-"head": "NIA court declares LeT chief Hafiz Saeed and commander Zaki-ur-Rehman Lakhvi proclaimed offenders in 26/11 Mumbai terror attacks",
-"src": "News On AIR",
-"url": "https://newsonair.gov.in/nia-court-declares-let-chief-hafiz-saeed-and-commander-zaki-ur-rehman-lakhvi-proclaimed-offenders-in-26-11-mumbai-terror-attacks/"
-},
-{
-"t": "2026-12-09T02:33:42Z",
-"cat": "National",
-"head": "India rejects Pakistan’s baseless allegations regarding attack in Balochistan: MEA",
-"src": "News On AIR",
-"url": "https://newsonair.gov.in/india-rejects-pakistans-baseless-allegations-regarding-attack-in-balochistan-mea/"
-},
-{
-"t": "2026-12-09T02:32:49Z",
-"cat": "World",
-"head": "India stresses need for greater global cooperation in urban river management at UN Water Conference",
-"src": "News On AIR",
-"url": "https://newsonair.gov.in/india-stresses-need-for-greater-global-cooperation-in-urban-river-management-at-un-water-conference/"
 }
 ]
 }
