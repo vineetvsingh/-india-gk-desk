@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-10T07:53:30Z",
+"updated": "2026-12-11T18:53:25Z",
 "items": [
 {
 "kind": "post",
@@ -24,6 +24,17 @@
 "url": "https://newsonair.gov.in/deputy-nsa-pavan-kapoor-appointed-as-next-foreign-secretary/",
 "t": "2026-12-09T16:42:53Z",
 "msg": "Headline: “Deputy NSA Pavan Kapoor appointed as next Foreign Secretary” (News On AIR, 2026-12-09). The site lists Vikram Misri."
+},
+{
+"kind": "date",
+"d": "11 Dec 2026",
+"t": "UN Security Council holds its 11th straw poll on the next Secretary-General",
+"msg": "“UN Security Council holds its 11th straw poll on the next Secretary-General” was due 11 Dec 2026. Add what happened and remove the entry from upcoming."
+},
+{
+"kind": "data",
+"where": "news/glance",
+"msg": "Forex reserves ($699.39 bn) is for the week ended 27 Nov 2026; a newer weekly figure is out."
 }
 ]
 }
