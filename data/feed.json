@@ -1,6 +1,97 @@
 {
-"updated": "2026-12-12T07:53:13Z",
+"updated": "2026-12-12T08:50:55Z",
 "items": [
+{
+"t": "2026-12-12T08:49:10Z",
+"cat": "Days",
+"head": "IGCC Celebrates Bharatiya Bhasha Diwas in Dhaka, Highlights India-Bangladesh Cultural Ties",
+"src": "News On AIR",
+"url": "https://newsonair.gov.in/igcc-celebrates-bharatiya-bhasha-diwas-in-dhaka-highlights-india-bangladesh-cultural-ties/"
+},
+{
+"t": "2026-12-12T08:46:31Z",
+"cat": "World",
+"head": "India & Canada sign several agreements to strengthen bilateral cooperation in key areas",
+"src": "News On AIR",
+"url": "https://newsonair.gov.in/india-canada-sign-several-agreements-to-strengthen-bilateral-cooperation-in-key-areas/"
+},
+{
+"t": "2026-12-12T08:44:08Z",
+"cat": "National",
+"head": "Kashi Tamil Sangamam 5.0 to conclude in Varanasi today",
+"src": "News On AIR",
+"url": "https://newsonair.gov.in/kashi-tamil-sangamam-5-0-to-conclude-in-varanasi-today/"
+},
+{
+"t": "2026-12-12T08:40:40Z",
+"cat": "National",
+"head": "India hands over 5 elite Mithun bulls to Bhutan to strengthen scientific breeding & livestock development",
+"src": "News On AIR",
+"url": "https://newsonair.gov.in/india-hands-over-five-elite-mithun-bulls-to-bhutan-to-strengthen-scientific-breeding-livestock-development/"
+},
+{
+"t": "2026-12-12T08:37:52Z",
+"cat": "Defence",
+"head": "India aims to become a major global hub for small arms manufacturing: Defence Minister",
+"src": "News On AIR",
+"url": "https://newsonair.gov.in/india-aims-to-become-a-major-global-hub-for-small-arms-manufacturing-defence-minister/"
+},
+{
+"t": "2026-12-12T08:35:36Z",
+"cat": "Economy",
+"head": "Tripura exports Kew pineapple to Oman for first time",
+"src": "News On AIR",
+"url": "https://newsonair.gov.in/tripura-exports-kew-pineapple-to-oman-for-first-time/"
+},
+{
+"t": "2026-12-12T08:32:43Z",
+"cat": "Defence",
+"head": "Indian Army welcomes 576 new officers after passing out parade at IMA Dehradun",
+"src": "News On AIR",
+"url": "https://newsonair.gov.in/indian-army-welcomes-576-new-officers-after-passing-out-parade-at-ima-dehradun/"
+},
+{
+"t": "2026-12-12T08:30:06Z",
+"cat": "National",
+"head": "Govt aims to make 100 cities across country free from begging by 2031: Union Minister Dr Virender Kumar",
+"src": "News On AIR",
+"url": "https://newsonair.gov.in/govt-aims-to-make-100-cities-across-country-free-from-begging-by-2031-union-minister-dr-virender-kumar/"
+},
+{
+"t": "2026-12-12T08:26:26Z",
+"cat": "National",
+"head": "Depression over Indian Ocean & Arabian Sea to weaken into well-marked low-pressure area by evening: IMD",
+"src": "News On AIR",
+"url": "https://newsonair.gov.in/depression-over-indian-ocean-arabian-sea-to-weaken-into-well-marked-low-pressure-area-by-evening-imd/"
+},
+{
+"t": "2026-12-12T08:11:03Z",
+"cat": "World",
+"head": "US says G20 Summit will focus on economic growth, energy security & emerging technologies",
+"src": "News On AIR",
+"url": "https://newsonair.gov.in/us-says-g20-summit-will-focus-on-economic-growth-energy-security-emerging-technologies/"
+},
+{
+"t": "2026-12-12T08:09:00Z",
+"cat": "Defence",
+"head": "COMBINED GRADUATION PARADE AT AIR FORCE ACADEMY (AFA)",
+"src": "PIB",
+"url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBJdWMwc1VOLTRhWW5kSElSVlRaSWFSekVLSWNHbHVaZHFPWTVwQ2J3anI0dFRXVHZUUDFEeGFITG1NUWU4OGFEeXBFV0x6X3pPMzMyMmdsMnBHa1ZOazdVakhqV2tBNzh2M3RDcmpTbGljbzd2Y2EtUGg3dzBPZw?oc=5"
+},
+{
+"t": "2026-12-12T08:05:00Z",
+"cat": "Government",
+"head": "Roar of Aatmanirbhar Bharat: ‘SHER’, first fully indigenous AK-203 assault rifle, handed over to Raksha Mantri",
+"src": "PIB",
+"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0tV1hyLTRoNmlzZTRNTVAwRU1LVFBUUWRjeUw4Z0p2UGltUENheFh5XzNNeGJnVjdHWlplUzF5NzRoTVNSbWxvdXk0c2ExTHlmLU5hZTB1Nkt4b0kzQS1QV3hQaXdGd1dfTVAw?oc=5"
+},
+{
+"t": "2026-12-12T07:54:38Z",
+"cat": "Sports",
+"head": "BWF World Tour Finals: Lakshya Sen to face Denmark’s Anders Antonsen in semifinals",
+"src": "News On AIR",
+"url": "https://newsonair.gov.in/bwf-world-tour-finals-lakshya-sen-to-face-denmarks-anders-antonsen-in-semifinals/"
+},
 {
 "t": "2026-12-12T06:49:25Z",
 "cat": "Defence",
@@ -350,6 +441,20 @@
 "head": "Karnataka will not accept delimitation Bill, says Shivakumar; BJP protests",
 "src": "The Hindu",
 "url": "https://www.thehindu.com/news/national/karnataka/karnataka-will-not-accept-delimitation-bill-says-shivakumar-bjp-protests/article71805159.ece"
+},
+{
+"t": "2026-12-11T16:31:00Z",
+"cat": "Government",
+"head": "DRI seizes 3.5 kg gold in wax form at Mumbai; four arrested",
+"src": "PIB",
+"url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE13dWd2NmFvVk5fUDI3NTFDbzJEY3ZmSUJTNE5td19IVnVOOHBQd0N6RFBMdWp6LXhaT3htWm5KSDZvZFgtYUtlYUFnSUFFUUthNGpuZmpFbzNfbk9HcXFYRnE0a3Vsd3ZON1ExZFJGb3FlRnNoQVVmbm9wb09pUQ?oc=5"
+},
+{
+"t": "2026-12-11T16:31:00Z",
+"cat": "Government",
+"head": "DRI seizes 48 foreign-origin gold bars of 5.6 kg at IGI Airport; two arrested",
+"src": "PIB",
+"url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0ybzkwMnE3aWFCMGJuRWRrUHhqSDJmSEVPOExGVnpBTVBxdnprRU5uR3BXS3NmQzdZUUlNdm9qc2FKekFiWXE4MHFVbGZDMUxLUG9fcV9mMHBCVUM3TnJEdmNXSk8wckhKNW9SXzEwdVZtLUNqWGtoc2padzNqZw?oc=5"
 },
 {
 "t": "2026-12-11T16:22:21Z",
@@ -2695,111 +2800,6 @@
 "head": "Iran reports explosions and fires involving oil tankers in Strait of Hormuz",
 "src": "News On AIR",
 "url": "https://newsonair.gov.in/iran-reports-explosions-and-fires-involving-oil-tankers-in-strait-of-hormuz/"
-},
-{
-"t": "2026-12-10T05:57:42Z",
-"cat": "World",
-"head": "Bangladesh Police arrest former Awami League MP and two other senior party leaders",
-"src": "News On AIR",
-"url": "https://newsonair.gov.in/bangladesh-police-arrest-former-awami-league-mp-and-two-other-senior-party-leaders/"
-},
-{
-"t": "2026-12-10T05:56:45Z",
-"cat": "Government",
-"head": "Photo Gallery New: Press Information Bureau",
-"src": "PIB",
-"url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Pa1p4RWZfM3VuaFBZUmV3S0pUODFFQjRVOFByUUhUUG1jSHpYU1RUR0lRM1NGWW5vZlo4OGFjcmRkS2Y1OVV6ODBVV2pLSE5tbEJEd2NpaWEwd01mcG1pSWdUOHFhU1k?oc=5"
-},
-{
-"t": "2026-12-10T05:52:19Z",
-"cat": "National",
-"head": "Sri Lanka invites Indian investors to partner in affordable housing and water infrastructure projects",
-"src": "News On AIR",
-"url": "https://newsonair.gov.in/sri-lanka-invites-indian-investors-to-partner-in-affordable-housing-and-water-infrastructure-projects/"
-},
-{
-"t": "2026-12-10T05:45:36Z",
-"cat": "Government",
-"head": "FAQ: Press Information Bureau",
-"src": "PIB",
-"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1LWGhBRTFIMTRscHVvcEtLYkdDenREekdHMHdUUk14cTBNOG5nRTZ2OG5pYVVIMW10R1hYbDQ4YzVKYkJ1cl9hcVZ1Sk5XWGowdkRvcVIyZ204NjNlQ3VHa1pVdmcxTVVKS3c4?oc=5"
-},
-{
-"t": "2026-12-10T05:43:55Z",
-"cat": "Sports",
-"head": "FIH Youth Hockey5s World Cup: Indian women’s team wins both pool matches, men’s team defeats Bangladesh",
-"src": "News On AIR",
-"url": "https://newsonair.gov.in/fih-youth-hockey5s-world-cup-indian-womens-team-wins-both-pool-matches-mens-team-defeats-bangladesh/"
-},
-{
-"t": "2026-12-10T05:26:05Z",
-"cat": "Government",
-"head": "About Archive: Press Information Bureau",
-"src": "PIB",
-"url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB4S1lNRlVzVlVRSGs0U2w0YjhrbnRNOGhwamJMdTViT0wtcWtHdExJNW1oUEJuOFFncVdNcjh4VXp0OWQ2eGpFcTJqdHZ0RlVnbHkyc1UtWTBZd19kTW8zUWhEOVo?oc=5"
-},
-{
-"t": "2026-12-10T05:25:58Z",
-"cat": "Government",
-"head": "Apply for Fresh Accreditation",
-"src": "PIB",
-"url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRlVCblhHY21HUkhsMlFzdmstR0hJdzVoWHpoaFU2bDdEaDNxQ0RoMjVIQzFGNGZYTzFqTzJMMXItSEhvcnBUcUg5cGlkR2Q3Q3poUDF3aW1zYVh6MG5mR3BMV2JaMHIzVzYtQVRUamhweUZrdEd5R21mLVRVVGstV1IxMHVyUQ?oc=5"
-},
-{
-"t": "2026-12-10T04:54:49Z",
-"cat": "Polity",
-"head": "Mayawati supports women’s reservation Bill, seeks separate quota for SC, ST women",
-"src": "The Hindu",
-"url": "https://www.thehindu.com/news/national/mayawati-supports-womens-reservation-bill-seeks-separate-quota-for-sc-st-women/article71754691.ece"
-},
-{
-"t": "2026-12-10T04:46:44Z",
-"cat": "Defence",
-"head": "Defence Minister Rajnath Singh pays tribute to freedom fighter Prafulla Chaki on his birth anniversary",
-"src": "News On AIR",
-"url": "https://newsonair.gov.in/defence-minister-rajnath-singh-pays-tribute-to-freedom-fighter-prafulla-chaki-on-his-birth-anniversary/"
-},
-{
-"t": "2026-12-10T04:36:32Z",
-"cat": "Sports",
-"head": "Indian Army successfully hosts U-19 & U-23 Asian Rowing Championships 2026 at Pune",
-"src": "PIB",
-"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1hbnBRcDc3eHVQM3lvM0Y3YXhwbmZ6S3hTX0RFR2NkbEhVVy1scHNvbFowZ25pUjNFUWdaYk9nNGhOTWNFaW52Y3R5TVJ1eVhXbFlKQnR4THdacVN4OEg0cGpjYzVfeTF1Vm1z?oc=5"
-},
-{
-"t": "2026-12-10T04:20:55Z",
-"cat": "Polity",
-"head": "Supreme Court pulls up Gurugram civic chief over inaction on illegal constructions: ‘We will order his immediate dismissal or removal’ | Hindustan Times",
-"src": "Hindustan Times",
-"url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQX3E4eWdTakcyTzFFNUwzRldnUDBsdGVWYUYzQlZYNVMtZ3JhUlBaaTBGR2hXQklrWWtXdXNjWHFNZUpsQ1hudFFlOHdUMlh5SjdSTHFSMlBlSXFVLWJ6bXdwaTNVXzRXRzNvRjIyT2pXTnFnSUR2Y1RuaVJuTHJCZmFoNi1NT0RERFk1elpvUVZSZkxSd2VaTDZCaWttUVc3OXBveGZXUEVfOVhuZzljdGZvalNVdEhmcFNwcElRQmY3VEFtRzlObTRGQkdPNTI2SEZxSWdmWDUydHRabkY1QjBEd2hMSkkwMGs5c0Q0RENEWHR3ZHptdWU4YXJpckM0Z2M5akRvOGkwSnhpM0tQMWh0UnBBdmRrY3JNNUdJeWRvSGpXYUhzeHlVUmLSAbICQVVfeXFMTUtSaFlEaUI3N05mSlFkbVc1eXduYWI5ZENER25SWEFTa0Z3MVhLS2ZJeVFYU3FodEdiS09JbjdkeWM3eEc4QVl0VUJfYmp6bXdaWjdYQ2xUcFp3T0FZdVAtRWhjMjlmazcwQnRqYXFFaTBCQTZtVlFnZHptREJCNXFiVS1FVXF0MldBOFFsbkZWdUxFOTVHMy1nQW1KcHRBRERoN3VvTUkzNWt2c0lXdTV0Vk9mTVBKYmllckI0c1NnVWZCSk5iaEtMRWMwV2NUb20xUF9wdW5VZFJHN2FnLVloRkpsSzJLSmFtTUpmZVhRYWtscU5tWXRVZk9vejUtdmo3Q2VVUzY3aVJ3OC1Od2ZOcWxVdzZaRDQ2OUJnUHFSWV9RTHFrZ3BUcF9ZOVNPSWl3?oc=5"
-},
-{
-"t": "2026-12-10T03:57:11Z",
-"cat": "Polity",
-"head": "Anti-doping law amendment explained – Union Cabinet seeks five-year jail term for suppliers",
-"src": "Sportstar",
-"url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNTzY0N0NQZkRESlpSMGl1Z2ZVNndtM1N4WDIyeGJjb2I4alI0OWhILVBPOWUtdEhoUXZsRWJ0ZHNjMXhwSU50ZUs4MzhId0pybmxUYnJHcGxQYXFwWnRwOGN4OFFXZlU2X3E0enQzVHBTdThNTkJ4REpobm5LRERlZ2dQMDE3YzdlOFV0eUJYS3I4NTF1ckkyMno0bVFoWmRhRkZGZEd0YkJORnZuVVZ6YkZONzg2NFVLN3RKTjA4c1NDenJFMXEzbXVFS3hyT2NGWVU2ZlhTMFBRYUhBMWNEZmVVeHVKWWllX0NPemt30gH0AUFVX3lxTFBNR29nMEZXeXZ2blRGNWNLd1pieUtSVGVEeTV4cTFFM1JhcFptOC1rM0pub29JMlh6Qk9wTW5KSHY2NHFNbWMwWXd1b0JfRlFFQnR4VzVtMm91WC1BYTNJemswZXo1WEJFWHBKdWZLX2ZEMHFWb3hYcGxUclpOZVZweVpjejNha2p4NWZuLUxBQnN1Q2dST1lGSzBka3BwMHdkNXFvWlZONEl6b01DYzVpTUc2YWN0S3laWmF3NzluTnA1eVR1SHNhWm42TWJ5SlVWWDI2MnVuMU9XYlppdjlPRFh0QWNYNlM3T2JnQVB2bktDVnc?oc=5"
-},
-{
-"t": "2026-12-10T03:26:04Z",
-"cat": "National",
-"head": "PM Modi pays tribute to C. Rajagopalachari on his birth anniversary",
-"src": "News On AIR",
-"url": "https://newsonair.gov.in/pm-modi-pays-tribute-to-c-rajagopalachari-on-his-birth-anniversary/"
-},
-{
-"t": "2026-12-10T03:24:43Z",
-"cat": "Polity",
-"head": "K'taka tables bill making registration mandatory for large unregistered associations | Bengaluru",
-"src": "Hindustan Times",
-"url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPZS1BSGF1b1BVbXVEZGFmWVJRanZEYUhzQTliMnQ3OXJvNkZzRVFfNzdvb0ViMVdLeEtkUFI0UWRVeHpZNVFRYTA0dE94OUpZdWpvV3IxQmQxUFpvaEZZY1hvY01TdjJkVEpjQU9ta29HUFdGTG9rZXVYTTJPbndxdmlzRVRUWFBNY1AyRlVoUTdzalV0MXRzR3NiaFFyclJPUXByMkJWZmRKRVlTQm85bV93Y0RCYnd2WExEaFNnWENaZHB3eFBDUVFVdktuOUpFdXJvT3hGNl9KVmREOGpRRU9QY18zU2dEMXNuc0JB0gHzAUFVX3lxTE1PcDgzQ2lQVE05Mm5CallJbUp0cWg5cUc3NG91N20yTGFpblZmSzl2T0U4NUVxVWhlT0RvdVA1UlBvalBkdl95dmNMTndSdDlpUDdHMUpibVF3WlpBaXhFZU5CcUtyWDVZWWVUS0xPLTQzSThIQ19KdjhCNU84b1hoQThLZi1KcVFGWGRxOVItUkRUUGRWWHFSLTlUc2lUN0h4eE5YOHFUMFNVR0RHVEViY2JvMm5pVGZOWXdCeTVMUWoxZ2VxNS14cmpGaWszM1FzQ09TUzdGYXFzUy1PdlJlLXBCNUg4NXZ1bXNuOGZqeTBURQ?oc=5"
-},
-{
-"t": "2026-12-10T03:20:20Z",
-"cat": "World",
-"head": "PM Modi says India’s G20 Presidency strengthened the voice of the Global South with African Union’s inclusion as permanent member",
-"src": "News On AIR",
-"url": "https://newsonair.gov.in/pm-modi-says-indias-g20-presidency-strengthened-the-voice-of-the-global-south-with-african-unions-inclusion-as-permanent-member/"
 }
 ]
 }
