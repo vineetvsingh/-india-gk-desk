@@ -1,6 +1,34 @@
 {
-"updated": "2026-12-12T18:53:14Z",
+"updated": "2026-12-12T19:53:13Z",
 "items": [
+{
+"t": "2026-12-12T19:03:18Z",
+"cat": "National",
+"head": "PM Modi reaches Ottawa; accorded grand welcome by Indian diaspora",
+"src": "News On AIR",
+"url": "https://newsonair.gov.in/pm-modi-reaches-ottawa-accorded-grand-welcome-by-indian-diaspora/"
+},
+{
+"t": "2026-12-12T18:47:45Z",
+"cat": "Polity",
+"head": "Delimitation vote triggers political slugfest in Haryana",
+"src": "The Hindu",
+"url": "https://www.thehindu.com/news/national/haryana/delimitation-vote-triggers-political-slugfest-in-haryana/article71808159.ece"
+},
+{
+"t": "2026-12-12T18:34:14Z",
+"cat": "Polity",
+"head": "‘Formula adopted by BJP for delimitation reveals its flawed intentions,’ says Ex-CM Hooda",
+"src": "The Hindu",
+"url": "https://www.thehindu.com/news/national/haryana/formula-adopted-by-bjp-for-delimitation-reveals-its-flawed-intentions-says-ex-cm-hooda/article71808215.ece"
+},
+{
+"t": "2026-12-12T18:24:03Z",
+"cat": "Government",
+"head": "National Policy for Heritage Public-Private Partnerships",
+"src": "PIB",
+"url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWDlxTUpuaktvMnBabE1ZcHZzTWpLR0VTTTFjamVnR1lZNl9nS3RMZWRPM0hCdVB2ZGFkY21MQTk3SzE4S1o2cGVVSVhWanltZkJpdzdkZFlHOVBnamhHVERqeGRQQXVROFh4MDhDR3BDSS1leUZnVk4wbUhpWGNFWk02dkt5dXc?oc=5"
+},
 {
 "t": "2026-12-12T18:13:12Z",
 "cat": "Economy",
@@ -84,6 +112,13 @@
 "head": "Prof. Ajay K. Sood delivers Dr. M. S. Valiathan Memorial Lecture and Inaugurates Dual Source and Dual Energy CT Scanner at SCTIMST",
 "src": "PIB",
 "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1LWFBESkJ3NkxQaHBfOS1ZQXd0bWx2RFdVNkY4VXVsQ0RnVWhNMnZSNmZmc2gyblhvNWFyS0JDUzhkS1dxWjZLV1lpRjkxNmtnZnF0Vk0yNXRPYUxhcHFIOGcyLXRrWXM3MEE?oc=5"
+},
+{
+"t": "2026-12-12T16:05:00Z",
+"cat": "Government",
+"head": "DRI busts major rackets involving smuggling of prohibited Chinese agricultural produce worth Rs. 19 crore into India in two Ops",
+"src": "PIB",
+"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1SUDlqbGpEU0hpR1MwdjFsdzZhVFByd1ZfaFM4SzZkc0cwdWR3YzVkb19HM2kzUnVWNmt6X3FyeWxra1FFWU1qc0kwd2l0N2FpQTczbk1mUjF0TDZZWmlWSVhpcmFfaEsxSEdJ?oc=5"
 },
 {
 "t": "2026-12-12T15:49:00Z",
@@ -2765,41 +2800,6 @@
 "head": "Reserve Bank invites public comments on the draft “Reserve Bank of India (Non-Banking Financial Companies – Acquisition of Shareholding or Control) Amendment Directions, 2026”",
 "src": "RBI",
 "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64171"
-},
-{
-"t": "2026-12-10T11:51:08Z",
-"cat": "Polity",
-"head": "Actor-activist Prakash Raj calls for pro-people organisations to unite against SIR, delimitation",
-"src": "The Hindu",
-"url": "https://www.thehindu.com/news/national/karnataka/actor-activist-prakash-raj-calls-for-pro-people-organisations-to-unite-against-sir-delimitation/article71795891.ece"
-},
-{
-"t": "2026-12-10T11:44:25Z",
-"cat": "World",
-"head": "India-US relation very positive: US Secretary of State Marco Rubio",
-"src": "News On AIR",
-"url": "https://newsonair.gov.in/india-us-relation-very-positive-us-secretary-of-state-marco-rubio/"
-},
-{
-"t": "2026-12-10T11:39:08Z",
-"cat": "Days",
-"head": "International Mountain Day 2026: why does governance in the mountains follow a seasonal calendar?",
-"src": "The Indian Express",
-"url": "https://indianexpress.com/article/upsc-current-affairs/upsc-essentials/international-mountain-day-2026-why-does-governance-in-the-mountains-follow-a-seasonal-calendar-10999699/"
-},
-{
-"t": "2026-12-10T11:34:20Z",
-"cat": "National",
-"head": "Prime Ministers’ Museum and Library organizing Kahani Bharat Ki at Teen Murti Bhawan in New Delhi",
-"src": "News On AIR",
-"url": "https://newsonair.gov.in/prime-ministers-museum-and-library-organizing-kahani-bharat-ki-at-teen-murti-bhawan-in-new-delhi/"
-},
-{
-"t": "2026-12-10T11:28:00Z",
-"cat": "Government",
-"head": "Union Minister Smt. Annpurna Devi launches MAITRI Portal for mediation process for children affected by cross-border parental disputes",
-"src": "PIB",
-"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBmRUxUNGpYMk9LYms1T3Z3MDhrZDVRdENNemNoZHBYWVNQTGFKVEpFMlpjclJ1TU5ZRjBHZU5qZkdkeVNVTDRnYzg4aW80YWppNjktaWU5dElQTnBTb05wcjFMV1JBZDR5anlB?oc=5"
 }
 ]
 }
