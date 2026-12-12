@@ -1,6 +1,20 @@
 {
-"updated": "2026-12-12T03:53:13Z",
+"updated": "2026-12-12T04:53:15Z",
 "items": [
+{
+"t": "2026-12-12T04:12:00Z",
+"cat": "Government",
+"head": "Prime Minister addresses the Indian community in Toronto",
+"src": "PIB",
+"url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBxM1dXNGpDc0ZnSlJneWE5dmdlb19VZUROUU80M0pndU1hUWg0WjVwMEY1bENtcXhSRllaWWpManoxQ3hsYXp5UzZMbmxtYjdQZUU2UFp2VnFCblVBeUdLcS10bzgxdEctcktwVlA1blNiR2lqNGdYOHpBZlE?oc=5"
+},
+{
+"t": "2026-12-12T03:53:00Z",
+"cat": "Government",
+"head": "Towards Affordable Health Care for Families",
+"src": "PIB",
+"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE95TlNXWmJ3VHVKMk9aak9RaHhoQ0t0YmRVYk9xQzZTN3pyVDRsYVpJWjJ0VHJjSmVRYWV2TnFydDdFWlBFYTN0S0pqR1BnV0dOQUVRUDJ5ZEJ5ZDlMNWszV0daTXZ5SGJWUHE4?oc=5"
+},
 {
 "t": "2026-12-12T03:44:17Z",
 "cat": "Polity",
@@ -665,6 +679,13 @@
 "head": "Homi Bhabha Cancer Hospital completes cancer screening in Punjab’s fourth district, adopts Fatehgarh Sahib for next phase",
 "src": "PIB",
 "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5RTWtpWmE2ZDZ0V1pUblVzUjBnem1jSTA3dW8zbHhrUTRqazFmcWdsVWVPbmRVd01DSm00NnFwOEp3NzRpS0pYSFVMX0d1VkpZZ1lqYUN4VDl1NWF6VkZGT1JSdTJnUE5hdlE?oc=5"
+},
+{
+"t": "2026-12-11T11:31:00Z",
+"cat": "Government",
+"head": "Revitalising India's Cultural Heritage",
+"src": "PIB",
+"url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5fNWlJc0hmUnhoSGw0VFhwckhRRUJtNVNJR1NmRGt5c25nUUE4WnRHSFFNTTJYU2lVZUlyS3UyYUhZelpfNDIzQ2JOeFBuN2JaS3NCVWtJcTFWaUtYZjFMX3drSWVpc2l6ajZHSmZNZlJKUlFBbEIw?oc=5"
 },
 {
 "t": "2026-12-11T11:30:26Z",
@@ -2779,27 +2800,6 @@
 "head": "Aimed at RSS?: Bill to make registration mandatory for groups with over 100 members tabled",
 "src": "The Hindu",
 "url": "https://www.thehindu.com/news/national/karnataka/aimed-at-rss-bill-to-make-registration-mandatory-for-groups-with-over-100-members-tabled/article71796941.ece"
-},
-{
-"t": "2026-12-09T17:52:48Z",
-"cat": "Polity",
-"head": "Aimed at RSS? Bill to make registration mandatory for groups with over 100 members",
-"src": "The Hindu",
-"url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPV0NHekZ1cURuWDhLOWMtVVZFOWtXa0d4SlVIUVhVSVNfWDQxSGdTMW1ITktUbV9vdXlRaUlfZmdNOFh5TElLM21JVUNZSGlKX2U1cDRXcDJhUml2NFBZbWJvNVY1OTgwQWwwRkk0emt2NjBFWmtvbU9zWjZibkNGMUlTVS1WTWp3cm5QU050Q3VVWFExaEN2OEd4UzZaazJZWEFMT0d2aDhkYlRnMFdFbkdjY1FyeEV1Y0ZtemQ0eE1JTUVDdTFnUTRmNUVDNk1DWjBtZ2F6bnl2cVdZdlc0UThINGxqZ1QwMDhhdTBR0gH0AUFVX3lxTE9oTnZsSXJoTUcyemRNY0FIV2JsNWJEdk1sWnNZSWN0V3dGRHNEYXQxeGJERVZKN1lpZGh2dzFBVWtRMXhCR2ROczZaSFNqTzdwYkplZ0p1LW9nTEVKUFVkajQ1UDYwWVZDOFBrMDdwc0tMamtzbTk5elAza0ZzM1p0dmhfWExiY3Q5dV9WNjdST3BxWUJsZU9SYkp6SDlNa2JETTJyblJZZEwwckd0VEdLcmZRRG1NSzZqZXBDN0JfeDZ6RE14ek9MM29wX2dBZGE2dlpCejl3YldveFVfX2RaZXN0dzB2enp6Wmlva0RMQXVlcEQ?oc=5"
-},
-{
-"t": "2026-12-09T17:49:09Z",
-"cat": "Sports",
-"head": "‘No fixed pocket money, demands’: Vaibhav Sooryavanshi's father reveals he manages 15 year old cricket star's finances",
-"src": "Livemint",
-"url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOZDR3cVJzWU13bEp5UHNMNUQ2N3VBNzdTby1PempNVktMaXRGQ3NOSnJHSEpDQ0Z2ZkstTlNpaVQ5S0tpb1JPeHA4a1RiWU9FQlpPWEhldWUwQWJ0VFl4aDZTbDI3Nm8zRHZwaDNSdXdVNEh5SVJSaTJjSWdOcXRKN3FkSUV5cDkxZjhCSmI5cDJxcmhaR1ZFYjZuZXloWXVXSU1XcHJqRnpRU2xKeUZfa2VqVy1fVG5iMWlPc09IZ2ZQOXpnTkVub05XVlM2SVNRTW9sdTh1SXd1STh3eW1NNThKNDlOcF9MR3NYcUJFazB2Z3NnaFBRb21teGJnZ9IBgwJBVV95cUxOWDBxT2ZvVmVrMFhpeE5KbFh3N1N5WnNmMG1sandGY1RoM0VwaXBoWFh6MDV5NjQ5OXhlWHRnSkVQY3N0VWtvYUdoc0FXdXNVQmRiOVVsc0N6NzcycklwZkFXaU9CVHJjSzNseHFvYVRDSnNVSHk5dWY0T2FOVUI5bW41a0lONjJlbEQtMGdJR3lZOWZxU2lMOXVVZGlLSEJ6RF9jTDl0UG03ak92TjhIYm5abDEwVU84aV8wOXY5UEFnOElkTVRrMkpXaFFzUm40ZV9VOHROVVRjZlJfSkd4U0NWdy0tY19kTTlwLWM3SWU0ejl2S2U1b2VPYTdzODhzVnVR?oc=5"
-},
-{
-"t": "2026-12-09T17:38:29Z",
-"cat": "Economy",
-"head": "Malappuram consumer panel holds bank responsible for failed UPI transaction",
-"src": "The Hindu",
-"url": "https://www.thehindu.com/news/national/kerala/malappuram-consumer-panel-holds-bank-responsible-for-failed-upi-transaction/article71795805.ece"
 }
 ]
 }
