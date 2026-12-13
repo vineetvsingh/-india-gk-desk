@@ -1,6 +1,20 @@
 {
-"updated": "2026-12-12T23:53:14Z",
+"updated": "2026-12-13T00:53:17Z",
 "items": [
+{
+"t": "2026-12-13T00:49:11Z",
+"cat": "National",
+"head": "PM Modi meets Governor General of Canada Louise Arbour during his visit to Ottawa",
+"src": "News On AIR",
+"url": "https://newsonair.gov.in/pm-modi-meets-governor-general-of-canada-louise-arbour-during-his-visit-to-ottawa/"
+},
+{
+"t": "2026-12-13T00:01:21Z",
+"cat": "National",
+"head": "India, Canada conclude negotiations on Comprehensive Economic Partnership Agreement",
+"src": "News On AIR",
+"url": "https://newsonair.gov.in/india-canada-conclude-negotiations-on-comprehensive-economic-partnership-agreement/"
+},
 {
 "t": "2026-12-12T23:34:11Z",
 "cat": "Science",
@@ -310,6 +324,13 @@
 "url": "https://www.thehindu.com/news/cities/Visakhapatnam/vizag-braces-for-a-star-studded-india-sri-lanka-odi-cricket-showdown/article71807595.ece"
 },
 {
+"t": "2026-12-12T12:31:15Z",
+"cat": "Exam prep",
+"head": "UPSC Key: India-Czech Strategic Ties, Himalayan Water Risks and India-EU Trade Frictions",
+"src": "The Indian Express",
+"url": "https://indianexpress.com/article/upsc-current-affairs/key-india-czech-strategic-himalayan-water-india-eu-trade-frictions-11002757/"
+},
+{
 "t": "2026-12-12T12:26:50Z",
 "cat": "Polity",
 "head": "President Murmu gives assent to Constitution (132nd Amendment) Bill",
@@ -350,6 +371,13 @@
 "head": "Soilathon creates awareness about importance of soil resources & conservation",
 "src": "News On AIR",
 "url": "https://newsonair.gov.in/soilathon-creates-awareness-about-importance-of-soil-resources-conservation/"
+},
+{
+"t": "2026-12-12T11:24:51Z",
+"cat": "Defence",
+"head": "AMCA: Why Bharat Forge-led group’s fifth-gen fighter jet deal matters for India",
+"src": "The Indian Express",
+"url": "https://indianexpress.com/article/explained/amca-india-fifth-generation-fighter-jet-bharat-forge-consortium-11002915/"
 },
 {
 "t": "2026-12-12T11:14:49Z",
@@ -553,6 +581,13 @@
 "head": "BWF World Tour Finals: Lakshya Sen to face Denmark’s Anders Antonsen in semifinals",
 "src": "News On AIR",
 "url": "https://newsonair.gov.in/bwf-world-tour-finals-lakshya-sen-to-face-denmarks-anders-antonsen-in-semifinals/"
+},
+{
+"t": "2026-12-12T07:36:34Z",
+"cat": "Economy",
+"head": "Knowledge Nugget | What RBI’s ‘Q-SAFE’ Report reveals and how SETU can help",
+"src": "The Indian Express",
+"url": "https://indianexpress.com/article/upsc-current-affairs/upsc-essentials/financial-prepared-quantum-rbi-survey-reveal-upsc-11001714/"
 },
 {
 "t": "2026-12-12T06:58:00Z",
@@ -786,6 +821,13 @@
 "url": "https://newsonair.gov.in/ai-can-democratise-healthcare-by-extending-specialist-medical-expertise-to-remote-underserved-communities-eam-jaishankar/"
 },
 {
+"t": "2026-12-12T02:10:51Z",
+"cat": "Science",
+"head": "Beyond quantum computing: Why cryptographers are now thinking about ‘post-AI security’",
+"src": "The Indian Express",
+"url": "https://indianexpress.com/article/explained/explained-ai/post-ai-security-quantum-cryptography-anthropic-encryption-india-10996753/"
+},
+{
 "t": "2026-12-12T01:06:37Z",
 "cat": "Economy",
 "head": "How RBI moves could scrutinise Tata Trusts’ grip on Tata Sons; trustees may need its nod",
@@ -805,6 +847,13 @@
 "head": "A disturbingly weak Delimitation Commission",
 "src": "The Indian Express",
 "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRmFEckFTWDM0US1wT1VqZ1BGZkxqQU1MYUVBSWZJOU1FZ2dwcjhhTWFaQUVLemJralpJb2pib2hFN1dmV1hfbFVpc2lvRmdFSkNGUGZHLTRnNVJxSXJBR0JaX19yUDJMTGZhUWRHQ2JnQkhMdDhqX0VBNE9FcWpHMXZiOTg2eUkwOHNmekRGUFpVOGY4V19Nd1JCTFpvYkZRUURQeHp2REFjMHdkbUxFM25xTS0yVnVnTnhRc1NCVVbSAccBQVVfeXFMUFRnclFwVzR5dzhvalN2bExFQ09oeEMxMFc4dW11ZWplbUJMenZKZ0U1S2FQendVQ0pGajkzSGJBNXNZMVo4UGtKQ3hLeHAzTWFzbkc3NEhORlpGaDUtQUFBWUc3cmZaQ09vVHJ1MGliUWM1Y2RDZHhtTHM3TEdmVFZDUlc2NVpLZjVFNndFbEFVaWtfNEdXMUdfcTdvMW5TWTFmZDMyMjR3ZVZ6U043NGEtVVJTOWw4Wl93c2FRUUFadnpZdTZtSQ?oc=5"
+},
+{
+"t": "2026-12-12T00:32:31Z",
+"cat": "World",
+"head": "Ganga Water Treaty: What is at stake for India and Bangladesh?",
+"src": "The Indian Express",
+"url": "https://indianexpress.com/article/explained/explained-global/india-bangladesh-ganga-water-treaty-expiry-renewal-explained-11001296/"
 },
 {
 "t": "2026-12-11T23:41:18Z",
@@ -2751,55 +2800,6 @@
 "head": "Nobel Peace Prize laureate Pillay urges Europe to give practical support to International Criminal Court",
 "src": "The Hindu",
 "url": "https://www.thehindu.com/news/international/nobel-peace-prize-laureate-pillay-urges-europe-to-give-practical-support-to-international-criminal-court/article71799657.ece"
-},
-{
-"t": "2026-12-10T12:40:09Z",
-"cat": "Awards",
-"head": "Award textbook printing contracts to presses based in Tamil Nadu: Anbumani Ramadoss",
-"src": "The Hindu",
-"url": "https://www.thehindu.com/news/national/tamil-nadu/award-textbook-printing-contracts-to-presses-based-in-tamil-nadu-anbumani-ramadoss/article71799549.ece"
-},
-{
-"t": "2026-12-10T12:40:00Z",
-"cat": "Government",
-"head": "Tribes Art Fest 2026 concludes in Mumbai, celebrating India's diverse tribal art traditions",
-"src": "PIB",
-"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1qOG9mWkVXZ3FJU21KMzQ3MVo0SkFjbng3QjIydG9QRnJva0MwWXBJcC0wcWpzWkVXc1Y5dEMzVlhyaWRpUmIyb0x1RjBqRDNjb25fZjdVaWZuSVo2NTJhZGpER1plaHhLQURZ?oc=5"
-},
-{
-"t": "2026-12-10T12:36:00Z",
-"cat": "Economy",
-"head": "Ministry of Panchayati Raj Holds Second Regional Workshop in Kolkata to Facilitate Effective Implementation of 16th Finance Commission Recommendations for Rural Local Bodies",
-"src": "PIB",
-"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBQTzlRZWxHVUhUZ3owNWtxbFQ2aE1icXNjQ3Q5UnNCelIwS2h2MDc1YkVualFrRUhRb1pqUGwycHVQbjRUTlA2MjY2Z2NDdTl2cFVFMnFOTkI4Rzk5WWViY2QtWENwLTdNZWxn?oc=5"
-},
-{
-"t": "2026-12-10T12:33:11Z",
-"cat": "Economy",
-"head": "Sebi proposes easing ESG rating norms, allowing entry of global players",
-"src": "Business Standard",
-"url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTVVBdzdQQzFuS0h1Z2NRb1pDX3lfQmZsUWJock1wY05TNG5ibEJZZkhjVnpmODAyU1Ezbi05M2JQZ2ZEMGJqbHR6RHZyNWR4anFuYjNqYTFzTWJnRlZ0WFBsRFA4T3RDTVFhMnFRTHJibkduOFBPQmliRmFzanVKanY1Z2dVR0c2aVlhUGlzYVR2dEcxTk8yVmZrdnFjcU90OUJNT1kyY3YxTTdIYVJCandrZk1uaWxEQ291eE1nR0F2YXVZaEFLb1BDZHhuTUt3Yktj0gHYAUFVX3lxTE9xcXp5ZVFBUEFkLUZ4X05XczdSVENnQzM2VU83SUVtV2lRZ1pWdHY4Z1NLS2JzYnJuZkJCX0NoMDdOal8takVNYTdTTG83aF82ZEMyc1BkYjdodEpDSEt0ZUJndm94NEtKTTFJUnpuaGIwN3g0SmtiWWxqWjNSblRnMXFmQ2U5UUpfRmtxbTNOZEZtNWZpRkFsUXI0WHBjd2VJOXRyWDBtN21lbllKLXl2N3FScDZiZkZjSjEyNGNYOU9OZVZMUnptWWxVbFlWRk12QUh0T3NjVw?oc=5"
-},
-{
-"t": "2026-12-10T12:31:00Z",
-"cat": "Government",
-"head": "EPFO Launches Non-Compliance Alert Response portal: Employers Can Now Respond Online to Non-Compliance alert/nudges",
-"src": "PIB",
-"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5RcGJvMlZETjZqRGRQOWRfTXZ5VzNMUXNMN1VtajBsTUVmRklGdUJkLTdnU0FrVnU5UDkxTFk3b2laUzJxMlVtTUtseGxCRThtNWlheGpHd0ZRdlR6OU4wc0REbXp4ZWRJZ3lZ?oc=5"
-},
-{
-"t": "2026-12-10T12:23:00Z",
-"cat": "Defence",
-"head": "Second Defence Estates Centenary Lecture focuses on intelligent land management and future roadmap",
-"src": "PIB",
-"url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE05ZTBhOUR6ekhOYTQzeXpETERCUXR3Y0tsY2xSWDlHaFJ4dXZJb1VWcVlNMDFpRXZWek5CdDJrNVhvWGUtbmJTSzY0UDZIUWpmUk0tN1NoVWI5QVhJOGNkOVZhZy1YR0tYS3RjaDlGcUdLNTg5OGYwTnhNWG0?oc=5"
-},
-{
-"t": "2026-12-10T12:17:00Z",
-"cat": "Government",
-"head": "Government Committed to Establishing Three World-Class Chemical Parks under BHAVYA Rasayan Scheme: Tejveer Singh, Secretary, DCPC",
-"src": "PIB",
-"url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxNSFd0RjdiSVpNeFpTandZUXE0N1pwRG92Nk1yYWYySjFQUGMzbjJlMjQtVDBfQjdETk1vSnRYNzhLZXp0NkE3LVJsQk9xZ0Z1U2t1WlM4U191MEFBZnc5UjhUY1kyZ0VlTWtBTHJTTktnVTVNWkIwOVRfaWdvUXB6VV9CYVFTWjd5VHJ5TURfWUg4QjJDank1RXBxclpPWjJGNXBrNjVITlZ3RWtCcG15OWh2eHJ6Vm9ZOXdJLUpPdW5SY2stVWFwb0ZGQ1JOVmNHZGd4ejliNzM0elR3Q0tTX1lnUmctUmxMVVVNRlA0NWh4VUptalFZdGdjTDB3aEdSVGhWdE5BTHlVWHdyOWM3QlBFNDd4c1Y4UTFMMXBTbGZPT3pNUngwM0FacldxaUpYV2YwUmVZdlRtNjlKOGlvazNJN3hHYWZIZHhkWS1kQ0FCRnF3akVselB6S0JXcUdFWnlvSmNMMXBxOFVVaDcxeWtnWFNxU1FBc1RFRTR3?oc=5"
 }
 ]
 }
