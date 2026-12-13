@@ -1,6 +1,20 @@
 {
-"updated": "2026-12-13T14:34:42Z",
+"updated": "2026-12-13T14:53:17Z",
 "items": [
+{
+"t": "2026-12-13T14:49:16Z",
+"cat": "Reports",
+"head": "Visakhapatnam’s Swachh Survekshan ranking showcased at Ind vs SL ODI",
+"src": "The Hindu",
+"url": "https://www.thehindu.com/news/national/andhra-pradesh/visakhapatnams-swachh-survekshan-ranking-showcased-at-ind-vs-sl-odi/article71810836.ece"
+},
+{
+"t": "2026-12-13T14:39:10Z",
+"cat": "Economy",
+"head": "Missed EMIs after a job loss? Why RBI’s proposed ₹50 lakh wilful defaulter rule could change everything for borrowers",
+"src": "Livemint",
+"url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNSFhjOU1ibURDQl9xMHFlYjJzd3kwZVVxOXUzS05mbWRRY3k4NURYRGRMYmFDSFNnMDRUY1oxY2F3S0pVSF9vbzBWdl8wSHA2U0plVEFnNzE4WmdzSTJpVXlpcm9DamVRMjhMclJxU2x4RkhWUGREV3FoeGo5Y2sweDhHNkZ2MTFzSHJOUWtoUHNQU1dCeHlCcHBwbm9MYk5zWkt5LXNBSEk1QWhOMlU3dENlc0gzQ29FWDY3QzlVTm9lalFPdGtNUEtBZmYwdTFnWGlPclFxRThIcW0xcjhWTDRUSjNpTERqTHRmNUxMR2ZESExLQ0lmcm00RW1UZ3lfMnhYc2RtYUU2MmJTcnlMVNIBlgJBVV95cUxOcUhCMFhxbGswOUh0cmlkUnRYWFJMU3BrTlVMbXlyQ3BUakpiOXh5cWhsMFl3Y3R4Q1JKTk1tWU5XUlZHekptWU54TWhHV2RQSjEwR1RQbG8wbWcwUGxPQ2tsWjl4VGFNaG5OOW5LZlViQjVqenhuXzAySVZELXpKcmhTMWV1OEJ1cG5rVXprWXFTVGoxcktYcnpxVXZocDl5Ny1hTU03VXZ2Q3dqdmxaNHpibi0xRVhjVU9jN09tOEFJbHdpVms3eXFqbGtFYVExVlVBNzdpeWdQaVFONW9jdGRiaU1KLWgxU3Y2emlBN1J6ZmYzVnBlRFo2ZkZzMjdWZ1lTZktKLXVkaFFpVkNEbjJQZDM3UQ?oc=5"
+},
 {
 "t": "2026-12-13T14:28:32Z",
 "cat": "Polity",
@@ -44,6 +58,20 @@
 "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9VZkp0a1ppRUN2eHkxaGNpNU9kZXhlMHJOd1VaUDZMUGItcEpYZVd4a3k5dFAwSGY0NDM4WVJqak55RzJMaWJHcXJVXzRIdEhpZVRKaUJNM3Y4QVZtQUd5LTFoeUVNV1diS1Rj?oc=5"
 },
 {
+"t": "2026-12-13T14:10:57Z",
+"cat": "Economy",
+"head": "Industry leaders hail CEPA agreement as major opportunity for businesses",
+"src": "News On AIR",
+"url": "https://newsonair.gov.in/industry-leaders-hail-cepa-agreement-as-major-opportunity-for-businesses/"
+},
+{
+"t": "2026-12-13T14:07:58Z",
+"cat": "Sports",
+"head": "India thrash Pakistan by 99 runs in Under-19 Women’s T20 Asia Cup",
+"src": "News On AIR",
+"url": "https://newsonair.gov.in/india-thrash-pakistan-by-99-runs-in-under-19-womens-t20-asia-cup/"
+},
+{
 "t": "2026-12-13T13:58:54Z",
 "cat": "National",
 "head": "India secures deportation of two wanted narco-traffickers from Thailand: Amit Shah",
@@ -56,6 +84,13 @@
 "head": "SCR ranks second among railway zones in Efficiency Awards",
 "src": "The Hindu",
 "url": "https://www.thehindu.com/news/national/telangana/scr-ranks-second-among-railway-zones-in-efficiency-awards/article71810229.ece"
+},
+{
+"t": "2026-12-13T13:54:11Z",
+"cat": "Sports",
+"head": "Khelo Tripura Para Games conclude in Agartala; West District emerges champion",
+"src": "News On AIR",
+"url": "https://newsonair.gov.in/khelo-tripura-para-games-conclude-in-agartala-west-district-emerges-champion/"
 },
 {
 "t": "2026-12-13T13:49:53Z",
@@ -140,6 +175,13 @@
 "head": "₹600 crore road projects planned in Tirupati district over next six months: Nitin Gadkari",
 "src": "News On AIR",
 "url": "https://newsonair.gov.in/%e2%82%b9600-crore-road-projects-planned-in-tirupati-district-over-next-six-months-nitin-gadkari/"
+},
+{
+"t": "2026-12-13T12:34:34Z",
+"cat": "Exam prep",
+"head": "UPSC Key: India-Canada ties reset, AK-203, and SIM binding",
+"src": "The Indian Express",
+"url": "https://indianexpress.com/article/upsc-current-affairs/upsc-key-india-canada-ties-ak-203-sim-binding-11003775/"
 },
 {
 "t": "2026-12-13T12:31:12Z",
@@ -2758,48 +2800,6 @@
 "head": "PM Modi, Czech PM hold talks in Prague; sign seven agreements, set target to double bilateral trade by 2030",
 "src": "News On AIR",
 "url": "https://newsonair.gov.in/pm-modi-czech-pm-hold-talks-in-prague-sign-seven-agreements-set-target-to-double-bilateral-trade-by-2030/"
-},
-{
-"t": "2026-12-11T03:03:31Z",
-"cat": "World",
-"head": "PM Modi to arrive in Canada today on two-day official visit",
-"src": "News On AIR",
-"url": "https://newsonair.gov.in/pm-modi-to-arrive-in-canada-today-on-two-day-official-visit/"
-},
-{
-"t": "2026-12-11T03:02:13Z",
-"cat": "Polity",
-"head": "Keralam opens door to private universities: What the new Bill proposes",
-"src": "The Indian Express",
-"url": "https://indianexpress.com/article/explained/explained-law/keralam-opens-door-to-private-universities-new-bill-11000785/"
-},
-{
-"t": "2026-12-11T02:58:11Z",
-"cat": "Science",
-"head": "Cyclone Kaani crosses Maldives, heavy rain likely to continue",
-"src": "News On AIR",
-"url": "https://newsonair.gov.in/cyclone-kaani-crosses-maldives-heavy-rain-likely-to-continue/"
-},
-{
-"t": "2026-12-11T02:56:43Z",
-"cat": "World",
-"head": "Saudi crown prince will skip G20 summit in Florida as Houthi attacks escalate",
-"src": "The Hindu",
-"url": "https://www.thehindu.com/news/international/saudi-crown-prince-will-skip-g20-summit-in-florida-as-houthi-attacks-escalate/article71802600.ece"
-},
-{
-"t": "2026-12-11T02:34:19Z",
-"cat": "National",
-"head": "Nearly 50 crore people lifted out of poverty under PM Modi’s leadership: Pralhad Joshi",
-"src": "News On AIR",
-"url": "https://newsonair.gov.in/nearly-50-crore-people-lifted-out-of-poverty-under-pm-modis-leadership-pralhad-joshi/"
-},
-{
-"t": "2026-12-11T02:34:19Z",
-"cat": "National",
-"head": "Nearly 50 crore people lifted out of poverty under PM Modi’s leadership: Union Minister Pralhad Joshi",
-"src": "News On AIR",
-"url": "https://newsonair.gov.in/nearly-50-crore-people-lifted-out-of-poverty-under-pm-modis-leadership-union-minister-pralhad-joshi/"
 }
 ]
 }
