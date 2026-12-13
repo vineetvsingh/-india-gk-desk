@@ -1,6 +1,41 @@
 {
-"updated": "2026-12-13T14:53:17Z",
+"updated": "2026-12-13T15:53:14Z",
 "items": [
+{
+"t": "2026-12-13T15:48:04Z",
+"cat": "World",
+"head": "EAM Jaishankar congratulates Yair Lapid on appointment as Israel Foreign Minister",
+"src": "News On AIR",
+"url": "https://newsonair.gov.in/eam-jaishankar-congratulates-yair-lapid-on-appointment-as-israel-foreign-minister/"
+},
+{
+"t": "2026-12-13T15:40:42Z",
+"cat": "National",
+"head": "PM Modi greets people on fifth anniversary of Shri Kashi Vishwanath Dham",
+"src": "News On AIR",
+"url": "https://newsonair.gov.in/pm-modi-greets-people-on-fifth-anniversary-of-shri-kashi-vishwanath-dham/"
+},
+{
+"t": "2026-12-13T15:15:00Z",
+"cat": "Economy",
+"head": "CHRYSANTHEMUM AND COLEUS SHOW-CUM-FLORITECH CONCLAVE 2026 AT CSIR-NBRI SHOWCASES SCIENTIFIC ACHIEVEMENTS IN FLORICULTURE; NITI AAYOG MEMBER DR. JORAM ANIYA RELEASES TWO NEW VARIETIES OF CHRYSAN",
+"src": "PIB",
+"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9OZ3pyazM0MFFZdUJhcFhucEFrckt1cWhtUVV6SzBEb0Q5Z3dIeTdoNVVmbk9fQl9JTXE2YUdXUUhSVU82elhBajdtTVM4c1FxUUplSnFJcDZBUW5TX3JWVVp2UG5GZjlyMEww?oc=5"
+},
+{
+"t": "2026-12-13T15:07:00Z",
+"cat": "Government",
+"head": "India-Canada CEPA: Anchoring a Stronger Economic Partnership",
+"src": "PIB",
+"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBydHBsNkh3SnpURnNJZFRkTU9sYVZxMTVoQUtOR1YxUG5CZWRiMno5a1ZfeUI2ejJpMVVrVWREVGN3Z0VHS3BqcjFpbk9uUTRKU2pjd3lTSmJaZkhaQVNxTWkzMHN0RTRGbGdz?oc=5"
+},
+{
+"t": "2026-12-13T15:04:02Z",
+"cat": "Sports",
+"head": "BCCI issues 15-point advisory to players, support staff on media interactions",
+"src": "News On AIR",
+"url": "https://newsonair.gov.in/bcci-issues-15-point-advisory-to-players-support-staff-on-media-interactions/"
+},
 {
 "t": "2026-12-13T14:49:16Z",
 "cat": "Reports",
@@ -63,6 +98,13 @@
 "head": "Industry leaders hail CEPA agreement as major opportunity for businesses",
 "src": "News On AIR",
 "url": "https://newsonair.gov.in/industry-leaders-hail-cepa-agreement-as-major-opportunity-for-businesses/"
+},
+{
+"t": "2026-12-13T14:10:21Z",
+"cat": "World",
+"head": "PM Modi reach Miami in United States tonight for 21st G20 Leaders’ Summit",
+"src": "News On AIR",
+"url": "https://newsonair.gov.in/pm-modi-reach-miami-in-united-states-tonight-for-21st-g20-leaders-summit/"
 },
 {
 "t": "2026-12-13T14:07:58Z",
@@ -154,6 +196,13 @@
 "head": "Madhav congratulates BJP leaders appointed to national executive",
 "src": "The Hindu",
 "url": "https://www.thehindu.com/news/national/andhra-pradesh/madhav-congratulates-bjp-leaders-appointed-to-national-executive/article71810746.ece"
+},
+{
+"t": "2026-12-13T12:48:00Z",
+"cat": "Defence",
+"head": "Overhauled AN-32 transport aircraft handed over to IAF in Raksha Mantri’s presence at Air Force Station, Kanpur",
+"src": "PIB",
+"url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9xdWJJT0NYamtJN2ZJS3VwNnhCRno4RGNFdkg4cklUZUo0a241SXR3Q2lTZ1VzMmtVN3EwSVdWZTJWWU9pM1kzckQ3NUdqSlZUN0FpVERTNlJCNGExcFpKajFmaUUzS2RBX3BjRjNSNjcyZHVNRkFRZEFIaFY?oc=5"
 },
 {
 "t": "2026-12-13T12:47:00Z",
@@ -819,6 +868,13 @@
 "head": "DRI busts major rackets involving smuggling of prohibited Chinese agricultural produce worth Rs. 19 crore into India in two Ops",
 "src": "PIB",
 "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1SUDlqbGpEU0hpR1MwdjFsdzZhVFByd1ZfaFM4SzZkc0cwdWR3YzVkb19HM2kzUnVWNmt6X3FyeWxra1FFWU1qc0kwd2l0N2FpQTczbk1mUjF0TDZZWmlWSVhpcmFfaEsxSEdJ?oc=5"
+},
+{
+"t": "2026-12-12T16:01:00Z",
+"cat": "Government",
+"head": "DRI seizes over 259 kg ganja in Punjab; two persons arrested",
+"src": "PIB",
+"url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5mdThQOUZqbjMwbzNvcU5zRFhXajJVMkgxNXpOcnJsdmZPS2hIU0dfMUxQLVgtWi05ZFFfMnJUZmJ4ZXFJbEpfOTZrY213NkhOY3RLeWtmUS1sVm9vamR4amVFRjB6Vy1ic082NnMzcDh2bW15TGt0Sl9iUzU?oc=5"
 },
 {
 "t": "2026-12-12T15:49:00Z",
@@ -2744,62 +2800,6 @@
 "head": "11 fishermen from Tamil Nadu apprehended by Sri Lankan Navy over charges of ‘poaching’",
 "src": "The Hindu",
 "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-fishermen-apprehended-by-sri-lankan-navy-over-poaching/article71802723.ece"
-},
-{
-"t": "2026-12-11T04:47:00Z",
-"cat": "Government",
-"head": "Press Note Details: Press Information Bureau",
-"src": "PIB",
-"url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSkctOUd6SUJGbDNGZFZBRTZJdnBJejNUSFBOSnZ3MGkza3J5QUppbDJ0QkNmN2dfTmgyZEJqM1pOU0tNaWY5QkhYRl80aEhCZ1MwdklTbmpfaGFXbzd6dWFYM3VieTdXT2hnQ21qdWJETGEtUmJyRDJoQlRHQlpHbjRLYlNFQQ?oc=5"
-},
-{
-"t": "2026-12-11T04:39:00Z",
-"cat": "Government",
-"head": "MICE Tourism in India",
-"src": "PIB",
-"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBDcElsZzYzWHJ0OExqNzJHYzU0eXl3cVFCa1NMZnBURVhxVFhpa0gzMVhkQnZUaHRYamdMa3M0cWFNRDdfamp3aXdScmliaUZKVl9PWGxoM1hfLV9hZXJVajlxS0RIRDF1b3c0?oc=5"
-},
-{
-"t": "2026-12-11T04:13:37Z",
-"cat": "Economy",
-"head": "Food inflation to be elevated for longer: Morgan Stanley chief India economist",
-"src": "Livemint",
-"url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQaHRiTzBiU3FZOFBqVUpLTFA0dnVMU1VfcVJhU0dwMkV6ZTd6S0t0Y0ZkZDd6Q0FDejlhRDdxMGsxWDI0cVM5T3dSQVNsRXlxdC1RZEdac2lRUmlUeWx5ZEVrOEk2bzZYQkRlc2ZXS1VGUWE3d09BTHBrdGxBSndWQm9sdFQ4UkZhLTRBcmFlemNxa0dHcmNWUWRDMWtlQTk0Z0NhSWduMEpZcFgxSEVEQkNha3NQdWc5UXJjYWhRU0luNHdZWHMxZw?oc=5"
-},
-{
-"t": "2026-12-11T04:08:58Z",
-"cat": "World",
-"head": "Indian participation at GITEX 2026, Dubai showcases growing technology capabilities",
-"src": "News On AIR",
-"url": "https://newsonair.gov.in/indian-participation-at-gitex-2026-dubai-showcases-growing-technology-capabilities/"
-},
-{
-"t": "2026-12-11T04:04:51Z",
-"cat": "Government",
-"head": "PM video: Press Information Bureau",
-"src": "PIB",
-"url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1wbVZWbUF3LW9ZT01lLVJ5NGRqZF9DM0F5WmVrZFJsa056VEhySjhtaTlXRDBfN1E4MV9yM2RCRkdKalhEWG1UV3VRVVpiWWk1RTgyaGM5LVVNM2hwWlBGUw?oc=5"
-},
-{
-"t": "2026-12-11T03:39:51Z",
-"cat": "World",
-"head": "Canada launches first-ever Intelligence Strategy to strengthen national security",
-"src": "News On AIR",
-"url": "https://newsonair.gov.in/canada-launches-first-ever-intelligence-strategy-to-strengthen-national-security/"
-},
-{
-"t": "2026-12-11T03:26:07Z",
-"cat": "National",
-"head": "Education Ministry to host Bharatiya Bhasha Utsav to promote Indian languages",
-"src": "News On AIR",
-"url": "https://newsonair.gov.in/education-ministry-to-host-bharatiya-bhasha-utsav-to-promote-indian-languages/"
-},
-{
-"t": "2026-12-11T03:20:06Z",
-"cat": "World",
-"head": "PM Modi, Czech PM hold talks in Prague; sign seven agreements, set target to double bilateral trade by 2030",
-"src": "News On AIR",
-"url": "https://newsonair.gov.in/pm-modi-czech-pm-hold-talks-in-prague-sign-seven-agreements-set-target-to-double-bilateral-trade-by-2030/"
 }
 ]
 }
