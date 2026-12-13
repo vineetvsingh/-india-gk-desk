@@ -1,6 +1,20 @@
 {
-"updated": "2026-12-13T17:53:12Z",
+"updated": "2026-12-13T19:53:14Z",
 "items": [
+{
+"t": "2026-12-13T19:32:19Z",
+"cat": "Polity",
+"head": "With delimitation, BJP trying to alter ‘desh, kaal and patra’: Yogendra Yadav",
+"src": "The Hindu",
+"url": "https://www.thehindu.com/news/cities/bangalore/with-delimitation-bjp-trying-to-alter-desh-kaal-and-patra-yogendra-yadav/article71811032.ece"
+},
+{
+"t": "2026-12-13T19:30:29Z",
+"cat": "World",
+"head": "PM Modi arrives in Miami for G20 meeting, Trump tete-a-tete also on cards",
+"src": "The Hindu",
+"url": "https://www.thehindu.com/news/international/pm-modi-arrives-in-miami-for-g20-meeting-trump-tete-a-tete-also-on-cards/article71811807.ece"
+},
 {
 "t": "2026-12-13T17:26:04Z",
 "cat": "Defence",
@@ -98,6 +112,13 @@
 "head": "PM Modi greets people on fifth anniversary of Shri Kashi Vishwanath Dham",
 "src": "News On AIR",
 "url": "https://newsonair.gov.in/pm-modi-greets-people-on-fifth-anniversary-of-shri-kashi-vishwanath-dham/"
+},
+{
+"t": "2026-12-13T15:25:31Z",
+"cat": "Sports",
+"head": "Wrestling: Delhi High Court permits Vinesh Phogat to participate in State trials",
+"src": "The Hindu",
+"url": "https://www.thehindu.com/sport/wrestling-delhi-high-court-permits-vinesh-phogat-to-participate-in-state-trials/article71811426.ece"
 },
 {
 "t": "2026-12-13T15:15:00Z",
@@ -2779,27 +2800,6 @@
 "head": "AIIMS research grants rise by over 100%: Health Ministry",
 "src": "News On AIR",
 "url": "https://newsonair.gov.in/aiims-research-grants-rise-by-over-100-health-ministry/"
-},
-{
-"t": "2026-12-11T06:48:48Z",
-"cat": "Polity",
-"head": "Election Commission reviews poll preparedness in Manipur, CEC urges people to vote in large numbers",
-"src": "The Hindu",
-"url": "https://www.thehindu.com/news/national/manipur/election-commission-manipur-visit-poll-preparedness-review-briefing/article71803021.ece"
-},
-{
-"t": "2026-12-11T06:44:00Z",
-"cat": "Government",
-"head": "Prime Minister pays tribute to Shri Pranab Mukherjee on his birth anniversary",
-"src": "PIB",
-"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBZYkoxaGpDNkd3NXJueGh2UlVnNDQwQjBsRGo5NklCaHJWUHRQQlpESTgwT1ZUdXZtWGsxT085SlhXeDVWc0xlYTNrOGtJdXU3RGhBa0tZdFJzbjNYVXhFTUUxcE1uZ3JVUVln?oc=5"
-},
-{
-"t": "2026-12-11T06:44:00Z",
-"cat": "Government",
-"head": "Prime Minister shares Sanskrit Subhashitam emphasizing on confidence, courage and an unwavering spirit of determination",
-"src": "PIB",
-"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBaNmpEUUJ3emIxaWFTb0RvM1dOc0d0czdjaEpEZTF3N0lHd1JJaFFicWRGQURrTmVQb2RRWWxFVVU3cnFWY2QwVFdIRUZhYml2U05rY3hlNFlGUS1USk9rRDlnQjhueXl0amNB?oc=5"
 }
 ]
 }
