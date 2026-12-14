@@ -1,6 +1,27 @@
 {
-"updated": "2026-12-14T01:53:15Z",
+"updated": "2026-12-14T02:53:14Z",
 "items": [
+{
+"t": "2026-12-14T02:35:10Z",
+"cat": "World",
+"head": "PM Modi holds bilateral meetings with German Chancellor, UK PM on sidelines of G20 Summit",
+"src": "News On AIR",
+"url": "https://newsonair.gov.in/pm-modi-holds-bilateral-meetings-with-german-chancellor-uk-pm-on-sidelines-of-g20-summit/"
+},
+{
+"t": "2026-12-14T02:26:38Z",
+"cat": "National",
+"head": "JD(U) elects Sanjay Kumar Jha as its National President",
+"src": "News On AIR",
+"url": "https://newsonair.gov.in/jdu-elects-sanjay-kumar-jha-as-its-national-president/"
+},
+{
+"t": "2026-12-14T02:21:38Z",
+"cat": "Defence",
+"head": "Centre, West Bengal coordinate rescue operations at Asansol coal mine; IAF, NDRF teams deployed",
+"src": "News On AIR",
+"url": "https://newsonair.gov.in/centre-west-bengal-coordinate-rescue-operations-at-asansol-coal-mine-iaf-ndrf-teams-deployed/"
+},
 {
 "t": "2026-12-14T01:22:22Z",
 "cat": "World",
@@ -203,6 +224,13 @@
 "head": "National Zoological Park organises 25th Sunday Bird Walk and Veterinary Students’ Outreach Programme to promote Biodiversity Conservation and Environmental Awareness",
 "src": "PIB",
 "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1rVUZfWHRRZE9Fa0Zqb2VWWmtTTWstcDRVeVVWTXZsUS1LRzJrNk1CZzBMUE1xalVGcmg0ZFpuZ2dieXM1dElYOUpFNnlHUFNiTUtPVUM4Mlk1cG1WMGNrbW9IeS1KQWFpcTJN?oc=5"
+},
+{
+"t": "2026-12-13T15:41:00Z",
+"cat": "Government",
+"head": "Additional Secretary, Department of Social Justice and Empowerment, Reviews Development Works and Public Facilities During Visit to Belagavi",
+"src": "PIB",
+"url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1KTy1kWDd4VWV3QTJxVEstQVRZcU1Hc2Y5ZFJKeXdfX2puMVRWazNfM3FELTNLcEYwUldROUJYMkJrZG5uMkk5V0xWa210NXNKd0NqM0xJYWNaeEtsSXFqOU9FLWhLRFdHMFM0YnhtSHZMUXEwcHgwUktWQy0?oc=5"
 },
 {
 "t": "2026-12-13T15:40:42Z",
@@ -567,6 +595,13 @@
 "head": "CCRAS launches Expression of Interest for AGNI 4.0 at 11th World Ayurveda Congress in Bhubaneswar",
 "src": "PIB",
 "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAtYmxueUVlampvWU1TUDI0MV81X1pMbk9UNTJxLWFuWnhETVR6amp6SG00RVQtTF9DTEJvQkRhY2lGeVFlNzZkZmN4RVFQMFhLOWhGVktLeEFMb3IzaFdMYUdTU1FrSXkwR3cw?oc=5"
+},
+{
+"t": "2026-12-13T09:13:00Z",
+"cat": "Government",
+"head": "Raksha Mantri & UP Chief Minister launch National Military Drone Technology Hub at IIT Kanpur with Rs 500 crore initial MoD funding",
+"src": "PIB",
+"url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE44ZWNMaTNFSm1nVl9GU2NsRzc1X3F2aTNHME1YWllBeDd1cDNJd01LTWNsWU1iSTA4OVhLQ21ld0o2aXA1NzVTNVpRZ29SSmp3aE1oalNncmRMLWhCSXFUZzVmM2FPMEJP?oc=5"
 },
 {
 "t": "2026-12-13T09:05:11Z",
@@ -2765,41 +2800,6 @@
 "head": "Cyclone Kaani to weaken by tomorrow; over 5,600 evacuated in Maldives",
 "src": "News On AIR",
 "url": "https://newsonair.gov.in/cyclone-kaani-to-weaken-by-tomorrow-over-5600-evacuated-in-maldives/"
-},
-{
-"t": "2026-12-11T07:55:02Z",
-"cat": "National",
-"head": "Infrastructure development key to trade, industrial growth and employment: Transport Minister",
-"src": "News On AIR",
-"url": "https://newsonair.gov.in/infrastructure-development-key-to-trade-industrial-growth-and-employment-transport-minister/"
-},
-{
-"t": "2026-12-11T07:50:06Z",
-"cat": "Polity",
-"head": "Supreme Court agrees to consider T.N. Chief Secretary’s plea for exemption from appearance in Thirupparankundram contempt case",
-"src": "The Hindu",
-"url": "https://www.thehindu.com/news/national/tamil-nadu/sc-agrees-to-consider-tn-chief-secretarys-plea-for-exemption-from-appearance-in-thirupparankundram-contempt-case/article71802978.ece"
-},
-{
-"t": "2026-12-11T07:48:12Z",
-"cat": "World",
-"head": "Thai PM survives no-confidence vote",
-"src": "News On AIR",
-"url": "https://newsonair.gov.in/thai-pm-survives-no-confidence-vote/"
-},
-{
-"t": "2026-12-11T07:47:13Z",
-"cat": "Polity",
-"head": "Nagaland CM moves resolution to ratify Constitution Amendment Bill",
-"src": "The Hindu",
-"url": "https://www.thehindu.com/news/national/nagaland/nagaland-cm-moves-resolution-to-ratify-constitution-amendment-bill/article71803022.ece"
-},
-{
-"t": "2026-12-11T07:45:50Z",
-"cat": "World",
-"head": "India condemns Pakistan at UNSC for blocking Afghanistan’s access to international ports",
-"src": "News On AIR",
-"url": "https://newsonair.gov.in/india-condemns-pakistan-at-unsc-for-blocking-afghanistans-access-to-international-ports/"
 }
 ]
 }
