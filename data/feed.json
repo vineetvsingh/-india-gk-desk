@@ -1,6 +1,20 @@
 {
-"updated": "2026-12-14T05:45:26Z",
+"updated": "2026-12-14T05:53:19Z",
 "items": [
+{
+"t": "2026-12-14T05:53:19Z",
+"cat": "Science",
+"head": "5.8-magnitude earthquake hits China’s Gansu province; 61 killed",
+"src": "News On AIR",
+"url": "https://newsonair.gov.in/5-8-magnitude-earthquake-hits-chinas-gansu-province-61-killed/"
+},
+{
+"t": "2026-12-14T05:46:18Z",
+"cat": "World",
+"head": "Apple, Google CEOs discuss India’s technology potential with PM Modi in Miami",
+"src": "News On AIR",
+"url": "https://newsonair.gov.in/apple-google-ceos-discuss-indias-technology-potential-with-pm-modi-in-miami/"
+},
 {
 "t": "2026-12-14T05:34:16Z",
 "cat": "National",
@@ -21,6 +35,13 @@
 "head": "India-born Nithya Raman sworn in as Los Angeles’ 44th mayor",
 "src": "News On AIR",
 "url": "https://newsonair.gov.in/india-born-nithya-raman-sworn-in-as-los-angeles-44th-mayor/"
+},
+{
+"t": "2026-12-14T05:19:00Z",
+"cat": "Government",
+"head": "Eklavya Model Residential Schools",
+"src": "PIB",
+"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1OcWt3MEkxdFJFNVJ1OEs3VGJhaU03cVNsOHRGLVBwTEY3cHgybUxXaWFBTnhDSWxqQkNRWWtxYTMwNjVGUTBDaTVfSnZTSUN4VFhNUHhaQ2dPN291R0VocGphQll3dkhqVFdV?oc=5"
 },
 {
 "t": "2026-12-14T04:13:48Z",
@@ -2779,27 +2800,6 @@
 "head": "Domestic markets end on positive note",
 "src": "News On AIR",
 "url": "https://newsonair.gov.in/domestic-markets-end-on-positive-note/"
-},
-{
-"t": "2026-12-11T10:35:20Z",
-"cat": "Economy",
-"head": "Explained | Will the RBI MPC continue with more rate hikes?",
-"src": "The Hindu",
-"url": "https://www.thehindu.com/business/Economy/explained-will-the-rbi-mpc-continue-with-more-rate-hikes/article71803545.ece"
-},
-{
-"t": "2026-12-11T09:53:00Z",
-"cat": "Government",
-"head": "Government of India and ADB sign three loan agreements worth over $366 million for development projects in Karnataka, Nagaland and Sikkim",
-"src": "PIB",
-"url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBxcHlrOHVxVS1DaGlDYmRrX1cteXZUSnlsalgtRDVRTU03NUFvU1BNR184Z2w3VnFvcTBRbDYxV0dyek1jQVZmTWdWdUp3bVpPcklMSmNkd2RSY2JOQXlmVlczM0pDWUJl?oc=5"
-},
-{
-"t": "2026-12-11T09:42:00Z",
-"cat": "Government",
-"head": "Prime Minister meets with the President of the Czech Republic",
-"src": "PIB",
-"url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5MWHNoUTkzTUpzZTUzbFJoMEM1TFVKMEw3SzRManBBZVVHWGYyTXIwRy1GSGtYNzhneHA2SGVkaWgwVGw4X3pHRVd0S3RoZTBpdUJXNUZ1TDluNWU4MlN1TTlCcnlzYUJIQW4wMXgzc1VzTDZ1T0NndmhvM24?oc=5"
 }
 ]
 }
