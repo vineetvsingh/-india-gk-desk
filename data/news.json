@@ -1,6 +1,131 @@
 {
-"updated": "2026-12-09",
+"updated": "2026-12-15",
 "items": [
+{
+"date": "2026-12-15",
+"cat": "Economy",
+"head": "India and US conclude negotiations on interim bilateral trade agreement",
+"sum": "India and the United States announced the conclusion of negotiations on an interim bilateral trade agreement on the margins of the G20 Summit in Miami. The pact was signed by Commerce and Industry Minister Piyush Goyal and US Trade Representative Jamieson Greer in the presence of Prime Minister Narendra Modi and US President Donald Trump.",
+"facts": [
+"The interim agreement serves as the initial component of broader bilateral trade negotiations.",
+"Signed by Commerce Minister Piyush Goyal and US Trade Representative Jamieson Greer in Miami."
+],
+"src": "News On AIR",
+"url": "https://newsonair.gov.in/prime-minister-modi-to-hold-bilateral-talks-with-us-president-donald-trump-later-tonight/",
+"q": "Who signed the interim trade agreement on behalf of the United States alongside India's Commerce Minister?",
+"a": "Jamieson Greer",
+"w": [
+"Donald Trump",
+"Marco Rubio",
+"Rajesh Agrawal"
+],
+"auto": true
+},
+{
+"date": "2026-12-15",
+"cat": "Economy",
+"head": "PM Modi proposes G20 DEEP, FAIR, and FAST initiatives at G20 Summit",
+"sum": "Addressing the plenary session on Growth and Deregulation at the G20 Summit in Miami, Prime Minister Narendra Modi called for human-centric economic growth. He proposed three distinct initiatives—G20 DEEP, G20 FAIR, and G20 FAST—to foster regulatory reform, transparent credit ratings, and secure cross-border remittances.",
+"facts": [
+"G20 DEEP stands for Deregulation Exchange for Enterprise and Prosperity to share reform practices.",
+"G20 FAIR aims to establish transparent, accountable and data-driven international credit ratings.",
+"G20 FAST focuses on making cross-border remittances faster, more affordable and more secure."
+],
+"src": "News On AIR",
+"url": "https://newsonair.gov.in/pm-modi-to-address-g20-summit-at-miami-in-short-while-inclusive-growth-energy-security-and-global-south-high-on-agenda/",
+"q": "What does the 'G20 DEEP' initiative proposed by Prime Minister Narendra Modi stand for?",
+"a": "Deregulation Exchange for Enterprise and Prosperity",
+"w": [
+"Data Exchange for Economic Partnerships",
+"Digital Enterprise and Economic Policy",
+"Development Exchange for Energy and Prosperity"
+],
+"auto": true
+},
+{
+"date": "2026-12-15",
+"cat": "Defence",
+"head": "Centre to revise CRPF recruitment rules for Assistant Commandants",
+"sum": "The Ministry of Home Affairs is set to amend the recruitment rules for Group A officers of the Central Reserve Police Force (CRPF). The revision slashes direct recruitment for entry-level Assistant Commandants from 50% to 25%, while increasing the share reserved for departmental promotions and exams to 75%.",
+"facts": [
+"Direct intake of Assistant Commandants through UPSC will be reduced from 50% to 25%.",
+"Vacancies filled through promotions and departmental examinations will increase from 50% to 75%.",
+"Assistant Commandant is the entry-level position for Group A officers in the force."
+],
+"src": "The Hindu",
+"url": "https://www.thehindu.com/news/national/centre-to-revise-crpf-recruitment-rules-limit-direct-intake-of-assistant-commandants-to-25/article71815394.ece",
+"q": "What percentage of Assistant Commandant vacancies in the CRPF will be filled through direct recruitment under the revised rules?",
+"a": "25%",
+"w": [
+"50%",
+"75%",
+"33%"
+],
+"auto": true
+},
+{
+"date": "2026-12-14",
+"cat": "World",
+"head": "UK proposes 'Manchester Compact' for global AI safety at G20",
+"sum": "British Prime Minister Andy Burnham declared at the G20 summit in Florida that the UK will prioritize international rules on artificial intelligence during its 2027 presidency. He proposed an international pact dubbed the 'Manchester Compact' to establish global guardrails on AI governance.",
+"facts": [
+"Proposed by British Prime Minister Andy Burnham to establish global guardrails on AI.",
+"Key principles include keeping humans in control and requiring developers to disclose risks.",
+"The UK plans to ratify the proposed pact during its G20 presidency in Manchester in 2027."
+],
+"src": "The Hindu",
+"url": "https://www.thehindu.com/news/international/uk-pm-burnham-pledges-ai-safety-to-be-g20-urgent-priority-in-2027/article71815688.ece",
+"q": "What is the name of the international AI safety pact proposed by UK Prime Minister Andy Burnham at the G20?",
+"a": "Manchester Compact",
+"w": [
+"London Accord",
+"Miami Declaration",
+"Doral Framework"
+],
+"auto": true
+},
+{
+"date": "2026-12-14",
+"cat": "Schemes",
+"head": "Uttar Pradesh launches portal for CM Kamal Yojana",
+"sum": "Uttar Pradesh Chief Minister Yogi Adityanath launched the official portal of the Karmashil Atmanirbhar Mahila Labh Yojana (CM Kamal Yojana). The scheme grants eligible women ₹20,000 in financial support while linking them to entrepreneurship and skill training programmes.",
+"facts": [
+"Provides eligible women in Uttar Pradesh with financial assistance totalling ₹20,000.",
+"The first instalment of ₹10,000 is transferred directly to bank accounts via DBT.",
+"The initiative combines monetary aid with free training for women's skill development."
+],
+"src": "The Hindu",
+"url": "https://www.thehindu.com/news/national/uttar-pradesh/yogi-adityanath-launches-cm-kamal-yojana-applications-open-december-15/article71814762.ece",
+"q": "What is the total amount of financial assistance provided to eligible women under UP's CM Kamal Yojana?",
+"a": "₹20,000",
+"w": [
+"₹10,000",
+"₹25,000",
+"₹50,000"
+],
+"auto": true
+},
+{
+"date": "2026-12-13",
+"cat": "Awards",
+"head": "P.J. Mathew receives 2026 Sergei Yesenin Prize",
+"sum": "Writer and journalist P.J. Mathew was presented the 2026 Sergei Yesenin Prize in Thiruvananthapuram during the 19th Russian Language and Literature Festival. The award was conferred in recognition of his translation of Mikhail Bulgakov's literary works into Malayalam.",
+"facts": [
+"Instituted by the Russkiy Mir Foundation and the Honorary Consulate of Russia in Thiruvananthapuram.",
+"Awarded for translating Mikhail Bulgakov's works, including The Heart of a Dog, into Malayalam.",
+"The prize is named in honour of 20th-century Russian poet Sergei Yesenin."
+],
+"src": "The Hindu",
+"url": "https://www.thehindu.com/news/national/kerala/sergei-yesenin-prize-presented-to-pj-mathew-for-translating-mikhail-bulgakovs-works-into-malayalam/article71815037.ece",
+"q": "Writer P.J. Mathew received the 2026 Sergei Yesenin Prize for translating the works of which author into Malayalam?",
+"a": "Mikhail Bulgakov",
+"w": [
+"Leo Tolstoy",
+"Fyodor Dostoevsky",
+"Anton Chekhov"
+],
+"auto": true
+},
 {
 "date": "2026-12-09",
 "cat": "Environment",
@@ -491,5 +616,6 @@
 "src": "ThePrint",
 "url": "https://theprint.in/india/india-enters-high-human-development-club-for-first-time-ranks-127th-in-undps-2026-report/3115437/"
 }
-]
+],
+"auto_run": "2026-12-15T06:14:30+05:30"
 }

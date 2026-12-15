@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-15T00:36:05Z",
+"updated": "2026-12-15T00:44:15Z",
 "items": [
 {
 "t": "2026-12-14T23:38:51Z",
@@ -35,6 +35,13 @@
 "head": "North Korea’s Kim visits nuclear base, eyes weapons push",
 "src": "The Hindu",
 "url": "https://www.thehindu.com/news/international/north-koreas-kim-visits-nuclear-base-eyes-weapons-push/article71815686.ece"
+},
+{
+"t": "2026-12-14T21:22:00Z",
+"cat": "Government",
+"head": "NHAI Clarifies Vehicle Insurance Renewal SMS Alerts Are Part of Awareness Initiative; No Challans or Penalties at Toll Plazas",
+"src": "PIB",
+"url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPc1B0ekJTc3NydmZXcGtFZEMySWpXRTNtSG0wQmp2LURGTTRKSHhYTUJ1TlU4Q2dVeS1xR0otYlUwdFRBZWhGM3NpeEFEaUhlWXU3cUg4ajBUMkJfOF9JcUg3N2lJRGpiazdwNGZqOGZFMzJUWlBvbWREM2lOOHJveDhSUF8?oc=5"
 },
 {
 "t": "2026-12-14T20:49:27Z",
@@ -548,6 +555,13 @@
 "url": "https://www.thehindu.com/news/national/navy-chief-japans-admiral-saito-explore-avenues-to-bolster-maritime-cooperation/article71814032.ece"
 },
 {
+"t": "2026-12-14T13:04:00Z",
+"cat": "Days",
+"head": "COCHIN SHIPYARD LIMITED LAUNCHES THREE VESSELS FOR INTERNATIONAL CLIENTS ON A SINGLE DAY",
+"src": "PIB",
+"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB1elM4d01oa0VYdmg1RVExdUM1aHRMcHBLOWhoUk8tTzBfRmU1Sjl1Vlk3RDR5azJPV3lrUzIxUmJkdVlqV2lBNnJhUjVCTC1xMDhjakhacTV2TDg4LTRqb1htMVp5Y2lIWkU0?oc=5"
+},
+{
 "t": "2026-12-14T13:00:40Z",
 "cat": "Defence",
 "head": "Andhra man Brahmaji Rao dies serving in Russian Army after being sent on patrol with fever",
@@ -562,11 +576,25 @@
 "url": "https://newsonair.gov.in/india-supports-establishment-of-independent-and-viable-state-of-palestine/"
 },
 {
+"t": "2026-12-14T12:47:00Z",
+"cat": "Government",
+"head": "From Social Exclusion To Self-Reliance",
+"src": "PIB",
+"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE14QmJYV3lrdHo0cHR2Z3pfc3F5cm9Bd3lyd044SjJITi1reXZwaG94dndrOXpBdnhHWnVKSXV0MlRYMS1sS1dDYS12a1JHZTcyOGpVRnp6Y0JNc1QxYjhVWGtuSHFWMldNX1hV?oc=5"
+},
+{
 "t": "2026-12-14T12:39:23Z",
 "cat": "Economy",
 "head": "India’s total exports rise over 10% to $79.44 billion in November",
 "src": "News On AIR",
 "url": "https://newsonair.gov.in/indias-total-exports-rise-over-10-to-79-44-billion-in-november/"
+},
+{
+"t": "2026-12-14T12:31:00Z",
+"cat": "Government",
+"head": "Union Petroleum Minister Chairs High-Level Review Meeting on the Guruvayur Incident",
+"src": "PIB",
+"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB1UEJ4cmVkNWNkRmNFbFQxLV9WemExelFUUTk3ci1HZVE4cmZpSTdLT19FWWVUTFh5ZlJZcTdtb1hHYnhjRXpTZWE1X3ZHSHZhTkJBdHJ5RzhuaXNsRGlzWTFPUGs0MTM2dGhN?oc=5"
 },
 {
 "t": "2026-12-14T11:46:32Z",
@@ -2772,34 +2800,6 @@
 "head": "Indian Army successfully hosts U-19 & U-23 Asian Rowing Championships 2026 at Pune",
 "src": "PIB",
 "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1hbnBRcDc3eHVQM3lvM0Y3YXhwbmZ6S3hTX0RFR2NkbEhVVy1scHNvbFowZ25pUjNFUWdaYk9nNGhOTWNFaW52Y3R5TVJ1eVhXbFlKQnR4THdacVN4OEg0cGpjYzVfeTF1Vm1z?oc=5"
-},
-{
-"t": "2026-12-12T08:30:06Z",
-"cat": "National",
-"head": "Govt aims to make 100 cities across country free from begging by 2031: Union Minister Dr Virender Kumar",
-"src": "News On AIR",
-"url": "https://newsonair.gov.in/govt-aims-to-make-100-cities-across-country-free-from-begging-by-2031-union-minister-dr-virender-kumar/"
-},
-{
-"t": "2026-12-12T08:26:26Z",
-"cat": "National",
-"head": "Depression over Indian Ocean & Arabian Sea to weaken into well-marked low-pressure area by evening: IMD",
-"src": "News On AIR",
-"url": "https://newsonair.gov.in/depression-over-indian-ocean-arabian-sea-to-weaken-into-well-marked-low-pressure-area-by-evening-imd/"
-},
-{
-"t": "2026-12-12T08:11:03Z",
-"cat": "World",
-"head": "US says G20 Summit will focus on economic growth, energy security & emerging technologies",
-"src": "News On AIR",
-"url": "https://newsonair.gov.in/us-says-g20-summit-will-focus-on-economic-growth-energy-security-emerging-technologies/"
-},
-{
-"t": "2026-12-12T08:09:00Z",
-"cat": "Defence",
-"head": "COMBINED GRADUATION PARADE AT AIR FORCE ACADEMY (AFA)",
-"src": "PIB",
-"url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBJdWMwc1VOLTRhWW5kSElSVlRaSWFSekVLSWNHbHVaZHFPWTVwQ2J3anI0dFRXVHZUUDFEeGFITG1NUWU4OGFEeXBFV0x6X3pPMzMyMmdsMnBHa1ZOazdVakhqV2tBNzh2M3RDcmpTbGljbzd2Y2EtUGg3dzBPZw?oc=5"
 }
 ]
 }
