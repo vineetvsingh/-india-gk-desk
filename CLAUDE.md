@@ -18,7 +18,7 @@ Static GK study page for Indian competitive exams: who holds India's top posts +
 - Live headlines: automatic and free, hourly, via GitHub Actions (started by GitHub's schedule and by the cron-job.org timer). Needs no computer and no Claude subscription.
 - Fact check: automatic and free, hourly, in the same job. It only flags (on the page and in `data/checks.json`); it never changes the data. A post flag clears when `checked` moves past the headline's date, a date flag when the entry leaves `upcoming`.
 - Exam notes (`data/news.json`) and who's who (`data/people.json`): only change when the Claude update in `UPDATE_PROMPT.md` is run. That update starts by settling every item in `data/checks.json`, then re-checks a rotating part of the site (one people section and one Static GK table a day, plus key numbers, near dates and the newest stories), so everything is re-verified weekly. The page header shows how old each one is.
-- Repository: https://github.com/vineetvsingh/-india-gk-desk (branch `main`). Commits are authored as Vineet Vikram Singh <smashvineer@gmail.com>, with no co-author or AI attribution lines.
+- Repository: https://github.com/vineetvsingh/india-gk-desk (branch `main`), site https://vineetvsingh.github.io/india-gk-desk/ (renamed from -india-gk-desk on 14 Dec 2026; the cron-job.org timer URL must use the current name). Commits are authored as Vineet Vikram Singh <smashvineer@gmail.com>, with no co-author or AI attribution lines.
 
 ## Run locally
 Double-click `start.bat`, or:
