@@ -1,6 +1,552 @@
 {
-"updated": "2026-12-14T11:53:14Z",
+"updated": "2026-12-15T00:27:37Z",
 "items": [
+{
+"t": "2026-12-14T23:38:51Z",
+"cat": "National",
+"head": "India-US trade deal: Union Minister Piyush Goyal calls it historic big win for India",
+"src": "News On AIR",
+"url": "https://newsonair.gov.in/india-us-trade-deal-union-minister-piyush-goyal-calls-it-historic-big-win-for-india/"
+},
+{
+"t": "2026-12-14T23:32:17Z",
+"cat": "World",
+"head": "G20 summit LIVE: India and U.S. sign landmark trade deal in presence of Modi and Trump",
+"src": "The Hindu",
+"url": "https://www.thehindu.com/news/international/pm-modi-donald-trump-g20-leaders-summit-meet-miami/article71815376.ece"
+},
+{
+"t": "2026-12-14T23:21:17Z",
+"cat": "World",
+"head": "India, US announce the conclusion of negotiations on an interim bilateral trade agreement",
+"src": "News On AIR",
+"url": "https://newsonair.gov.in/prime-minister-modi-to-hold-bilateral-talks-with-us-president-donald-trump-later-tonight/"
+},
+{
+"t": "2026-12-14T22:39:26Z",
+"cat": "World",
+"head": "U.K. PM Burnham pledges AI safety to be G20 ‘urgent priority’ in 2027",
+"src": "The Hindu",
+"url": "https://www.thehindu.com/news/international/uk-pm-burnham-pledges-ai-safety-to-be-g20-urgent-priority-in-2027/article71815688.ece"
+},
+{
+"t": "2026-12-14T22:25:48Z",
+"cat": "Science",
+"head": "North Korea’s Kim visits nuclear base, eyes weapons push",
+"src": "The Hindu",
+"url": "https://www.thehindu.com/news/international/north-koreas-kim-visits-nuclear-base-eyes-weapons-push/article71815686.ece"
+},
+{
+"t": "2026-12-14T20:49:27Z",
+"cat": "Government",
+"head": "FAQ on Media Accreditation",
+"src": "PIB",
+"url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQTJMMEkzZFg0R2E2OWRyQ1NNbjh6Ym1rN21RVVZYNlU5X29CYW4wSkVsdGE4OVl1WGgwZ2x0VFhaSHBUUGsxZ3hHbU5GQUZ3b0drbEh5Z2NwU0N6SFBZN1c0RjFvYlQyUS1taUZlaHYyMlNHeHR3V3NEZkxqY1V1dFQzWUNOS2c?oc=5"
+},
+{
+"t": "2026-12-14T20:40:53Z",
+"cat": "Government",
+"head": "Features",
+"src": "PIB",
+"url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAxUTEzWW5fX1djTDNQNlY5dDJGaFZNeDFqQVZId2hTeTktZ1lWYzl0SkhSRTREeXhSQnptbFFnV0NTUnh5ekRuOVRURFpNQmN1YW4yYktmVWF6M0t4RFZaV2RDb2lKNE1hSGIwLUZ3Wmw?oc=5"
+},
+{
+"t": "2026-12-14T20:35:49Z",
+"cat": "World",
+"head": "Putin tells G20 that Russia is open to peace with Ukraine, but European leaders hit back hard",
+"src": "The Hindu",
+"url": "https://www.thehindu.com/news/international/putin-tells-g20-that-russia-is-open-to-peace-with-ukraine-but-european-leaders-hit-back-hard/article71815561.ece"
+},
+{
+"t": "2026-12-14T20:33:53Z",
+"cat": "Government",
+"head": "Apply for Fresh Accreditation",
+"src": "PIB",
+"url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUl9ZUDRHbFRxTU1ZLUJnSk5PaUVoLXUtWlZtaDRKczFxajhUajB5MzZBSmd5QkJGWDY5ZFUxSV85YUhkWnE2MjVwbnpTQVpNYnZWaEtFVHlkY0poem5pNkUyeE8zNzN4ak53X2JpaTlPVWVRM1MyN25OWXRhUGhPd01nN2N5WE1E?oc=5"
+},
+{
+"t": "2026-12-14T20:28:13Z",
+"cat": "Defence",
+"head": "Iran issues orders aimed at breaking the US naval blockade, top security official says",
+"src": "The Hindu",
+"url": "https://www.thehindu.com/news/international/iran-issues-orders-aimed-at-breaking-the-us-naval-blockade-top-security-official-says/article71815560.ece"
+},
+{
+"t": "2026-12-14T20:19:33Z",
+"cat": "Sports",
+"head": "Uttarakhand government announces free bus travel for medal-winning athletes",
+"src": "Sportstar",
+"url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWXJBS1h2Y3gtQmNySEpFZUxmRWRRTE04a2J3YVlwemR5ZEJMV3pobU1pdTlVWDhLRFhyOHVMR2lOUEpVNmR1MzVDYmRVNzJxQUtzZlFJbm1ySzItZmtjYkIwMnVJUlh0dGNqTEVSc0dkLUtwd1hyZGtFZGppTVlrVjczdG1ZYkRMSGc1NHptb1ZtVHE5QktOS2ZyM3NkSlJaRmdRZnhTU1Z3T080LU4tNEpROTFVM2hzTmxHaFJrbDRjVGJjdXhsVmlVZjEwdHJVNjRqNUF4azVPRUFWZ1Q40gHmAUFVX3lxTFBCMndrZ0h4dml4QWpyVmVCWDlqSEQxX0t3aXRMZ3lTcGRLdzZGX2dVWi1SM180RmR3RDFLMTM0VUZRVVdZaGJ6WXkzcjlhTFRlZURNRGJKb0hRZEdRS0lxMkY3Y0M4VFp3WHdvUzV1NHRvZkVNbGUtNzlDY2tQajdfUGlZNUozdnVOS21UZ3lvdlJpZWpLNGoxV181cmdsSmtPNy1MTl9uQnNBeENKa3FlVS1EZlRjWXV0Z0h2Z20zbjhvVlQtSS1CcC00Z0NmM3pPcHNwS0pTblZDLVhNTEdGeXo0a3RB?oc=5"
+},
+{
+"t": "2026-12-14T20:18:25Z",
+"cat": "World",
+"head": "PM Modi addresses the plenary session on Growth & Deregulation at G20 Summit in Miami, US",
+"src": "News On AIR",
+"url": "https://newsonair.gov.in/pm-modi-to-address-g20-summit-at-miami-in-short-while-inclusive-growth-energy-security-and-global-south-high-on-agenda/"
+},
+{
+"t": "2026-12-14T20:18:13Z",
+"cat": "Defence",
+"head": "Centre to revise CRPF recruitment rules, limit direct intake of Assistant Commandants to 25%",
+"src": "The Hindu",
+"url": "https://www.thehindu.com/news/national/centre-to-revise-crpf-recruitment-rules-limit-direct-intake-of-assistant-commandants-to-25/article71815394.ece"
+},
+{
+"t": "2026-12-14T20:07:55Z",
+"cat": "Economy",
+"head": "Nirmala Sitharaman holds pre-Budget consultation with states and UTs",
+"src": "The Hindu",
+"url": "https://www.thehindu.com/news/national/nirmala-sitharaman-holds-pre-budget-consultation-with-states-and-uts/article71815551.ece"
+},
+{
+"t": "2026-12-14T19:45:20Z",
+"cat": "National",
+"head": "9 Indian sailors rescued, 2 missing after attack on ship off Oman coast; India condemns continuing attacks on commercial shipping",
+"src": "News On AIR",
+"url": "https://newsonair.gov.in/nine-indian-sailors-rescued-two-missing-after-attack-on-a-ship-off-oman-coast-india-condemns-continuing-attacks-on-commercial-shipping-calling-it-deeply-worrisome/"
+},
+{
+"t": "2026-12-14T19:29:00Z",
+"cat": "Government",
+"head": "Photography competition and Bhajan evening organised in the run-up to Kashi Tamil Sangamam 5.0",
+"src": "PIB",
+"url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBoZ0NOSWVDU1BGVGxCZGZKZG1STUtYSE1XV21wMHZ3Wlc4UWFYUjRKSVBEVnhCc21nNEpPNW16V1BwQ3BDTVpDaFBaOU01NWE5R2QyMVFZNzJZSGluTXZialZrQlRNOGlubC1KRThsZmVXQQ?oc=5"
+},
+{
+"t": "2026-12-14T19:29:00Z",
+"cat": "Government",
+"head": "Government Focused on Employee Welfare, Ease of Working and Better Workplace Facilities: Dr. Jitendra Singh",
+"src": "PIB",
+"url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMHZPUEZsSHFTRVVhNDhON0hQdTJTTkdiX1hnSkEyd0hRUmk0S2lXUGpGQ0FwX2hzQkdYTUhwZlRoSlVuVUtvdkt1Q0J4WWNNMjVkQVRCNzc3OVlYN2Fuc3N5OENXYVJBejVtdE5QMmtjZDN2MDNxMExSVThpOXFiYmpfdw?oc=5"
+},
+{
+"t": "2026-12-14T19:29:00Z",
+"cat": "Government",
+"head": "Bharatiya Vayuyan Niyam, 2026: A Modern Rulebook for India’s Skies",
+"src": "PIB",
+"url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1JN19ob3ZCRzZlRGxNWmtLc3NwV3VlSHpVOU93eVg1Uk45dTVTUlRPUFdSdnhvZXR6bFpSc29Ecnl5TlpQcDItd0lBdXR2SGtGdUhOajI3Rl92SnVZX1JCNkFWRF8?oc=5"
+},
+{
+"t": "2026-12-14T19:29:00Z",
+"cat": "Economy",
+"head": "From Indian Fields to Global Markets: Agri-Exports Gather Pace",
+"src": "PIB",
+"url": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxQa1JoWmJOUjI4Znc4Y3lmQ0EzQ29ORGhoWVVDOEtoTFJtU0phQzZpZUdlWWNtb3liQzhsSVdZMXEwRFplNzA3WWY2WE1rM0Z0WWV3THZ1VmEyWnZMVGJrd0ZKbWhtblV6TmtWVTFWNURyVW5ySmVaZWh2RzQzd3kwcUQwR2NVTlcxbXZnYjF1WVFJUVc4aVJVME8tMXJMRW0zR2ZoV1B0QnZOcllXQ2FWSFZxN2k5dTFFWkNQTHo3SHBUekFJSy1pYWFEZ2VEd1RGN2daZloyS3gyb01zSTBHaHA5WU94d0xpV3FETTVyNXVDc1dyTWdINWoxSVNjVE1NNHdub1EwbGkwY0lrY21PUXZiSUdfLUFhQ00xSHdScVdpbHBoV2h6dF9Cb1dLRUZqa1luT1UzOGZVWFZHemtWMjBhMnN2MFZBN2lBUi1ZNmwzRUI1Smoxa2RzaDRVMkdCLXdDckZkcTdyaG1SVVc5d0l1VXVNZXhHUVloUw?oc=5"
+},
+{
+"t": "2026-12-14T19:29:00Z",
+"cat": "World",
+"head": "Prime Minister addresses the Opening Plenary Session of G20 Leaders’ Summit in Miami",
+"src": "PIB",
+"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1xeUlXVFppMURmM18tZDVkR2FEOVQwOXpyMGZrdUhONVY2ZFhTcWI0VTdQdzVsdEo2NVhHWFk3TXJNZEhUd2pUMzVYZDFUWEg3Nl84cEJhbzFrVko5cXJfal8yNWR5VTllMGhN?oc=5"
+},
+{
+"t": "2026-12-14T19:16:30Z",
+"cat": "World",
+"head": "Back on track: On India-Canada bilateral ties",
+"src": "The Hindu",
+"url": "https://www.thehindu.com/opinion/editorial/back-on-track-on-india-canada-bilateral-ties/article71814254.ece"
+},
+{
+"t": "2026-12-14T19:04:20Z",
+"cat": "Days",
+"head": "IEI marks National Energy Conservation Day",
+"src": "The Hindu",
+"url": "https://www.thehindu.com/news/national/andhra-pradesh/iei-marks-national-energy-conservation-day/article71814879.ece"
+},
+{
+"t": "2026-12-14T19:02:34Z",
+"cat": "Economy",
+"head": "Keralam Film Market budget to be hiked: Minister",
+"src": "The Hindu",
+"url": "https://www.thehindu.com/news/national/kerala/keralam-film-market-budget-to-be-hiked-minister/article71815370.ece"
+},
+{
+"t": "2026-12-14T18:37:49Z",
+"cat": "Polity",
+"head": "Yogi Adityanath launches CM Kamal Yojana, applications open December 15",
+"src": "The Hindu",
+"url": "https://www.thehindu.com/news/national/uttar-pradesh/yogi-adityanath-launches-cm-kamal-yojana-applications-open-december-15/article71814762.ece"
+},
+{
+"t": "2026-12-14T18:30:49Z",
+"cat": "Government",
+"head": "E-Booklets | PIB",
+"src": "PIB",
+"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9SYlQ0X2lhMU1tNDg1RFV6Q1c5bDI1MWF5eXdNRXFKNW4xY0ZsNmItNE5QQ1hYcEJaMEVwbUNPSktUVGdCaFdMT0Y2d1dhVmFZSS1YcEZlOGxmb0lXMUxWZXl1bWhobXNTTWc?oc=5"
+},
+{
+"t": "2026-12-14T18:29:22Z",
+"cat": "Government",
+"head": "Photo Gallery New",
+"src": "PIB",
+"url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB2b2JyVzQ3eV84VkhSaVBsNVVvNjFpalBkTVNfa0pJcW9TaGl6WG1ITXl4NlVYMEE1eUd0QmoyNm9fQmFaT0ZwOHd5dTZ2cG54OVk4X1dnNl9HSF9zLVBvTEZ4UzBfYVdQ?oc=5"
+},
+{
+"t": "2026-12-14T18:21:56Z",
+"cat": "Government",
+"head": "About PIB Archives",
+"src": "PIB",
+"url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9Sc1lzX2lob3BtT3lTbkRoMjhpS2xtOU1ETFdPVVM5U2ZybHNJdGh2WjBkMDlDY25JSWpJUHBsd1FJWTdKQ25QZzBzMzRBNkZRT3R0MnBKaHh4SHQ0VU91aVVWUQ?oc=5"
+},
+{
+"t": "2026-12-14T18:20:15Z",
+"cat": "Government",
+"head": "PM video",
+"src": "PIB",
+"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBtSUk3bHdaUVlLTkY5VDNLcUhLSTdSUUpOY0VPSFBDdGRCbDBFVFRZbkpSb1dOczYxazZRQW1rc184S2U4bjJ6R3lvUjBvMUg2bjZPUzgtOWRvYjh1bDRr?oc=5"
+},
+{
+"t": "2026-12-14T18:19:58Z",
+"cat": "Government",
+"head": "Press Notes | PIB",
+"src": "PIB",
+"url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0xZkNzSWlYQ0tQWWhFdGw1UzZ1SzhQSVJWeVVvaHVVbXotUGg0U1pqZlN0ZDJBWHhZbE9zaW9wOHRud0lmbWhQTkl0Q3BsVzB1aVFTU3FLZFRpUkJiVGR4dWF2aVZEcldsUE43c0pVZ3RfQ3BLc3c?oc=5"
+},
+{
+"t": "2026-12-14T18:16:43Z",
+"cat": "Awards",
+"head": "Nandi awards will be presented every year, says Andhra Pradesh HRD Minister Nara Lokesh",
+"src": "The Hindu",
+"url": "https://www.thehindu.com/news/national/andhra-pradesh/nandi-awards-will-be-presented-every-year-says-andhra-pradesh-hrd-minister-nara-lokesh/article71814166.ece"
+},
+{
+"t": "2026-12-14T18:02:01Z",
+"cat": "Polity",
+"head": "Delimitation Bills: RJD leaders ‘not aware' of any official response from three party MPs over ‘cross-voting’",
+"src": "The Hindu",
+"url": "https://www.thehindu.com/news/national/delimitation-bills-rjd-leaders-not-aware-of-any-official-response-from-three-party-mps-over-cross-voting/article71814201.ece"
+},
+{
+"t": "2026-12-14T18:01:03Z",
+"cat": "Polity",
+"head": "Challenge to constitutional amendment, new Delimitation Law reaches Supreme Court",
+"src": "The Hindu",
+"url": "https://www.thehindu.com/news/national/challenge-to-constitutional-amendment-new-delimitation-law-reaches-supreme-court/article71815359.ece"
+},
+{
+"t": "2026-12-14T17:49:01Z",
+"cat": "Government",
+"head": "FAQ",
+"src": "PIB",
+"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9oekN6Y25wZ2hNZVh6Z2NhbmtibUdTb2wtUlZmZmw2NzhObDRZSjE5WWZGWnNtaWtnQjllelZYbUFmUHo2SDg4QnlXb0VkdXNOcWFGV1FzTGRpbldsNzJFdUxkc1hDOW5PZHFj?oc=5"
+},
+{
+"t": "2026-12-14T17:32:00Z",
+"cat": "Government",
+"head": "Union Health Ministry Observes World Antimicrobial Resistance Awareness Week 2026, Calls for Collective Action against AMR",
+"src": "PIB",
+"url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9kQ3o3LXZJeng3YkkyZlpVOGlCUmpaWUlqSG5kcDgwTFppR1VDY2ZiZU0xOC1wNGpLcmttU0VfU2ZjTFp1VjdkT3RheGtRLTQyOWNkcVhTUks4aUd5c1hJbUlVaEt3dnFwc21WcTBZNmJ0bC0teVJPaGpOWFV1QQ?oc=5"
+},
+{
+"t": "2026-12-14T17:32:00Z",
+"cat": "Government",
+"head": "TRAI hosts ITU Workshop on Telecommunication Service Quality and ITU Regional Group meeting",
+"src": "PIB",
+"url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPejlHSmdwcmJXRTd4Y1FsbTIyVmkyTjNQVU1KVWtodlJSeFYwd0dfNlRZLV9nbDd4dVdMdG9NY0x4MXI0TTJ2TDltNWJnaTRLVzJ1X3JLTVJ4WEdqSUlYTWNwWjZKUFgyQ0NDd0RoVWcwSXhXVkN2d2pVUkhKM1RPZF85Z3Y?oc=5"
+},
+{
+"t": "2026-12-14T17:32:00Z",
+"cat": "Defence",
+"head": "DAC clears capital acquisition proposals worth Rs 2.12 lakh crore for defence forces",
+"src": "PIB",
+"url": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxPMFhVRXBJdURkREMwT1ZaYVh2eXVITmN1Y3ZSNWdGeVV4X3NjbkNnWGVrT3ZSeFVVbVZBWlVRaW5RMjV5b1oxUEYyQkdKUFNSV2NPajBpaUZmVElmRDZqMVliTDU3ZnJ1WUNTWlpGaUxTdDhwaDNTRDZNMTBWWExHZW9WbFRMaU9mT0xPR2lSa05uY3pXQnlIVW52U0NvX3V6azUwTlM5TEptZjYybFpkeFJTcmNKR0VhbkZNQVlDRXB4WjRaRTdweVk0dlljTHJ3UGJabHNsQjRQMlktVFdJRGJFUjcyZzVxMF9pYUE5ZWxfS3NnRHpRS1ZPcVVaRExwUy1TREdOWnhITEM3Y3BvSkF5Q3JBcU82aWhNQjlMbldEU2FsdVZra3B3LUE2c200ZGtHRkQ4UGFKQUt1ZlZLSDZHblJubjE1aERwSDJSMkVVcXhkZ0lTbGVIcFl3TWxmRW5nT1JFNWJfQXhqNS04QV9DbUIxdEl3aTZWTg?oc=5"
+},
+{
+"t": "2026-12-14T17:32:00Z",
+"cat": "Government",
+"head": "Under the leadership of Prime Minister Shri Narendra Modi and guidance of Union Home Minister Shri Amit Shah, Government of India rationalizes Indian visa regime",
+"src": "PIB",
+"url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxQU2ZlMkg5UjVVcW0wVmFoVXNYLWd6eGJoY2Flb0ZkaEFUYzk4Y091ak1qQ24xQlJ2STNFQXFxRmZQbGxpRDFWM2RrZEV6ejdHWjlLTnpROUdtcFlwQ0o0Z0NQc3BVUHhqSFhDU3RhdV80TGFhRi1FTEdJaF93eVV0R3k2eTZJNG83SHd5bkVMVW1VY044d3gzaVJlOW1FVkZ3Q043X2pzQUx0d0lNeU01US1fQlJHNHpERktoZGFtN29EMzZnT0drTUI1NXMxTmUxRzk1OGNfTDZ2cl9OSVY1X091YXBocHY5cXpfYjNEY1JLQlFpR3llTU9GNmRXeXA3T1cySXk0NzU2YmJ3bE1uRHdfUHdVcl9yX05FeXJuNWQ3RFUxRHJreUNZc0hneDY1NGpUUWdKMDRzVW5PTWVhdUZPclhkTmcxZm80M0dWSXF2SHRNSlpfMC1TU2lXSGZkZ2ozeG1hdm03VVNJV3hjMElWTVY0Yy00bmpTUDFB?oc=5"
+},
+{
+"t": "2026-12-14T17:32:00Z",
+"cat": "Government",
+"head": "Videos | PIB",
+"src": "PIB",
+"url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOejBXM0xKS0gyVEFGSDhzZnNOVGtWcVlHLWdGb3lNT2ZoZENtOVFfOUU2RV83czZfYl9JQWZTdXhveGl6eGJqRkNhTjNtUW5GUUY4bGpqT3E3YnZTM1ItemxkVU9lQ1Jibk4wNTF2WTVsMEFITEplVElpd1MxV3NVa3hIdkMwNjB4SXlnT1Mtekc?oc=5"
+},
+{
+"t": "2026-12-14T17:16:44Z",
+"cat": "Polity",
+"head": "Mizoram civil society groups oppose Assembly expansion, seek all-party meet on delimitation",
+"src": "The Hindu",
+"url": "https://www.thehindu.com/news/national/mizoram/mizoram-civil-society-groups-oppose-assembly-expansion-seek-all-party-meet-on-delimitation/article71815392.ece"
+},
+{
+"t": "2026-12-14T17:16:39Z",
+"cat": "World",
+"head": "India-U.S. trade deal will not be signed during Modi-Trump G20 meet: Commerce Secretary",
+"src": "The Hindu",
+"url": "https://www.thehindu.com/news/national/india-us-trade-deal-will-not-be-signed-during-modi-trump-g20-meet-commerce-secretary/article71814048.ece"
+},
+{
+"t": "2026-12-14T17:06:57Z",
+"cat": "Polity",
+"head": "Entire Opposition will be wiped out in 2027 U.P. Assembly election, says Amit Shah",
+"src": "The Hindu",
+"url": "https://www.thehindu.com/elections/uttar-pradesh-assembly/amit-shah-in-agra-for-bjp-event/article71813753.ece"
+},
+{
+"t": "2026-12-14T16:56:49Z",
+"cat": "Polity",
+"head": "Supreme Court asks Centre to block online forums that encourage suicide",
+"src": "The Hindu",
+"url": "https://www.thehindu.com/news/national/supreme-court-asks-centre-to-block-online-forums-that-encourage-suicide/article71815152.ece"
+},
+{
+"t": "2026-12-14T16:55:30Z",
+"cat": "Science",
+"head": "Death toll in China earthquake rises to 62; 124 injured",
+"src": "News On AIR",
+"url": "https://newsonair.gov.in/death-toll-in-china-earthquake-rises-to-62-124-injured/"
+},
+{
+"t": "2026-12-14T16:52:53Z",
+"cat": "Economy",
+"head": "Home loan EMI or longer tenure? How RBI’s rate hike could increase your borrowing cost",
+"src": "Livemint",
+"url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQb25MekE0czdwdkhST2NUN3lzSE9NVVB6UHlyenJZYkVKMVFYR0dzcVV4Y2RSRkRick51bUl5MXRoZjFTRGtqdnFmZ2oxTFdUOTVJdm5iY3ZVTDlYRXp0YjhGWUwtRVBkbWxoUFRiRWo4eF9xd3JNSEpHdkw3U29YYnhlRUJaRkZSWVN0OFVCdUZQSXBWV09WSDVQc3E1aVA5QzZ3NGpGSFNaNkRfajNGTnFoS1VaNjU1ZnNnaVpTNDE2RjdhYmZnUXBwVWQ1eXJvcUNWdktoZ2JKTmV4UjZVYjFMSkJibWRz0gHuAUFVX3lxTE5FeVRBdWx5TWY5UXplSTBiMGNwa013LXgxSlBaWHFjczNlemRLamtOcXlCeGRWR2FLOERlZ0dmcEZNY1FQQ1RsX3N1Z0FPaWtIM1F5NlFLOU0zNlptVGVtLUZoVTMxMFhyNmlvZHVCMDNoMUhDWl96bVBOZHhuZzFkaXh3c1hadEtfNlRlYzA2MWUwQWFqTnZ6aHpQQzN6b3p3Um5MT0JZd2dTMk1GNjZ6aWY2RHo0S2JPWDFvSHVOWGFXZ2ZxM0x0d1pxT2pzTGJHa1g4eExVMk5OZWd5RkFmazlwc0tQZUcyeUZKX2c?oc=5"
+},
+{
+"t": "2026-12-14T16:51:05Z",
+"cat": "Awards",
+"head": "Sergei Yesenin Prize presented to P.J. Mathew for translating Mikhail Bulgakov’s works into Malayalam",
+"src": "The Hindu",
+"url": "https://www.thehindu.com/news/national/kerala/sergei-yesenin-prize-presented-to-pj-mathew-for-translating-mikhail-bulgakovs-works-into-malayalam/article71815037.ece"
+},
+{
+"t": "2026-12-14T16:47:49Z",
+"cat": "World",
+"head": "Indian Ambassador Sudhakar Dalela meets Nepal Chamber of Commerce delegation to discuss bilateral trade",
+"src": "News On AIR",
+"url": "https://newsonair.gov.in/indian-ambassador-sudhakar-dalela-meets-nepal-chamber-of-commerce-delegation-to-discuss-bilateral-trade/"
+},
+{
+"t": "2026-12-14T16:43:57Z",
+"cat": "National",
+"head": "Western Air Command launches Vayu Vidwata 2026",
+"src": "News On AIR",
+"url": "https://newsonair.gov.in/western-air-command-launches-vayu-vidwata-2026/"
+},
+{
+"t": "2026-12-14T16:40:56Z",
+"cat": "Sports",
+"head": "Nearly 68,000 students visit Khelo India venues in four days",
+"src": "The Hindu",
+"url": "https://www.thehindu.com/news/national/telangana/nearly-68000-students-visit-khelo-india-venues-in-four-days/article71814055.ece"
+},
+{
+"t": "2026-12-14T16:37:35Z",
+"cat": "Polity",
+"head": "INDIA bloc leaders criticise DMK for supporting BJP’s Delimitation formula",
+"src": "The Hindu",
+"url": "https://www.thehindu.com/news/national/tamil-nadu/india-bloc-leaders-criticise-dmk-for-supporting-bjps-delimitation-formula/article71814553.ece"
+},
+{
+"t": "2026-12-14T16:36:19Z",
+"cat": "Polity",
+"head": "Ready for either pen-and-paper or computer-based test modes for NEET(UG) 2027, NTA tells Supreme Court",
+"src": "The Hindu",
+"url": "https://www.thehindu.com/news/national/ready-for-either-pen-and-paper-or-computer-based-test-modes-for-neetug-2027-nta-tells-supreme-court/article71814983.ece"
+},
+{
+"t": "2026-12-14T16:22:21Z",
+"cat": "World",
+"head": "Trump hosts G20 amid tensions over Russia",
+"src": "The Hindu",
+"url": "https://www.thehindu.com/news/international/trump-hosts-g20-amid-tensions-over-russia/article71815236.ece"
+},
+{
+"t": "2026-12-14T16:14:00Z",
+"cat": "Government",
+"head": "‘CCRAS Abhyudaya Darshan 2026’ Open House Programme Organised",
+"src": "PIB",
+"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE05ZjNrZ0hYbHJ3SFBkaXJ6N3pYYVZaYXR3SmFIZG9yY2cxcWVxU1M0MHZya3FhT0UwMkN5SGk4QndrYXAxZFNZaHpqb3FlYWY0b1BHYjdsU0N3OGlOQUwxdTFlLW9iY1luWmhB?oc=5"
+},
+{
+"t": "2026-12-14T16:14:00Z",
+"cat": "Polity",
+"head": "Cabinet Approves MoU with Republic of Singapore for Aviation MRO",
+"src": "PIB",
+"url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9SdFZXcXVkTDZ3R0VqRkpqOFN5dzExQXFqek5HclZJWDF5ZGk0Y3o4emY4TnBMVWphcWNYcjZJSWJ0RDRFUE5CTFRjTlh0dEZwTkRWejljNUVIMHJnSXpQREswazliSjhXVC1BT21xTklVSEJmTURZT0VnU21vdw?oc=5"
+},
+{
+"t": "2026-12-14T16:14:00Z",
+"cat": "Government",
+"head": "Gold seizures by Customs on the rise",
+"src": "PIB",
+"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9zRUVUTFBoQ3k3UGYtWjY3R3V1Q09oYzFNLXBUU0dCeFZqZEd1OV9aWFNOLW0tR2pOR3l6eHBOSjRvSHhvNG5YY21HUThnODRkOFVpU0hETzVWUkt3U1huWFYwbUJBSEJKV1E?oc=5"
+},
+{
+"t": "2026-12-14T16:05:25Z",
+"cat": "Government",
+"head": "Backgrounders | PIB",
+"src": "PIB",
+"url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1LU54dElfSlF0bWJEeW94aFFJeFdsMDB2WU9xMGFVSGpocHB5RTZNXzhNXzhySTJqbG80LXVlTndQbUpRYUhVY1ZvREQ4eWFmSzU2TlNiZ2pCQ2VTUThQZzdqQmhzRnZBWGZxUUhxcUFaTUxxRVE?oc=5"
+},
+{
+"t": "2026-12-14T16:03:36Z",
+"cat": "Government",
+"head": "Related Links",
+"src": "PIB",
+"url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBmeDdLcjU2NUNXU0NTdXlvbEx0RUszWHFERTJKQ1NFYTBHNFZsd1ljYklMTG1mUzlqRGJwbXZGazMyZ29HTzVueWNzVExKbnR1VHJfVms3SG56T2poRXZadVNhNThVNlB1eDN2N1JxMHZqdGxwR3dZ?oc=5"
+},
+{
+"t": "2026-12-14T16:01:16Z",
+"cat": "Government",
+"head": "Organisational Setup of PIB",
+"src": "PIB",
+"url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE80TV9taE1lMFlONzl0a2J4NGFtZVlmUV9JY21tWVR1Q1FjSlJjNnNHSktSLW9wbU44Y2NUQlhDSl9pbXV6TTZHQTk2LUsxQkhHWXhhWWYxWVBVOE5WOHhfbF9fNGFwbWNub1I1Yw?oc=5"
+},
+{
+"t": "2026-12-14T15:44:53Z",
+"cat": "Economy",
+"head": "OPEC revises down oil demand growth forecast for 2026",
+"src": "News On AIR",
+"url": "https://newsonair.gov.in/opec-revises-down-oil-demand-growth-forecast-for-2026/"
+},
+{
+"t": "2026-12-14T15:43:00Z",
+"cat": "Science",
+"head": "TDB-DST signs agreement with QNu Labs for ₹150 crore RDI support to strengthen India’s indigenous quantum-secure technology ecosystem",
+"src": "PIB",
+"url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxOeGlUaXpkWTlTY0EzUVhoQklKOXVkZHZmRUtTWnpvSkJNdnlfX21EYmotWlR6ZzBiRHVLd2cyN0VObU01RUhCNlViYm4wNUdTd1NvS3NWdkxKbkJPZ1ZGdkN2V2N0WTZEVU5YeTZiQllDbm1mcWd5OVFPU1BmWTZhWjhndmNTRnAtX00yNWdOdDVWSF9reTM3dGM5ZXlhSWg1Y0JfUDZzQVcweTc3OTNfd2ZkbHZHNTJIWXlUQWRlMzEzajlCWHR1bHprSHJQazl4RThlQUQtYnR0dnZza3c5M2pidXlKVnd4TktObGtyeE4tRTUzNFBTMGFxeFBoZm4wS2kxa3c5VVU5SklLc2ZoM1IxR2RYS0NJVnIyUzl2VHpkMDNRWUlnbVo0Vlo1VWYwcTQ1QUIzU3ZtWUI3d0xvT01ld1Fia1VCaXkyLUUteEVyVDA5Q0ktNVRuOE9rQlJBaTFyblFuM3JvMWJoWkpCLXgyTlBoVmx6VFBFeFNn?oc=5"
+},
+{
+"t": "2026-12-14T15:40:10Z",
+"cat": "Economy",
+"head": "States ask Centre for GST revenue loss compensation, continuation of capex scheme",
+"src": "The Hindu",
+"url": "https://www.thehindu.com/business/Economy/states-ask-centre-for-gst-revenue-loss-compensation-continuation-of-capex-scheme/article71814945.ece"
+},
+{
+"t": "2026-12-14T15:24:00Z",
+"cat": "Government",
+"head": "CAQM's 145th Enforcement Task Force Meeting Reviews Compliance Status and Enforcement Actions Across NCR",
+"src": "PIB",
+"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5XdTVSSXl0VVNWMkRhcmRmTEc2LVdBTGU0LUNjSUxrQVRJeUZsTGpqaEFoUVJGYndQb2RjenY3QlhQTUpfbDBqTk5vU0E2dXhVZndnUExSY0FLbzNJTXl3ajNOU2kxcUNYZ3c4?oc=5"
+},
+{
+"t": "2026-12-14T15:09:40Z",
+"cat": "Government",
+"head": "Sub-Total 35906.72 275360.14 40000.57 332675.95 11.40 20.81 GRAND TOTAL 37845.09 291246.96 42084.34 350853.15 11.20 20.47",
+"src": "PIB",
+"url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSDFhaThydHUwcFExaE81eWxwdkV5Mkx3OTM4cVRBbHhONEZhNFVmRmI2a216MjkzU0prUlNwSlpycjNYRkl4S0FrdmZSQlZGS3pob2pneVFyWmNQcXJjd3B1aUl0T2FQSlg5QW5CTFFsTXZlcnp2dUdPM0hNeGUyQzRoclpvVVhzanpwbnJmaUNPdDV3bGgzM0piWGJfcVlRaVlNYUp3?oc=5"
+},
+{
+"t": "2026-12-14T14:52:47Z",
+"cat": "World",
+"head": "Two Indian crew members missing, three injured after vessel attack near Oman",
+"src": "News On AIR",
+"url": "https://newsonair.gov.in/two-indian-crew-members-missing-three-injured-after-vessel-attack-near-oman/"
+},
+{
+"t": "2026-12-14T14:42:00Z",
+"cat": "Government",
+"head": "NITTTR Chennai marks 63rdInstitution Day",
+"src": "PIB",
+"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5JNEt6ZVR3MmRSSW5Ua2dCTmpFd0l3WEpqd1hSVUprREJ3YnVadGhTbDFBRlg2Y3c0dkI1M0I5SHhQb0lwZEYtNVV2cDJlX0xOWGNtYU5tZ0dCb2JxUll0ajRfd0FGUWMzVHdR?oc=5"
+},
+{
+"t": "2026-12-14T14:19:17Z",
+"cat": "National",
+"head": "PM Modi to arrive in Brussels on final leg of four-nation tour",
+"src": "News On AIR",
+"url": "https://newsonair.gov.in/pm-modi-to-arrive-in-brussels-on-final-leg-of-four-nation-tour/"
+},
+{
+"t": "2026-12-14T14:00:17Z",
+"cat": "Economy",
+"head": "India’s trade deficit jumps 335% to $33.5 billion in November 2026 on higher oil, gold and metal imports",
+"src": "The Hindu",
+"url": "https://www.thehindu.com/business/Economy/india-trade-deficit-jumps-in-november-2026-on-higher-oil-gold-and-metal-imports/article71813757.ece"
+},
+{
+"t": "2026-12-14T13:59:00Z",
+"cat": "Government",
+"head": "SPANDAN 2026-27: Celebrating the Cultural Spirit of the Revenue Fraternity",
+"src": "PIB",
+"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9Rd2RGQmdoaGphMmM3VmdJTFlZdWRBS2xfcmNscER6R1QwQS1UWE8zZk1PZ3BHYzQ1MWN2NHFyTUtDZUtSd0lVdndzMEJRTkljb3dQU1o4M2VuQ005TFpKU2V6Y0Y5TWVFWEVv?oc=5"
+},
+{
+"t": "2026-12-14T13:45:40Z",
+"cat": "National",
+"head": "India’s energy efficiency improvement rate exceeds 4% in 2025: VP Radhakrishnan",
+"src": "News On AIR",
+"url": "https://newsonair.gov.in/indias-energy-efficiency-improvement-rate-exceeds-4-in-2025-vp-radhakrishnan/"
+},
+{
+"t": "2026-12-14T13:43:16Z",
+"cat": "Awards",
+"head": "President Murmu to confer 7th National Water Awards 2025 on 28 December",
+"src": "News On AIR",
+"url": "https://newsonair.gov.in/president-murmu-to-confer-7th-national-water-awards-2025-on-28-december/"
+},
+{
+"t": "2026-12-14T13:39:00Z",
+"cat": "Awards",
+"head": "Vice President of India Felicitates Winners of the National Energy Conservation Awards 2026",
+"src": "PIB",
+"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB4QklWd2dlcWEzQU85RkhwaWE2QXJ4aUVkZnF1eW16dHkzSWFzV3B4bmgtc3l1VDVuYnVUc1ppTHQwRk5paEZxOG9yamRxZm5wWjBGU3dWLWNMVGRGVWNCSzlSU3ZVN2FiaFdz?oc=5"
+},
+{
+"t": "2026-12-14T13:37:09Z",
+"cat": "World",
+"head": "EU imposes fresh sanctions on Iranian military cyber unit over alleged cyberattacks",
+"src": "News On AIR",
+"url": "https://newsonair.gov.in/eu-imposes-fresh-sanctions-on-iranian-military-cyber-unit-over-alleged-cyberattacks/"
+},
+{
+"t": "2026-12-14T13:33:01Z",
+"cat": "Government",
+"head": "India’s Mission for Aatmanirbharta in Pulses",
+"src": "PIB",
+"url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE83dE1UeWxRTU1DS1RWcGp3VElka1VDRGY2T2RxbDRScUZlRkw3Q2NUWV92STFGUlAzcnVRTThTSG5IcFZmb1FfYWxFT2pCaGlraGZRQTh1U0dxX3g5WlhOLVBOVG1iNG5xMngtcDdmOUkyLXRacC1z?oc=5"
+},
+{
+"t": "2026-12-14T13:33:00Z",
+"cat": "Government",
+"head": "DFS Launches e-DRT 2.0 to Make Debt Recovery Tribunals More Efficient and Transparent",
+"src": "PIB",
+"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1qR2IyS1NYenFoU1FRNEJCckpWNnNHeXB2VHlwRXlkd1JMc25WTHlEbk92SnZKNlFaT2tOd1hqX1JNV1RyT1gtcFhYaG9hN1NDNXNWRXZnV2I0Vk5GVWxnOFk2NUhqLUg0Um9n?oc=5"
+},
+{
+"t": "2026-12-14T13:31:00Z",
+"cat": "Government",
+"head": "400 Girls from 40 Gujarat KGBVs Showcase Year-Long Science Projects at IIT Gandhinagar",
+"src": "PIB",
+"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0tejhFVHN0ZS0wMjV5dDdndEY5cXV0c0kwRHQ5TTR6VmoyVDZpUzdabVZ1YW5aMGtNMGd5RGh0b0VGRVJyM0dPSVpsTzVJRmdhTUZoVktJVXZMRVg0clBFYU1fa3p5cGRFb2Jz?oc=5"
+},
+{
+"t": "2026-12-14T13:25:25Z",
+"cat": "Defence",
+"head": "Navy chief, Japan's Admiral Saito explore avenues to bolster maritime cooperation",
+"src": "The Hindu",
+"url": "https://www.thehindu.com/news/national/navy-chief-japans-admiral-saito-explore-avenues-to-bolster-maritime-cooperation/article71814032.ece"
+},
+{
+"t": "2026-12-14T13:00:40Z",
+"cat": "Defence",
+"head": "Andhra man Brahmaji Rao dies serving in Russian Army after being sent on patrol with fever",
+"src": "The Hindu",
+"url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-man-brahmaji-rao-dies-in-russian-army-after-being-sent-on-patrol-with-fever/article71813638.ece"
+},
+{
+"t": "2026-12-14T12:56:57Z",
+"cat": "National",
+"head": "India supports establishment of independent and viable state of Palestine",
+"src": "News On AIR",
+"url": "https://newsonair.gov.in/india-supports-establishment-of-independent-and-viable-state-of-palestine/"
+},
+{
+"t": "2026-12-14T12:39:23Z",
+"cat": "Economy",
+"head": "India’s total exports rise over 10% to $79.44 billion in November",
+"src": "News On AIR",
+"url": "https://newsonair.gov.in/indias-total-exports-rise-over-10-to-79-44-billion-in-november/"
+},
 {
 "t": "2026-12-14T11:46:32Z",
 "cat": "Economy",
@@ -2254,552 +2800,6 @@
 "head": "BWF World Tour Finals: Lakshya Sen to face Denmark’s Anders Antonsen in semifinals",
 "src": "News On AIR",
 "url": "https://newsonair.gov.in/bwf-world-tour-finals-lakshya-sen-to-face-denmarks-anders-antonsen-in-semifinals/"
-},
-{
-"t": "2026-12-12T07:36:34Z",
-"cat": "Economy",
-"head": "Knowledge Nugget | What RBI’s ‘Q-SAFE’ Report reveals and how SETU can help",
-"src": "The Indian Express",
-"url": "https://indianexpress.com/article/upsc-current-affairs/upsc-essentials/financial-prepared-quantum-rbi-survey-reveal-upsc-11001714/"
-},
-{
-"t": "2026-12-12T06:58:00Z",
-"cat": "Government",
-"head": "Prime Minister expresses happiness on Dholavira’s recognition as Best Tourism Village 2026 by UNWTO",
-"src": "PIB",
-"url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE00bkxEYW5yTk1qN3RJb3JGSjZnLUE0b2ctbW1ya2p3bDBWLUludGJwTXVBblRsaUpvUElUMTBLb3hiVE10NTRlV0FfM2xGcHpQc2ZnUVh2bGlCVE0xV2JEbVZnUjFuNmRJRU9jTVNrZFFTcWx5M3dzaDVLb210dw?oc=5"
-},
-{
-"t": "2026-12-12T06:49:25Z",
-"cat": "Defence",
-"head": "IAF cadets of 218th course earn wings at Dundigal’s Air Force Academy",
-"src": "The Hindu",
-"url": "https://www.thehindu.com/news/national/telangana/iaf-cadets-of-218th-course-earn-wings-at-dundigals-air-force-academy/article71806997.ece"
-},
-{
-"t": "2026-12-12T06:27:00Z",
-"cat": "Economy",
-"head": "NABARD and AIIB Inks USD 200 Million Loan Agreement to Power India's Green Transition",
-"src": "PIB",
-"url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5oaVZEbDJJTWQ5aDRNSHYyMmdPUC1pR2hRazRfS1lwbWk3R3hCWkFNX0l6SmFnb1FXVGhla2xsdmFSejNUUHpvQ1BQeVk5VzlobllPU3lXZXd5M216UllXX2hLWmVhLTB2SGlfc1N4LVFYMDdrSFh1STQ4NVptZw?oc=5"
-},
-{
-"t": "2026-12-12T06:17:00Z",
-"cat": "Government",
-"head": "13th Meeting of the National Committee on Dam Safety (NCDS) held in New Delhi",
-"src": "PIB",
-"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAxalUzV1JyWHZEUlZjejd4R2JnR1gzMVM5Y3R4bjdxZEZWR05yWGVHbXhpRHExUDlxOW5pc1RUY09fTmxyblZUZ1hKWXN1S2FUejFkdE1DdDFDa0pZUGgwdUVodzY1Z2FsQjl3?oc=5"
-},
-{
-"t": "2026-12-12T06:15:22Z",
-"cat": "World",
-"head": "What is the 30-year-old Ganga Water Treaty about?",
-"src": "The Hindu",
-"url": "https://www.thehindu.com/news/national/what-is-the-ganga-water-treaty-and-where-do-india-and-bangladesh-stand/article71794735.ece"
-},
-{
-"t": "2026-12-12T06:06:12Z",
-"cat": "Economy",
-"head": "Tata Trusts, Tata Sons assess impact of RBI's proposed NBFC rules: Report",
-"src": "Business Standard",
-"url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNRU9nWHNGZ2hiZzBYNVp6QllYQVpDSEROMi11eDE5WVdmWFVfVThQSU9MaGFIRTd6bFluQ21RZXR4LXJBcXRHU2ZvSmVPTWF4X2l1QUh1ZWNNZkRNdXlNaUlSNVkyWGtZMm1jbXFfRWNkSTRNZFhOZjRhTDFmZDcwSV9GblkyaTNkbVUyN2FFaWFoMzNkWC1rMTlkZm16aGRBNUcya3RvMGNobzI0NGd1dUNWTTVSQ3FSMHNrWDV6LTM4ak54WEhLZnhzb2FHNTdPQ0dwQkVtUdIB3AFBVV95cUxPaDR1QUVZel9GTTlaeDA4SGVDSUZoWWY5WE9rOXdlaVI0Zkh1aTVBYzYxOF9JUGlBdkpTQTdOUUZ2NkVBbmMxQ1pITGpaSHhBbzBsVzZpNXF3SGNSR3NRYTJYNmt6WXUybWFqTFZrcGdwOGRQQVljM3psQkJ6dno1VnZINGE2SUpHMkRQdFVzMXZwX2tVN0szbjBWdjFnVlpEd0lVU215YW51WTdLaGxmWFRFUkJwYU14dmlqNkNud2FyU0l6Rm1iek1yRHdRckJlV0VtRTFwdWxDYWdY?oc=5"
-},
-{
-"t": "2026-12-12T06:02:53Z",
-"cat": "Economy",
-"head": "You may soon find it easier to raise, track and escalate complaints with banks as RBI proposes five key changes",
-"src": "Livemint",
-"url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNRHljRm9hYURfWFJvV1ctNzd2ejRtTFBSX3lpQ0tIbHVkYmxSMnFEUjV6ZHI3alYzZ19WWXlQbm5IcGhHOUdCX2ZJbnBEcHZBUFFHeUJYZ1BqemF4X2psMXpkVHFzc0dZT2U4NV9LMWFKUzZlcWlCajd4R2dPeTZPNmF2WXE5SzRCUWZZV1h2aWdrcUNLVHl6WHhqcW5VXzhMZWk2Wmcxd3JsVk55ZDNXZWFvb2VRZEpTRmJUTXZseGVvZmdOTHBwcERfTG9uLVpwWDNqcHJNeUxzV01uR25zYTRTeFFLUWlPLXh5WUhGbTM3ODRFQmJJRVZFYkZ0c0pad25SYmRWcEJWd9IBjwJBVV95cUxNLVVaMDdyYnhmb1VaTEdnYjNLeEV3OEdIYk44QUpFLTF4VnVXeFVJSGs5bEFXSFI0RFlreWJjbG8ycDRzY2xabXNhS04zeC10anZLRmZDN3pVaG5fT1FBSHZGRHo2NnhjUENiVDBySTR1OC0xZWcwZHY4OFBtX3E1Q3FJZ1JaWDVGc1dUYmJ2MXktRVNqcDJHZkxGRUt4VkFmRUVtQ040RHo1ejdlMGR4cXNRYTFtN2dvcGNYM3dicU9QbVBwdW40MUR5OWRidWdFdGJEZVBfa2xFS3pETVA1SVpvYXExWERlSW41VEw2YV9mOGpzN1p5NEdmdC1NZlcwYWl0cjM3YUd6VDd6OE9V?oc=5"
-},
-{
-"t": "2026-12-12T06:00:28Z",
-"cat": "National",
-"head": "DoSELDoSEL celebrates Bharatiya Bhasha Utsav to mark birth anniversary of Mahakavi Subramania Bharati",
-"src": "News On AIR",
-"url": "https://newsonair.gov.in/doseldosel-celebrates-bharatiya-bhasha-utsav-to-mark-birth-anniversary-of-mahakavi-subramania-bharati/"
-},
-{
-"t": "2026-12-12T05:55:46Z",
-"cat": "National",
-"head": "DRI seizes 48 foreign-origin gold bars weighing over 5 kgs at IGI Airport, Delhi",
-"src": "News On AIR",
-"url": "https://newsonair.gov.in/dri-seizes-48-foreign-origin-gold-bars-weighing-over-5-kgs-at-igi-airport-delhi/"
-},
-{
-"t": "2026-12-12T05:53:45Z",
-"cat": "National",
-"head": "Delhi Traffic Police announces special traffic arrangements for concert at JLN Stadium",
-"src": "News On AIR",
-"url": "https://newsonair.gov.in/delhi-traffic-police-announces-special-traffic-arrangements-for-concert-at-jln-stadium/"
-},
-{
-"t": "2026-12-12T05:49:52Z",
-"cat": "Sports",
-"head": "Why is former Philippines President Rodrigo Duterte facing trial at the ICC? | Explained",
-"src": "The Hindu",
-"url": "https://www.thehindu.com/news/international/why-is-former-philippines-president-rodrigo-duterte-facing-trial-at-the-icc-explained/article71806920.ece"
-},
-{
-"t": "2026-12-12T05:42:42Z",
-"cat": "Sports",
-"head": "8th Khelo India Youth Games begin in Hyderabad",
-"src": "News On AIR",
-"url": "https://newsonair.gov.in/8th-khelo-india-youth-games-begin-in-hyderabad/"
-},
-{
-"t": "2026-12-12T05:40:00Z",
-"cat": "World",
-"head": "Iran rejects US offer to help ease worsening medicine shortage",
-"src": "News On AIR",
-"url": "https://newsonair.gov.in/iran-rejects-us-offer-to-help-ease-worsening-medicine-shortage/"
-},
-{
-"t": "2026-12-12T05:38:48Z",
-"cat": "National",
-"head": "Israel’s Foreign Minister thanks EAM Jaishankar for congratulatory message; describes India as close friend & partner of Israel",
-"src": "News On AIR",
-"url": "https://newsonair.gov.in/israels-foreign-minister-thanks-eam-jaishankar-for-congratulatory-message-describes-india-as-close-friend-partner-of-israel/"
-},
-{
-"t": "2026-12-12T05:35:48Z",
-"cat": "Polity",
-"head": "Supreme Court to examine whether priest can be punished for saying 'Christianity is best religion' in church",
-"src": "The Hindu",
-"url": "https://www.thehindu.com/news/national/uttar-pradesh/supreme-court-to-examine-whether-priest-can-be-punished-for-saying-christianity-is-best-religion-in-church/article71806939.ece"
-},
-{
-"t": "2026-12-12T05:34:00Z",
-"cat": "Government",
-"head": "India hands over Five Elite Mithun Bulls to Bhutan to strengthen scientific breeding and livestock development",
-"src": "PIB",
-"url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBCVkdpLXNKdFhJRk50RmN3b1hMRG5xMTA1SnFjSTJrdy00Wm1ZS1U5cjlZMzBNN3hkaTlFTTJGTFBiemRXYkVZeGVIRjRmbndlOGtxNC1UMDFFMHV5UVFYUGJZbG5iTGRQc25KaHdIYy1mMTVpZm90OE9xYWE?oc=5"
-},
-{
-"t": "2026-12-12T05:22:46Z",
-"cat": "World",
-"head": "Russian President agrees to ceasefire in Ukraine during New Year & Orthodox Christmas holidays",
-"src": "News On AIR",
-"url": "https://newsonair.gov.in/russian-president-agrees-to-ceasefire-in-ukraine-during-new-year-orthodox-christmas-holidays/"
-},
-{
-"t": "2026-12-12T05:20:59Z",
-"cat": "Awards",
-"head": "Union Minister Ashwini Vaishnaw to present National Rail Service Awards in Jaipur",
-"src": "News On AIR",
-"url": "https://newsonair.gov.in/union-minister-ashwini-vaishnaw-to-present-national-rail-service-awards-in-jaipur/"
-},
-{
-"t": "2026-12-12T05:16:51Z",
-"cat": "National",
-"head": "PM Modi hails Dholavira’s recognition as Best Tourism Village 2026 by UN World Tourism Organisation",
-"src": "News On AIR",
-"url": "https://newsonair.gov.in/pm-modi-hails-dholaviras-recognition-as-best-tourism-village-2026-by-un-world-tourism-organisation/"
-},
-{
-"t": "2026-12-12T05:11:05Z",
-"cat": "Polity",
-"head": "What is Uttar Pradesh’s new CM-Kamal Yojana? Eligibility, benefits and all you need to know",
-"src": "The Hindu",
-"url": "https://www.thehindu.com/news/national/uttar-pradesh/what-is-cm-kamal-yojana-eligibility-benefits-and-all-you-need-to-know/article71806841.ece"
-},
-{
-"t": "2026-12-12T05:09:32Z",
-"cat": "World",
-"head": "Somali military helicopter crash kills 13 people in Baidoa",
-"src": "News On AIR",
-"url": "https://newsonair.gov.in/somali-military-helicopter-crash-kills-13-people-in-baidoa/"
-},
-{
-"t": "2026-12-12T04:12:00Z",
-"cat": "Government",
-"head": "Prime Minister addresses the Indian community in Toronto",
-"src": "PIB",
-"url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBxM1dXNGpDc0ZnSlJneWE5dmdlb19VZUROUU80M0pndU1hUWg0WjVwMEY1bENtcXhSRllaWWpManoxQ3hsYXp5UzZMbmxtYjdQZUU2UFp2VnFCblVBeUdLcS10bzgxdEctcktwVlA1blNiR2lqNGdYOHpBZlE?oc=5"
-},
-{
-"t": "2026-12-12T03:53:00Z",
-"cat": "Government",
-"head": "Towards Affordable Health Care for Families",
-"src": "PIB",
-"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE95TlNXWmJ3VHVKMk9aak9RaHhoQ0t0YmRVYk9xQzZTN3pyVDRsYVpJWjJ0VHJjSmVRYWV2TnFydDdFWlBFYTN0S0pqR1BnV0dOQUVRUDJ5ZEJ5ZDlMNWszV0daTXZ5SGJWUHE4?oc=5"
-},
-{
-"t": "2026-12-12T03:44:17Z",
-"cat": "Polity",
-"head": "U.S. Senate passes stopgap Bill to avert govt. shutdown, sends to Trump's desk for signature",
-"src": "The Hindu",
-"url": "https://www.thehindu.com/news/international/us-senate-passes-stopgap-bill-to-avert-govt-shutdown-sends-to-trumps-desk-for-signature/article71806826.ece"
-},
-{
-"t": "2026-12-12T03:38:05Z",
-"cat": "National",
-"head": "Bihar: HM Amit Shah to participate in series of programmes in Patna & Darbhanga",
-"src": "News On AIR",
-"url": "https://newsonair.gov.in/bihar-hm-amit-shah-to-participate-in-series-of-programmes-in-patna-darbhanga/"
-},
-{
-"t": "2026-12-12T03:29:55Z",
-"cat": "National",
-"head": "CAQM holds meeting to assess implementation of pollution control measures & Winter Action Plan",
-"src": "News On AIR",
-"url": "https://newsonair.gov.in/caqm-holds-meeting-to-assess-implementation-of-pollution-control-measures-winter-action-plan/"
-},
-{
-"t": "2026-12-12T03:11:12Z",
-"cat": "National",
-"head": "India & Czech Republic unequivocally condemn terrorism in all its forms",
-"src": "News On AIR",
-"url": "https://newsonair.gov.in/india-czech-republic-unequivocally-condemn-terrorism-in-all-its-forms/"
-},
-{
-"t": "2026-12-12T02:54:37Z",
-"cat": "Polity",
-"head": "President gives assent to Madhya Pradesh Uniform Civil Code Bill, 2026",
-"src": "News On AIR",
-"url": "https://newsonair.gov.in/president-gives-assent-to-madhya-pradesh-uniform-civil-code-bill-2026/"
-},
-{
-"t": "2026-12-12T02:49:56Z",
-"cat": "National",
-"head": "European Commission approves inclusion of 2 Indian ship recycling facilities at Alang-Sosiya, Gujarat into European List of Ship Recycling Facilities",
-"src": "News On AIR",
-"url": "https://newsonair.gov.in/european-commission-approves-inclusion-of-2-indian-ship-recycling-facilities-at-alang-sosiya-gujarat-into-european-list-of-ship-recycling-facilities/"
-},
-{
-"t": "2026-12-12T02:45:52Z",
-"cat": "World",
-"head": "US government raises minimum salary requirements for H1B visa workers",
-"src": "News On AIR",
-"url": "https://newsonair.gov.in/us-government-raises-minimum-salary-requirements-for-h1b-visa-workers/"
-},
-{
-"t": "2026-12-12T02:33:06Z",
-"cat": "National",
-"head": "India’s indigenous human scientific submersible Matsya-6000 successfully completes uncrewed open-ocean trials in Bay of Bengal",
-"src": "News On AIR",
-"url": "https://newsonair.gov.in/indias-indigenous-human-scientific-submersible-matsya-6000-successfully-completes-uncrewed-open-ocean-trials-in-bay-of-bengal/"
-},
-{
-"t": "2026-12-12T02:24:20Z",
-"cat": "National",
-"head": "IMD forecasts dense to very dense fog over Haryana, Chandigarh, Delhi & Punjab",
-"src": "News On AIR",
-"url": "https://newsonair.gov.in/imd-forecasts-dense-to-very-dense-fog-over-haryana-chandigarh-delhi-punjab/"
-},
-{
-"t": "2026-12-12T02:23:45Z",
-"cat": "National",
-"head": "AI can democratise healthcare by extending specialist medical expertise to remote & underserved communities: EAM Jaishankar",
-"src": "News On AIR",
-"url": "https://newsonair.gov.in/ai-can-democratise-healthcare-by-extending-specialist-medical-expertise-to-remote-underserved-communities-eam-jaishankar/"
-},
-{
-"t": "2026-12-12T02:10:51Z",
-"cat": "Science",
-"head": "Beyond quantum computing: Why cryptographers are now thinking about ‘post-AI security’",
-"src": "The Indian Express",
-"url": "https://indianexpress.com/article/explained/explained-ai/post-ai-security-quantum-cryptography-anthropic-encryption-india-10996753/"
-},
-{
-"t": "2026-12-12T01:06:37Z",
-"cat": "Economy",
-"head": "How RBI moves could scrutinise Tata Trusts’ grip on Tata Sons; trustees may need its nod",
-"src": "The Indian Express",
-"url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcllTczhfcXhKUzlBSEo0UXZxcGhNSWF1S1FWZ0x1bDJmSmFnaG1SUFZyT0p0R21nWEpWLXZnOGFEbldqS3R1WkVJS2lXdWhaTmRVNDJiZWptR2RmUUNzbDFoTVJsZGNFZkh3MnpVOE85UF9JRzItTkpIWk1ZMkFZRjNCZ0dpVFhWTk1kdnFLdGdmM1ZXT2FXRlRtdFhiZTRSc3lwc3hrdG1XZGFLaGF5VtIBtwFBVV95cUxOOGhmRHhPZC1aeXNHTUdzdFBOWWctODJNSUYzMnd5aEV1ZW14LW5ZWnA0d1lHSF9FeWNDQW5rZW9mSkZvRGxVSnRqcjRqN2g0Q3dVdzctWE15XzA5OEdwTnBhR0hMRjExNmNad1dySlpWOWN3YXJ2UmZLdGpxbXk3a3dhcXJXNllqbENsTG81NDBDVmxJekoxZFVldUJZWFVvTm55T0x1bjJYRlBFWGdRbENKczVLTXc?oc=5"
-},
-{
-"t": "2026-12-12T01:00:04Z",
-"cat": "World",
-"head": "What next after lapse of Ganga Water Treaty? | Explained",
-"src": "The Hindu",
-"url": "https://www.thehindu.com/news/national/what-next-after-lapse-of-ganga-water-treaty-explained/article71805238.ece"
-},
-{
-"t": "2026-12-12T00:50:51Z",
-"cat": "Polity",
-"head": "A disturbingly weak Delimitation Commission",
-"src": "The Indian Express",
-"url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRmFEckFTWDM0US1wT1VqZ1BGZkxqQU1MYUVBSWZJOU1FZ2dwcjhhTWFaQUVLemJralpJb2pib2hFN1dmV1hfbFVpc2lvRmdFSkNGUGZHLTRnNVJxSXJBR0JaX19yUDJMTGZhUWRHQ2JnQkhMdDhqX0VBNE9FcWpHMXZiOTg2eUkwOHNmekRGUFpVOGY4V19Nd1JCTFpvYkZRUURQeHp2REFjMHdkbUxFM25xTS0yVnVnTnhRc1NCVVbSAccBQVVfeXFMUFRnclFwVzR5dzhvalN2bExFQ09oeEMxMFc4dW11ZWplbUJMenZKZ0U1S2FQendVQ0pGajkzSGJBNXNZMVo4UGtKQ3hLeHAzTWFzbkc3NEhORlpGaDUtQUFBWUc3cmZaQ09vVHJ1MGliUWM1Y2RDZHhtTHM3TEdmVFZDUlc2NVpLZjVFNndFbEFVaWtfNEdXMUdfcTdvMW5TWTFmZDMyMjR3ZVZ6U043NGEtVVJTOWw4Wl93c2FRUUFadnpZdTZtSQ?oc=5"
-},
-{
-"t": "2026-12-12T00:32:31Z",
-"cat": "World",
-"head": "Ganga Water Treaty: What is at stake for India and Bangladesh?",
-"src": "The Indian Express",
-"url": "https://indianexpress.com/article/explained/explained-global/india-bangladesh-ganga-water-treaty-expiry-renewal-explained-11001296/"
-},
-{
-"t": "2026-12-11T23:41:18Z",
-"cat": "World",
-"head": "PM Modi arrives in Canada to further strengthen bilateral partnership across multiple areas",
-"src": "The Hindu",
-"url": "https://www.thehindu.com/news/national/pm-mod-in-canada-bilateral-partnership-across-multiple-areas/article71805930.ece"
-},
-{
-"t": "2026-12-11T21:52:27Z",
-"cat": "Sports",
-"head": "Shooting at U.S. Islamic centre: Two dead, including suspected shooter, at Milwaukee mosque",
-"src": "The Hindu",
-"url": "https://www.thehindu.com/news/international/shooting-at-us-islamic-centre-in-milwaukee-victims/article71805771.ece"
-},
-{
-"t": "2026-12-11T21:49:45Z",
-"cat": "Economy",
-"head": "US Fed’s Lisa Cook says two or three more interest rate hikes needed to bring inflation down | Hindustan Times",
-"src": "Hindustan Times",
-"url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPV0hjRmtlRU9OUTlVZXlBeDB1ZTM5b2hlQmExYWRub1ZBbktCc1NUUGJUNmFBNjZWalVvc0lqN3ZlRG9KXy1yQnQyTm5DM2JvN3RGVVUtVnhkcXdHQzVtT19YTy1SOVdGempuRzJCWGwxaWRoYi10bFBMenJJeVZwM0JuTVN6R2FZZnBPUURfLWVaYTVjQ2tLZGxGeTJfUmUzNmJjRUdEdF9FZUxPQngzVWpHYkV6RU1FcmRWa25PRi1qTlVOMHZrMWVpV2x2Z3duRlJlRjZTbjRFRFRIdGlzNXlMN2VYenRyV3dqdXl4b1NRTmFfQ1HSAfsBQVVfeXFMT2pLT3l2YmprNjlFaldKRG9LX0lNNlFSeXhEcTlRRGJDUktKZHBsZWVGbVByS3pQS2VZdm5HWENzQjU4cGpiT1IxbVhmMTFhQlJ6N1hCZE9SU0tvNDBXbXNyZXo2aTdHeDBvbE1PZmM2aW5iNGpDU1l2RkJSMnZKVmdJbWhFS0JvbWcwWW1qTHpITUFRX3JEcGJleTZNUGswa3pQaHZldWMxNmNTSnJaS3Q3UkVxaDZ5eXNBV0U4MjBPRnp2U3dZbkNoZlNxc0s3SFZOVjd6aWZaMFZIWGNjTW5rM3dQc1J5WlNDUXVUNjE2dVdBWlJnanJLVms?oc=5"
-},
-{
-"t": "2026-12-11T21:27:55Z",
-"cat": "Defence",
-"head": "Assam BJP chief blames Tablighi Jamaat for proposed Defence Park violence",
-"src": "The Hindu",
-"url": "https://www.thehindu.com/news/national/assam/assam-bjp-chief-blames-tablighi-jamaat-for-proposed-defence-park-violence/article71804177.ece"
-},
-{
-"t": "2026-12-11T20:25:21Z",
-"cat": "National",
-"head": "PM Modi reaches Toronto on second leg of four-nation visit",
-"src": "News On AIR",
-"url": "https://newsonair.gov.in/pm-modi-reaches-toronto-on-second-leg-of-four-nation-visit/"
-},
-{
-"t": "2026-12-11T19:12:08Z",
-"cat": "Polity",
-"head": "Congress committed to Ladakh’s special status, safeguards, says Rajya Sabha MP Hussain",
-"src": "The Hindu",
-"url": "https://www.thehindu.com/news/national/ladakh/congress-committed-to-ladakhs-special-status-safeguards-says-rajya-sabha-mp-hussain/article71805520.ece"
-},
-{
-"t": "2026-12-11T17:55:00Z",
-"cat": "Economy",
-"head": "RBI issues Draft Amendment Directions on ‘Internal Grievance Redress Mechanism’",
-"src": "RBI",
-"url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64187"
-},
-{
-"t": "2026-12-11T17:48:11Z",
-"cat": "Defence",
-"head": "India, Kenya review defence cooperation, explore industrial partnerships",
-"src": "The Hindu",
-"url": "https://www.thehindu.com/news/national/india-kenya-review-defence-cooperation-explore-industrial-partnerships/article71804877.ece"
-},
-{
-"t": "2026-12-11T17:46:19Z",
-"cat": "Polity",
-"head": "Delhi, Sikkim, Tripura, Haryana and Rajasthan Assemblies ratify Constitution Amendment Bill",
-"src": "The Hindu",
-"url": "https://www.thehindu.com/news/national/delhi-sikkim-tripura-haryana-and-rajasthan-assemblies-ratify-constitution-amendment-bill/article71805170.ece"
-},
-{
-"t": "2026-12-11T17:42:30Z",
-"cat": "Economy",
-"head": "In Bihar, everyone feels the pinch of inflation",
-"src": "The Hindu",
-"url": "https://www.thehindu.com/news/national/bihar/in-bihar-everyone-feels-the-pinch-of-inflation/article71804574.ece"
-},
-{
-"t": "2026-12-11T17:40:00Z",
-"cat": "Economy",
-"head": "RBI cancels Certificate of Registration of 36 NBFCs",
-"src": "RBI",
-"url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64186"
-},
-{
-"t": "2026-12-11T17:40:00Z",
-"cat": "Economy",
-"head": "27 NBFCs surrender their Certificate of Registration to the RBI",
-"src": "RBI",
-"url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64185"
-},
-{
-"t": "2026-12-11T17:36:47Z",
-"cat": "World",
-"head": "Afghanistan’s aspirations of self-reliance can’t be achieved without its women: India in UNSC",
-"src": "The Hindu",
-"url": "https://www.thehindu.com/news/national/afghanistans-aspirations-of-self-reliance-cant-be-achieved-without-its-women-india-in-unsc/article71805456.ece"
-},
-{
-"t": "2026-12-11T17:33:00Z",
-"cat": "Government",
-"head": "Major Initiatives, Landmark Events and Institutional Achievements during 2026",
-"src": "PIB",
-"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBiRUJCNElzb3IzbUZDSjJMbTFBbFFFeG16RXFIVzctWkg5cmNCQ1dhLWZxYnFHRmxBQmRrZzRpbDFIcjlDeHpjbnM1RDRoV1gteXNIZnItLXpiTVZ1dGJVenJvZmt3NGRKM1E?oc=5"
-},
-{
-"t": "2026-12-11T17:31:05Z",
-"cat": "Polity",
-"head": "Controversial Nagaland Bill referred to Select Committee",
-"src": "The Hindu",
-"url": "https://www.thehindu.com/news/national/nagaland/controversial-nagaland-bill-referred-to-select-committee/article71805035.ece"
-},
-{
-"t": "2026-12-11T17:27:00Z",
-"cat": "Government",
-"head": "CSIR-NIScPR Hosts IISF-2026 Curtain Raiser and Outreach Event",
-"src": "PIB",
-"url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9vS1BpVVJQTEp0dFo1Nl9vdW96N0M5LVlWNGlHT3psQkp0YjBpcnJMa3VoVC1YdVB4TUNFYm9JTFdxQUs0cTNnY3E5S19ITzE2Ql9DQmc2TEdSMHpiU0FQcVktZm5xQnNoZG42b05TQVBSMVRNdFdubWdfMVM2UQ?oc=5"
-},
-{
-"t": "2026-12-11T17:21:37Z",
-"cat": "World",
-"head": "T.N. government signs MoU for conservation works at Meenakshi Amman Temple",
-"src": "The Hindu",
-"url": "https://www.thehindu.com/news/national/tamil-nadu/tn-government-signs-mou-for-conservation-works-at-meenakshi-amman-temple/article71804929.ece"
-},
-{
-"t": "2026-12-11T16:43:29Z",
-"cat": "Economy",
-"head": "FD auto-renewal: Will your next fixed deposit earn more or remain at the old rate after RBI repo rate hike?",
-"src": "Livemint",
-"url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQTEVXUjF2cnpHb0dKTjFWU1NWVXlfRTFVckF4M3Jrb1BHai1aZUxBbUxtVG5zUUZ5RjdKNzJjWktFMHNnMUltVFZud0VlckFGWWxHeGtXdjRuZV9KeW14REZWNUFka3pmdXlfOHlRYnJsSTlfVFZYZUZMbEJyajFfOGEyNU9Jb05iMTJMRlkwZ09KUk9pM1hSZ0tWMG1VOXRON0o0LTlueHg2WUdqUGR6UTU3WFFXNFBwVzRGaGNIaEh5RXd3QUE1aFBvQzJicUdPVGo2Q0Fzc0txNms2LW1VTEptWE9ueVlGXzg4TjNRNWFlTDlLeFJPM1R4aWtObHRnQmZZ0gGIAkFVX3lxTE94MGhDQS1YempOLXBkdk9vNGM4U1IwdTY1dHNKUlhMa08ydzlsTU9PVDZsdklrQmQ3TGVlTTBua24tVTRyNWhua2FiMjExNlZEbjNlVmtsTkFwWnI4MVJpV3JoemJkQUg5RW0zNEY4aEY3WkU0LWpwakJfZWxiN1RmcDhNbE94LU9JSnpOeHFOM1hvZm8xNGVWNUwyeUxrbzU0OU0xREVLTjNDb2F5cWdoVlpHZjAtTDUxSGNFelFFYVU0OEhIR0FfU1ZoYjdFQmpQeGlEQldkLWtJMnVFekJ1SE14NFBFbkJ1UVVNZms2ZlpGbFlTUUdyMlBYR3FONDQwVFlGY19QTg?oc=5"
-},
-{
-"t": "2026-12-11T16:40:27Z",
-"cat": "Polity",
-"head": "Attempts to divide country through delimitation will be defeated: K.C. Venugopal",
-"src": "The Hindu",
-"url": "https://www.thehindu.com/news/national/kerala/attempts-to-divide-country-through-delimitation-will-be-defeated-kc-venugopal/article71805189.ece"
-},
-{
-"t": "2026-12-11T16:33:00Z",
-"cat": "Government",
-"head": "DRI seizes 4.95 kg 24-carat gold in eight capsules and two additional wax pouches at Mumbai",
-"src": "PIB",
-"url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA5REpMN2hxYng4ejBzeUpVMW1FZUFqblAteVdtWVRwcVZSOTA4cG1CRVBsSzg3dTBRWERsUWJLdmdOellZRHdTZGJONU1XcTBtdU5QRFhsckhhNFllckljaHFLcDE4ZUNzN203RVBjem1fMmRGXzhXR01iNG4?oc=5"
-},
-{
-"t": "2026-12-11T16:31:38Z",
-"cat": "Polity",
-"head": "Karnataka will not accept delimitation Bill, says Shivakumar; BJP protests",
-"src": "The Hindu",
-"url": "https://www.thehindu.com/news/national/karnataka/karnataka-will-not-accept-delimitation-bill-says-shivakumar-bjp-protests/article71805159.ece"
-},
-{
-"t": "2026-12-11T16:31:00Z",
-"cat": "Government",
-"head": "DRI seizes 3.5 kg gold in wax form at Mumbai; four arrested",
-"src": "PIB",
-"url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE13dWd2NmFvVk5fUDI3NTFDbzJEY3ZmSUJTNE5td19IVnVOOHBQd0N6RFBMdWp6LXhaT3htWm5KSDZvZFgtYUtlYUFnSUFFUUthNGpuZmpFbzNfbk9HcXFYRnE0a3Vsd3ZON1ExZFJGb3FlRnNoQVVmbm9wb09pUQ?oc=5"
-},
-{
-"t": "2026-12-11T16:31:00Z",
-"cat": "Government",
-"head": "DRI seizes 48 foreign-origin gold bars of 5.6 kg at IGI Airport; two arrested",
-"src": "PIB",
-"url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0ybzkwMnE3aWFCMGJuRWRrUHhqSDJmSEVPOExGVnpBTVBxdnprRU5uR3BXS3NmQzdZUUlNdm9qc2FKekFiWXE4MHFVbGZDMUxLUG9fcV9mMHBCVUM3TnJEdmNXSk8wckhKNW9SXzEwdVZtLUNqWGtoc2padzNqZw?oc=5"
-},
-{
-"t": "2026-12-11T16:24:00Z",
-"cat": "Awards",
-"head": "Who or whoever? Anne Carson’s Nobel lecture on the word that decides who lives",
-"src": "The Indian Express",
-"url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQOXpyam43R3RMeWZiOHJHLWhEMEhLV0pqamUyUWFJcy1OTHI1NjFnSGhDVkR2V050ekRxS2h4V1pEcGwtR29YMlpuYno2djdsZ3c5aW53YmRJMXRVMnlWZFI2Nm9GMUJEYXZfQ0JSaGZFZXVIWVQwdmFXQk0xMGZCZ3NIQ3hHQ05fSElmSHNtS3RUNk1XOGFJZHNxa2lXbXVObGxfRE0yQS0yeUFuOEUwaG9heG9OX0pnZW0zVzl4NWNBX1JLRWR5R0s2d3FCOHZpenNZY1VQR2bSAd8BQVVfeXFMT0k3Y3VkWmpyZk55TFllMEJsYlVkQlNtYmdMcEg3NGVWN1FRZWk1Q2hhaFRWRGQtWnhKR3JaNmxaODFDd1pud2JaTHdGUTVwTHI2LXh4NkFkcEh1NmpJNEdjbUZ2VFlZaklrMUdLdjk5amFkejNZci1uc1lGMWZoLUMwUEM1ZTRtT05MVFFiRzRFUVFLODhrZFA3R2FmOUFnTUsyZkRUQjU1WTlnTVkyRS00aFpleFRFdmRsLTBXU3FYLThyaEdxQm1lTzV5ZjlnV2ZaUGZXVjFmTnAya3B1VQ?oc=5"
-},
-{
-"t": "2026-12-11T16:22:21Z",
-"cat": "Defence",
-"head": "Army chief reviews 32 shortlisted innovations at Inno-Yoddha 2026-27",
-"src": "The Hindu",
-"url": "https://www.thehindu.com/news/national/army-chief-reviews-32-shortlisted-innovations-at-inno-yoddha-2026-27/article71804909.ece"
-},
-{
-"t": "2026-12-11T16:15:16Z",
-"cat": "World",
-"head": "India-Bangladesh Ganga treaty expires; deadlock continues",
-"src": "The Hindu",
-"url": "https://www.thehindu.com/news/national/india-bangladesh-ganga-treaty-expires-deadlock-continues/article71804891.ece"
-},
-{
-"t": "2026-12-11T16:10:00Z",
-"cat": "Government",
-"head": "National Action for Mechanised Sanitation Ecosystem (NAMASTE) Scheme",
-"src": "PIB",
-"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9XTjgtZnhaSzhocDFFb2JPWnhvNnA5TGhULXZPNWp6SzE3a0dzZU52YTBTamtmUmRMTWwwT1JRbWVpMkE2S0twM3E5WTY4N2xoU09nQUJsb2U0cHN1cEw5Y2JzQ1N2QVR0Q1Jz?oc=5"
-},
-{
-"t": "2026-12-11T16:08:05Z",
-"cat": "Government",
-"head": "RSS Feed | PIB",
-"src": "PIB",
-"url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5sTGZnUVJOX0I4QVZramtOcnVmSGRSZzJjZzFhZ0hDeDBJbXZPakFuS0xlREVMazYtdkhhZzgzVUVROC14aVcxUy1XWUZUT1VzWUpMOWlBOXpobFQyZkE?oc=5"
-},
-{
-"t": "2026-12-11T16:08:00Z",
-"cat": "Days",
-"head": "Legislative Department Observes ‘Nasha Mukt Sankalp Diwas’",
-"src": "PIB",
-"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ET2ZMbkM5ZHUyUEVad2VESGhPcXhlRW1oQmxSVi1PamtnX0hrWUE5QmxUQ2t5cWszanRkOXl0MFRzSTlhOGsyRlNhN3NqZWxPN3RaQUNsMXZjaDU4UmlfZDE1VjZiVDdER3R3?oc=5"
-},
-{
-"t": "2026-12-11T15:59:29Z",
-"cat": "Sports",
-"head": "Kannur varsity to host three sports championships",
-"src": "The Hindu",
-"url": "https://www.thehindu.com/news/national/kerala/kannur-varsity-to-host-three-sports-championships/article71804906.ece"
-},
-{
-"t": "2026-12-11T15:58:44Z",
-"cat": "National",
-"head": "HM Amit Shah says govt will eradicate drug cartels from India by Dec 2029",
-"src": "News On AIR",
-"url": "https://newsonair.gov.in/hm-amit-shah-says-govt-will-eradicate-drug-cartels-from-india-by-dec-2029/"
-},
-{
-"t": "2026-12-11T15:49:15Z",
-"cat": "Polity",
-"head": "CPI(M) cautions against ‘Modimandering’ through delimitation exercise",
-"src": "The Hindu",
-"url": "https://www.thehindu.com/news/national/telangana/cpim-cautions-against-modimandering-through-delimitation-exercise/article71805176.ece"
-},
-{
-"t": "2026-12-11T15:44:44Z",
-"cat": "Awards",
-"head": "IFFK opens with lifetime achievement award for Mohsen Makhmalbaf",
-"src": "The Hindu",
-"url": "https://www.thehindu.com/news/national/kerala/iffk-opens-with-lifetime-achievement-award-for-mohsen-makhmalbaf/article71805007.ece"
-},
-{
-"t": "2026-12-11T15:40:15Z",
-"cat": "Sports",
-"head": "Khelo India kicks off",
-"src": "The Hindu",
-"url": "https://www.thehindu.com/news/national/telangana/khelo-india-kicks-off/article71805166.ece"
-},
-{
-"t": "2026-12-11T15:28:42Z",
-"cat": "Economy",
-"head": "RBI tightens grip on NBFC ownership, puts Trust structures under scanner",
-"src": "The Hindu",
-"url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNT0Fra3N5VEFMYldrc0E1bERwNTlUVXpjREotWWJtV3FRaGxEb0lHMUowVFo1M2VzUTdaVnkzWGQ3WEptQnFIOFdnaUFkb3gzMXZGM2hySEg4YWRkTlZ4TXZBR25OVHlLRFVEUTZUSGs3MFY3aVhrcUpZYUJhcXdRNENvTThCZ3dOQlNxTnptcVl1NXBaOVNsbzlHR1pGSy11ZWpXRXJmTEgtRW1WNkVRUU83ckNndEViVGc5WVJOSnJ0RFU?oc=5"
-},
-{
-"t": "2026-12-11T15:26:01Z",
-"cat": "Awards",
-"head": "FIFA postpones revamped annual football awards in Dubai until 2027",
-"src": "Sportstar",
-"url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNRUptbEpSaWw5a0xJM1lHN2FQcHJsM2llNmR2c1dsNlN3Y0tBZTNRY1JyaFQ2Tll6bW9JTEFIbjVjcUdac1BHVHJtOFNHVlFLREx0X3J1UTRVWEg5b19sY25lYjlZV3R1OTlTdUFPamxDYWxKeTFucGdLRDBjSWZGTlNNWjc4U1hFN2Y0OVF2c0l3YTdRdHVibmYyLTB4MnVmeVVvZVlQRFk2TmZld09QdFVtZVZzdjU4VUN3d0U2VnotVzMxSWFqS1pBQXp4TFlwZEpDZU5PUW5lODQ2azdR0gHmAUFVX3lxTFAwb053d0ZJb2RBSmkyZVhPa3RaV2NMdUtBMWMzUFpDZHh3dXNjaVdVYUY3SHljb1lFdkpKN24xbERUajRsTGN1LTlwbURwVk5ReGpPZjlmSFpvX2xXY1k3bnRhM0E0dXRvU3hJRU53UDBMTVJsak5naTdtQ0tjYVV1ZE9hSlZWVFJ5THVwdWd4eVhoUDFndnNvV0g5bUg5TTJ6cjVtZDdXZW1QT3o2b3dmRlJLTmdsQUdlY2xLck90N0FxWGV2QWNPNFIxRW51SWFVYzc3NHJzSHlYQUxiT3VOLXlZbk53?oc=5"
-},
-{
-"t": "2026-12-11T15:06:06Z",
-"cat": "Awards",
-"head": "Keralam CM presents VISWAS award to Chettur Sankaran Nair",
-"src": "The Hindu",
-"url": "https://www.thehindu.com/news/national/kerala/keralam-cm-presents-viswas-award-to-chettur-sankaran-nair/article71804782.ece"
-},
-{
-"t": "2026-12-11T15:05:39Z",
-"cat": "Economy",
-"head": "RBI cancels registration of 36 NBFCs on December 11 — check full list of affected firms",
-"src": "Livemint",
-"url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQVUhBRUlpcDg2Q19uSE52TmpDQnoyTWJZZ1BIaDQzWkQtQXdUajVuMWFoS3VnaDlpdTFhdGhwQ25KbEtCZXhFdm1qSGdROVlnUENZbVJwLXBuTUhOOEFNZXBJT3dIQkQ2V2dJRXpCdXNTcVVyWUMzVGFNWjdOQWdJV3BzNWhaVjhqTURRa1NGNjVfQXlCYWp3OTRuQlBRVTVzUkNaendKbTZYZThJaXFjUjljZE1vLXZDczhmT2xSOFozNDVzc2lHdW9OYVdTRGxEcHhneU1kRXllS1dHVWfSAeMBQVVfeXFMTnVhTGRleVRqaUduZTJpa09TWjhrbnNJbHVoRk1ZZEFoMmdtUjNmSnVpaGtwU1gxd2lOZ3o1MTRWYmRtWFp5dndzZndMcWlMdjh6MHBORmJQa0xaMmtJTkZtQmlYd2xLcEpja3NaZnlQcUQxUm9tX0x2dUpvUWZ3OFprc19DazFBMXA4TldtY0tEYjFGNTRXMXlFNS1pY2Y0M2Q4R3pDUGdnRUI2YWxyUjVwTE0tVmNnTnFGZ2o3T0ZFYUVYV0JEZEh5NWt3X0xUcGdoaFh2YTNvdXlObTQtb1ZJREk?oc=5"
-},
-{
-"t": "2026-12-11T15:03:43Z",
-"cat": "Polity",
-"head": "Keralam Assembly’s rejection of Delimitation Bill a continuation of fraud politics by Rahul, says BJP",
-"src": "The Hindu",
-"url": "https://www.thehindu.com/news/national/kerala/keralam-assemblys-rejection-of-delimitation-bill-a-continuation-of-fraud-politics-by-rahul-says-bjp/article71804850.ece"
 }
 ]
 }

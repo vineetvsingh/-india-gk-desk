@@ -1,23 +1,17 @@
 {
-"updated": "2026-12-12T10:53:26Z",
+"updated": "2026-12-15T00:27:49Z",
 "items": [
-{
-"kind": "post",
-"sec": "cms",
-"post": "Uttar Pradesh",
-"name": "Yogi Adityanath",
-"signal": "new",
-"head": "What is Uttar Pradesh’s new CM-Kamal Yojana? Eligibility, benefits and all you need to know",
-"src": "The Hindu",
-"url": "https://www.thehindu.com/news/national/uttar-pradesh/what-is-cm-kamal-yojana-eligibility-benefits-and-all-you-need-to-know/article71806841.ece",
-"t": "2026-12-12T05:11:05Z",
-"msg": "Headline: “What is Uttar Pradesh’s new CM-Kamal Yojana? Eligibility, benefits and all you need to know” (The Hindu, 2026-12-12). The site lists Yogi Adityanath."
-},
 {
 "kind": "date",
 "d": "11 Dec 2026",
 "t": "UN Security Council holds its 11th straw poll on the next Secretary-General",
 "msg": "“UN Security Council holds its 11th straw poll on the next Secretary-General” was due 11 Dec 2026. Add what happened and remove the entry from upcoming."
+},
+{
+"kind": "date",
+"d": "14 Dec 2026",
+"t": "CPI inflation for November 2026 is released",
+"msg": "“CPI inflation for November 2026 is released” was due 14 Dec 2026. Add what happened and remove the entry from upcoming."
 },
 {
 "kind": "data",
