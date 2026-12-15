@@ -80,6 +80,7 @@ main.wrap{padding-block:28px 64px}
 .items{display:grid;gap:26px}
 .it{display:grid;gap:6px}
 .cat{font-size:14px;font-weight:700;color:var(--sat)}
+.auto{margin-left:8px;font-size:13px;font-weight:400;color:var(--mut)}
 .it h3{font-size:clamp(21px,2.6vw,26px)}
 .it p{margin:0;max-width:68ch}
 .it.done h3,.it.done>p{color:var(--mut)}
@@ -337,11 +338,11 @@ function renderNews(){
     .sort((a,b)=>b.i.date.localeCompare(a.i.date));
   const days=[...new Set(items.map(o=>o.i.date))];
   $('#newslist').innerHTML=days.length?days.map(d=>`<div class="day"><h2>${esc(fmt(d))}<small>${esc(wk(d))}, ${esc(ago(d))}</small></h2><div class="items">${
-    items.filter(o=>o.i.date===d).map(({i,x})=>{const done=read.has(nkey(i));return `<article class="it${done?' done':''}"><span class="cat">${esc(i.cat)}</span><h3>${hl(i.head,term)}</h3><p>${hl(i.sum,term)}</p>${
+    items.filter(o=>o.i.date===d).map(({i,x})=>{const done=read.has(nkey(i));return `<article class="it${done?' done':''}"><span class="cat">${esc(i.cat)}${i.auto?`<span class="auto" title="Written automatically from the linked story and not yet double-checked">Written automatically, not yet checked</span>`:''}</span><h3>${hl(i.head,term)}</h3><p>${hl(i.sum,term)}</p>${
       i.facts&&i.facts.length?`<ul class="facts">${i.facts.map(f=>`<li>${hl(f,term)}</li>`).join('')}</ul>`:''}${
       i.q&&i.a?`<details class="try"><summary>Test yourself: ${esc(i.q)}</summary><p>Answer: <b>${esc(i.a)}</b></p></details>`:''
       }<div class="foot"><span class="src">Source: ${i.url?`<a href="${esc(i.url)}" target="_blank" rel="noopener">${esc(i.src)}</a>`:esc(i.src)}</span><button class="tick" type="button" data-x="${x}" aria-pressed="${done}">${done?'Revised ✓':'Mark revised'}</button></div></article>`}).join('')
-  }</div></div>`).join(''):`<p class="empty">${N.items.length?'No stories match. Clear the search, pick another category, or turn off “Hide revised”.':'No news yet. Run the daily update to add today’s stories.'}</p>`;
+  }</div></div>`).join(''):`<p class="empty">${N.items.length?'No stories match. Clear the search, pick another category, or turn off “Hide revised”.':'No news yet. New notes are added automatically twice a day.'}</p>`;
 }
 $('#catbar').addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(!b)return;cat=b.dataset.c;renderNews()});
 $('#nq').addEventListener('input',renderNews);
@@ -355,7 +356,7 @@ $('#newslist').addEventListener('click',e=>{
 /* ---------- live headlines (data/feed.json, refreshed hourly by GitHub Actions) ---------- */
 let F=null,lcat='All',nmode='notes';
 const leads={live:'Picked up automatically every hour from News On AIR, PIB, RBI, The Hindu and The Indian Express. Headlines only: open one to read the story.',
-  notes:'Stories written up with exam points and a practice question. New ones appear whenever the Claude update runs.'};
+  notes:'Stories written up with exam points and a practice question. New ones are added automatically twice a day and double-checked whenever the Claude update runs.'};
 function renderLive(){
   const term=$('#lq').value.trim().toLowerCase();
   const counts={};for(const i of F.items)counts[i.cat]=(counts[i.cat]||0)+1;

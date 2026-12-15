@@ -16,6 +16,8 @@ Update the India GK Desk for today (IST). Check what is already on the site befo
 
    When every `post` item is settled, set `checked` in `data/people.json` to today: that clears the post flags on the page.
 
+1b. **Check the automatic notes.** Twice a day GitHub adds notes to `data/news.json` that Google's Gemini wrote from one story each; they have `"auto": true` and show "Written automatically, not yet checked" on the page. For each one, web-search the facts, the date, and the quiz answer and wrong options. Fix anything wrong, delete the note if it is not worth an exam note or cannot be confirmed, and remove `"auto": true` from every note you keep. Count these in the report. Do not add stories that an auto note already covers.
+
 2. **Re-check part of the site against sources**, so every fact is looked at again at least once a week. Use web searches and prefer official sources (PIB, ministry sites, RBI, MoSPI, PRS, News On AIR):
    - every figure in `glance` (Key numbers) and every `upcoming` entry dated in the next 14 days;
    - the news items added in the last two days: date, numbers, names, and whether the linked source supports them;

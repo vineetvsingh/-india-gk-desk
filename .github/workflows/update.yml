@@ -7,6 +7,9 @@
 # GitHub's own hourly schedule can be late or skipped, so a free outside timer
 # (cron-job.org, at 53 minutes past each hour) also starts it through the
 # workflow_dispatch API with a key that can only run this repository's workflows.
+# Twice a day (the 01:00 and 13:00 UTC hours) it also writes exam notes into
+# data/news.json with Google's free Gemini API (scripts/auto_notes.py), if the
+# GEMINI_API_KEY secret is set.
 name: Update headlines and publish
 
 on:
@@ -15,6 +18,11 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+    inputs:
+      notes:
+        description: "Write automatic exam notes now"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -42,25 +50,34 @@ jobs:
       # Source links are fetched on every push and once a day, by any run in the
       # 01:00 UTC hour (06:30 to 07:30 IST); other runs, the outside timer's and
       # "Run workflow" included, keep the last link results.
-      - name: Fetch new headlines, check the facts, and save both
+      - name: Fetch new headlines, write notes, check the facts, and save
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
           git config user.name "Vineet Vikram Singh"
           git config user.email "smashvineer@gmail.com"
           links=""
           if [ "$GITHUB_EVENT_NAME" = "push" ] || [ "$(date -u +%H)" = "01" ]; then links="--links"; fi
+          notes=""
+          case "$GITHUB_EVENT_NAME:$(date -u +%H)" in push:*) ;; *:01|*:13) notes=" " ;; esac
+          if [ "${{ inputs.notes }}" = "true" ]; then notes="--force"; fi
           for attempt in 1 2 3; do
             python3 scripts/update_feed.py || true
+            if [ -n "$notes" ]; then python3 scripts/auto_notes.py $notes || true; fi
             python3 scripts/check_facts.py $links || true
             feed="$(git status --porcelain data/feed.json)"
             checks="$(git status --porcelain data/checks.json)"
-            if [ -z "$feed$checks" ]; then
-              echo "No new headlines and no change in the fact check."
+            notesdiff="$(git status --porcelain data/news.json)"
+            if [ -z "$feed$checks$notesdiff" ]; then
+              echo "No new headlines, notes or fact-check changes."
               break
             fi
-            if [ -z "$checks" ]; then what="Headlines"
-            elif [ -z "$feed" ]; then what="Fact check"
-            else what="Headlines and fact check"; fi
-            git add data/feed.json data/checks.json
+            what=""
+            [ -n "$feed" ] && what="Headlines"
+            [ -n "$notesdiff" ] && what="${what:+$what, }automatic notes"
+            [ -n "$checks" ] && what="${what:+$what, }fact check"
+            what="$(echo "${what:0:1}" | tr a-z A-Z)${what:1}"
+            git add data/feed.json data/checks.json data/news.json
             git commit -q -m "$what: $(date -u +'%Y-%m-%d %H:%M') UTC"
             if git push -q origin HEAD:main; then
               echo "Saved: $what."
