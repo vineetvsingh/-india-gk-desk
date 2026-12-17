@@ -1,6 +1,132 @@
 {
-"updated": "2026-12-15",
+"updated": "2026-12-17",
 "items": [
+{
+"date": "2026-12-17",
+"cat": "Economy",
+"head": "India and European Union sign landmark Free Trade Agreement",
+"sum": "India and the European Union have signed a Free Trade Agreement in Brussels, Belgium, in the presence of Prime Minister Narendra Modi and top EU leaders. The agreement strengthens economic engagement between India and the 27-member EU bloc. Prime Minister Modi highlighted that the pact aims to double bilateral trade over the next five years.",
+"facts": [
+"The agreement was signed in Brussels in the presence of PM Narendra Modi, Ursula Von Der Leyen, and Antonio Costa.",
+"The pact connects India with the 27-member European Union bloc to boost bilateral trade and strategic cooperation.",
+"The deal is envisioned to double bilateral trade over the next five years and open up new markets for farmers and artisans."
+],
+"src": "News On AIR",
+"url": "https://newsonair.gov.in/india-eu-sign-landmark-fta-in-brussels-in-presence-of-pm-modi-and-eu-leaders/",
+"q": "Where was the landmark Free Trade Agreement between India and the European Union signed in December 2026?",
+"a": "Brussels",
+"w": [
+"Geneva",
+"Paris",
+"New Delhi"
+],
+"auto": true
+},
+{
+"date": "2026-12-17",
+"cat": "World",
+"head": "India and Belgium elevate relations to Strategic Partnership",
+"sum": "Prime Minister Narendra Modi and Belgian Prime Minister Bart De Wever held delegation-level talks in Brussels and agreed to elevate bilateral ties to a Strategic Partnership. The two nations signed eight agreements across sectors including mobility, start-ups, food safety, and counter-terrorism. They also agreed to establish a Belgium-India Joint Working Group on Counter-Terrorism.",
+"facts": [
+"India and Belgium agreed to elevate their bilateral ties to the level of a Strategic Partnership.",
+"Eight agreements were signed covering mobility, start-ups, food safety, counter-terrorism, and business cooperation.",
+"Both sides agreed to set up a Belgium-India Joint Working Group on Counter-Terrorism."
+],
+"src": "News On AIR",
+"url": "https://newsonair.gov.in/pm-modi-belgian-pm-hold-talks-to-deepen-bilateral-ties-eight-agreements-signed/",
+"q": "To what level did India and Belgium agree to elevate their bilateral relations during PM Modi's visit to Brussels in December 2026?",
+"a": "Strategic Partnership",
+"w": [
+"Comprehensive Economic Partnership",
+"Special Global Partnership",
+"Comprehensive Strategic Partnership"
+],
+"auto": true
+},
+{
+"date": "2026-12-17",
+"cat": "Reports",
+"head": "National Drug Use Survey 2025 to begin by January 2027",
+"sum": "India's largest substance use survey, the National Drug Use Survey 2025, is scheduled to start fieldwork by January 2027 across most states. Expected to sample nearly 20 lakh people, the survey will cover poll-bound states later. Conducted under the Nasha Mukt Bharat Abhiyaan, it will use a customised app and tenders issued through AIIMS' National Drug Dependence Treatment Centre.",
+"facts": [
+"The National Drug Use Survey 2025 is expected to sample nearly 20 lakh people across the country.",
+"Fieldwork in poll-bound States—Punjab, Goa, Manipur, Uttarakhand, and Uttar Pradesh—will be held after Assembly polls.",
+"The survey is conducted under the Union government's Nasha Mukt Bharat Abhiyaan campaign."
+],
+"src": "The Hindu",
+"url": "https://www.thehindu.com/news/national/indias-largest-drug-use-survey-to-begin-by-january-2027-poll-bound-states-to-be-covered-later/article71822602.ece",
+"q": "How many people are expected to be sampled under the National Drug Use Survey 2025 (NDUS2025)?",
+"a": "nearly 20 lakh",
+"w": [
+"nearly 10 lakh",
+"nearly 50 lakh",
+"nearly 5 lakh"
+],
+"auto": true
+},
+{
+"date": "2026-12-16",
+"cat": "Schemes",
+"head": "Karnataka signs ₹2,500-crore MoU with ADB for higher education",
+"sum": "The Karnataka government signed a Memorandum of Understanding worth approximately ₹2,500 crore with the Asian Development Bank for the Karnataka Higher Education Transformation project. The project focuses on upgrading 53 Government First Grade Colleges and 14 Government Polytechnics into model institutions. It will also establish nine Centres of Excellence for training and applied research.",
+"facts": [
+"The Karnataka Higher Education Transformation (KHET) project is valued at approximately ₹2,500 crore.",
+"The initiative will upgrade 53 Government First Grade Colleges and 14 Government Polytechnics into model institutions.",
+"Nine Centres of Excellence will be set up in areas like semiconductor manufacturing, agricultural technology, and clean energy."
+],
+"src": "The Hindu",
+"url": "https://www.thehindu.com/news/national/karnataka/karnataka-government-signs-2500-crore-mou-with-asian-development-bank-for-higher-education-sector/article71823736.ece",
+"q": "Which multilateral development bank signed a ₹2,500-crore MoU with Karnataka for the KHET project?",
+"a": "Asian Development Bank",
+"w": [
+"World Bank",
+"New Development Bank",
+"Asian Infrastructure Investment Bank"
+],
+"auto": true
+},
+{
+"date": "2026-12-16",
+"cat": "Appointments",
+"head": "SC Collegium recommends Justice Ashwani Kumar Mishra for elevation",
+"sum": "The Supreme Court Collegium recommended the elevation of Justice Ashwani Kumar Mishra, Chief Justice of the High Court of Punjab and Haryana, as a judge of the Supreme Court. Justice Mishra's parent High Court is the Allahabad High Court. If cleared, his appointment would take the working strength of apex court judges to 37 against the recently increased sanctioned strength of 38.",
+"facts": [
+"The Collegium recommended the elevation of Justice Ashwani Kumar Mishra, Chief Justice of the Punjab and Haryana High Court.",
+"Justice Mishra's parent High Court is the Allahabad High Court, where he began as an Additional Judge in 2014.",
+"The sanctioned judicial strength of the Supreme Court was recently increased from 34 to 38."
+],
+"src": "The Hindu",
+"url": "https://www.thehindu.com/news/national/collegium-recommends-chief-justice-of-punjab-and-haryana-high-court-ashwani-mishras-elevation-as-supreme-court-judge/article71824202.ece",
+"q": "Which High Court is the parent High Court of Justice Ashwani Kumar Mishra, recommended for elevation to the Supreme Court?",
+"a": "Allahabad",
+"w": [
+"Punjab and Haryana",
+"Delhi",
+"Calcutta"
+],
+"auto": true
+},
+{
+"date": "2026-12-15",
+"cat": "Defence",
+"head": "Indian Navy receives second Diving Support Craft DSC A22",
+"sum": "The Indian Navy took delivery of its second Diving Support Craft, DSC A22, at the Naval Dockyard in Visakhapatnam. Indigenously designed and built by Kolkata-based Titagarh Rail Systems Limited, the catamaran-hull vessel will serve the Eastern Naval Command. It features around 70% indigenous equipment onboard to aid underwater maintenance, inspection, and salvage operations.",
+"facts": [
+"DSC A22 was delivered at the Naval Dockyard in Visakhapatnam to augment the Eastern Naval Command.",
+"The vessel was indigenously designed and constructed by Kolkata-based Titagarh Rail Systems Limited.",
+"Around 70% of the main and auxiliary equipment onboard the catamaran-hull vessel was sourced domestically."
+],
+"src": "The Hindu",
+"url": "https://www.thehindu.com/news/national/second-diving-support-craft-delivered-to-navy-at-visakhapatnam/article71823450.ece",
+"q": "Which company indigenously designed and constructed the Diving Support Craft DSC A22 delivered to the Indian Navy?",
+"a": "Titagarh Rail Systems Limited",
+"w": [
+"Mazagon Dock Shipbuilders Limited",
+"Cochin Shipyard Limited",
+"Garden Reach Shipbuilders & Engineers"
+],
+"auto": true
+},
 {
 "date": "2026-12-15",
 "cat": "Economy",
@@ -617,5 +743,5 @@
 "url": "https://theprint.in/india/india-enters-high-human-development-club-for-first-time-ranks-127th-in-undps-2026-report/3115437/"
 }
 ],
-"auto_run": "2026-12-15T06:14:30+05:30"
+"auto_run": "2026-12-17T06:58:30+05:30"
 }
