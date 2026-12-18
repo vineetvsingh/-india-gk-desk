@@ -1,6 +1,18 @@
 {
-"updated": "2026-12-15T00:27:49Z",
+"updated": "2026-12-18T14:04:49Z",
 "items": [
+{
+"kind": "post",
+"sec": "world",
+"post": "Prime Minister, Japan",
+"name": "Sanae Takaichi",
+"signal": "new",
+"head": "Japan’s new PM commits to higher defence spend, ties with India, Quad",
+"src": "The Hindu",
+"url": "https://www.thehindu.com/news/international/japans-new-pm-commits-to-higher-defence-spend-ties-with-india-quad/article70198094.ece",
+"t": "2026-12-18T11:57:58Z",
+"msg": "Headline: “Japan’s new PM commits to higher defence spend, ties with India, Quad” (The Hindu, 2026-12-18). The site lists Sanae Takaichi."
+},
 {
 "kind": "date",
 "d": "11 Dec 2026",
