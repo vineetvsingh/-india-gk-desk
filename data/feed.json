@@ -1,6 +1,34 @@
 {
-"updated": "2026-12-18T22:54:04Z",
+"updated": "2026-12-19T02:21:31Z",
 "items": [
+{
+"t": "2026-12-19T01:44:49Z",
+"cat": "National",
+"head": "PM Modi expresses grief over demise of senior journalist Prashant Mishra",
+"src": "News On AIR",
+"url": "https://newsonair.gov.in/pm-modi-expresses-grief-over-demise-of-senior-journalist-prashant-mishra/"
+},
+{
+"t": "2026-12-19T01:38:54Z",
+"cat": "National",
+"head": "Ministry of Ayush declares December 21 as ‘Siddha Day’ to promote Siddha system of medicine",
+"src": "News On AIR",
+"url": "https://newsonair.gov.in/ministry-of-ayush-declares-december-21-as-siddha-day-to-promote-siddha-system-of-medicine/"
+},
+{
+"t": "2026-12-19T01:25:47Z",
+"cat": "National",
+"head": "IMD forecasts dense fog over several states",
+"src": "News On AIR",
+"url": "https://newsonair.gov.in/imd-forecasts-dense-fog-over-several-states/"
+},
+{
+"t": "2026-12-18T23:59:34Z",
+"cat": "Government",
+"head": "Privacy Policy",
+"src": "PIB",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8wdjFFbDh4cmJfWEwxUTdVVkhLeEFmcmFBN2lZMnlWYi1yeS1rYkRJYTg2NXphUkJnbE5Qemc5cDdnR1gwMEh6RVJVUVBIbHNzcXpkNjh1aTRKcV9ERXZVYXFBVHJGTGx3M3FNbEZILVNvdmlFYlIyTnBB?oc=5"
+},
 {
 "t": "2026-12-18T22:45:18Z",
 "cat": "Polity",
@@ -14,6 +42,13 @@
 "head": "Japan warns of possible major earthquake after magnitude 7.2 quake off Hokkaido",
 "src": "The Hindu",
 "url": "https://www.thehindu.com/news/international/japan-warns-of-possible-major-earthquake-after-magnitude-72-quake-off-hokkaido/article71832802.ece"
+},
+{
+"t": "2026-12-18T19:21:34Z",
+"cat": "Economy",
+"head": "Soaring meat prices in Keralam likely to hit Christmas-New Year budget",
+"src": "The Hindu",
+"url": "https://www.thehindu.com/news/national/kerala/soaring-meat-prices-in-keralam-likely-to-hit-christmas-new-year-budget/article71831775.ece"
 },
 {
 "t": "2026-12-18T18:48:37Z",
@@ -763,6 +798,13 @@
 "head": "Immediately upon return from four nation visit, PM chairs high-level meeting at airport to review ongoing rescue and recovery operations at Chinakuri No. 3 Mine of Eastern Coalfields Limited in Asansol",
 "src": "PIB",
 "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB1QUtqbXRILWoyQ3NMdHI3WTk5SEJFa2xSb0RpaGpNTnk1cEtjZS1DLUF2T3ZsNVlqYXp3OTczamp3TEg0SFdhMFVfbGp5NFZiUm9FeVRQTlFMUXM2VlZCRkR0RTkwLWJWcV9V?oc=5"
+},
+{
+"t": "2026-12-18T04:04:00Z",
+"cat": "Government",
+"head": "Union Minister Shri Manohar Lal attends Bhutan’s 119th National Day celebrations at the Royal Bhutanese Embassy in New Delhi",
+"src": "PIB",
+"url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1kRFF1eFh3MV9HS3VHV2pOa1lIZkFVX2NCMllXWWlqOEVVN2g5bm9Xa3JQc25EUFFsOHJ1Qlp2dFJiUXctQXhwbGwzT042Z3ZIU19Kb2tneFVWSHdPeVhWOWlMMllyN21LU2dHclF1YnNSd2RVLU8yUTFTNlA?oc=5"
 },
 {
 "t": "2026-12-18T04:00:25Z",
@@ -2758,48 +2800,6 @@
 "head": "From A Homemaker To A National Inspiration, Pedaling For A Great Humanitarian Cause",
 "src": "PIB",
 "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBoLUVaS3U3YjRtRlVJNlIzV1BJeXZYRlhfYURYVWh0eXNiMG10UE5RZmFYZjVrX3ROck9sZ09uQ2ZBRVozc3JpeG9VNzZxYVM2TGFfdHBLVjZqWFdYUk54V1NzNFB1X1VNLTMw?oc=5"
-},
-{
-"t": "2026-12-15T15:26:56Z",
-"cat": "World",
-"head": "Free Trade Agreement about to be signed, EU and India must conclude Bilateral Investment Treaty soon: EU Ambassador",
-"src": "The Hindu",
-"url": "https://www.thehindu.com/news/international/free-trade-agreement-about-to-be-signed-eu-and-india-must-conclude-bilateral-investment-treaty-soon-ambassador/article71818625.ece"
-},
-{
-"t": "2026-12-15T15:22:49Z",
-"cat": "Economy",
-"head": "SEBI proposes freeze on dormant demat accounts after 5 years, closure after 7 years: What investors should know",
-"src": "Livemint",
-"url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNVmlnb2NVUDBYZkV3UTZWQk9xSkF5U1VmRlNfQm43NjlnaXRVQ2Q1SDd3OTU3LWxQVXgxWUg5QWZYRGU2YmZTQzhaTVpGTmZNN3Qyb0NJemxvSmQtSEw4clE0VHdFRUQzcXpneUI3VUFCeDZXNEZubkItUVVNRUlNUDg0UkZ6RDhOLXhuTVdTMFl1NGNfX1RuMm11cVpXWnNtUHZfN0dPb3pQdmZYbU9JZmE1TnhaeGhFWTIwN1R4aXNNUGdJM1pFTTMxd1JzN3hBRVZJWnRaVmt5WTUxbnpBVXNPTkJOdFJqd1poaU5GTlpVQdIB9wFBVV95cUxOOXVKaDBxV3ZzTmYtMDYxTEx5TmV0NGY4RHRnR0Y2YlBEUVRDVXMtVm12ZnhDeXA3YzYySldlR3J3aVh3aFF1eXZTS2VUQlVsUHVTVkkta2M4R2p6djlwZFkxM0l4S1BXZ2M1TkFKX3ZsY1doYUVkTDRtVm1GOUNKSkNfT3llT01BY0ZRbmdkaHE4WFVRWEtFSnEzSWd3TmZwbUFrbEhzenhtS2tEZnhVNlZqaUZVS1lJLS1KWEpQOGg5dGE4bThUOE03NHpOUmt5YlFmaWZsNlQzNWNObTJ3WUZlYVRBdS1VU1J1cmRPY3Qwb3lVdUg0?oc=5"
-},
-{
-"t": "2026-12-15T15:21:36Z",
-"cat": "National",
-"head": "India-US Trade deal to open up 30-trillion-dollar US Economy for Indian Exporters: Piyush Goyal",
-"src": "News On AIR",
-"url": "https://newsonair.gov.in/india-us-trade-deal-to-boost-exports-investment-and-employment-piyush-goyal/"
-},
-{
-"t": "2026-12-15T15:20:55Z",
-"cat": "National",
-"head": "Shivraj Singh Chouhan welcomes India-US interim trade agreement, says farmers’ interests protected",
-"src": "News On AIR",
-"url": "https://newsonair.gov.in/shivraj-singh-chouhan-welcomes-india-us-interim-trade-agreement-says-farmers-interests-protected/"
-},
-{
-"t": "2026-12-15T15:19:30Z",
-"cat": "World",
-"head": "PM Modi to participate in two working sessions of G-20 Summit in Miami, US in a short while",
-"src": "News On AIR",
-"url": "https://newsonair.gov.in/pm-modi-to-participate-in-two-working-sessions-of-g-20-summit-in-miami-us-in-a-short-while/"
-},
-{
-"t": "2026-12-15T15:13:22Z",
-"cat": "National",
-"head": "Five Union Territories achieve 49% of rooftop solar installation target: Govt",
-"src": "News On AIR",
-"url": "https://newsonair.gov.in/five-union-territories-achieve-49-of-rooftop-solar-installation-target-govt/"
 }
 ]
 }
